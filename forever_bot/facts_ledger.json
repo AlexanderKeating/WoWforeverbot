@@ -1794,18 +1794,18 @@
   {
    "text": "**Onyxia's Lair** keeps its classic attunement: the **Drakefire Amulet** quest chain. Start it before raid night, not on it.",
    "pool": "DEEP_DIVES.raids",
-   "source": "",
+   "source": "https://timesaver.gg/blog/wow-forever-roadmap-after-launch ; https://allthings.how/wow-forever-raid-release-date/",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-02",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Three raids open Dec 9:** Barrow Deeps (10 players), Hyjal Summit (20) and the returning Onyxia's Lair (40).",
    "pool": "DEEP_DIVES.raids",
-   "source": "",
+   "source": "https://timesaver.gg/blog/wow-forever-roadmap-after-launch ; https://www.hardcorehelper.com/forever/guides/wow-forever-raids-roadmap ; Blizzard news 24303009",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-02",
    "expires": null,
    "note": ""
   },
@@ -1900,11 +1900,11 @@
    "note": ""
   },
   {
-   "text": "Undead Touch of the Grave now has a 15-second internal cooldown, down from 25.",
+   "text": "Undead Touch of the Grave now has a 15-second internal cooldown, down from 25, and since Dec 1 it can't trigger on targets in breakable crowd control or roots, like Frost Nova.",
    "pool": "DID_YOU_KNOW.horde",
-   "source": "",
-   "added": null,
-   "verified": null,
+   "source": "https://us.forums.blizzard.com/en/wow/t/2403040 ; https://news.blizzard.com/en-us/article/24315281 ; https://patchbot.io/games/world-of-warcraft-forever/articles/2455-hotfixes-december-1-2026",
+   "added": "2026-12-02",
+   "verified": "2026-12-02",
    "expires": null,
    "note": ""
   },
@@ -2746,6 +2746,24 @@
    "note": ""
   },
   {
+   "text": "Since Dec 1, each point of Stamina above the first 20 gives 15 health instead of 10. Blizzard puts that at about 25% more health while leveling and about 35% at 60 in dungeon or Honor gear.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://us.forums.blizzard.com/en/wow/t/2403040 ; https://news.blizzard.com/en-us/article/24315281 ; https://patchbot.io/games/world-of-warcraft-forever/articles/2455-hotfixes-december-1-2026",
+   "added": "2026-12-02",
+   "verified": "2026-12-02",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "Since Dec 1, enemies in level 50+ dungeons deal 10% more damage. Lower-level dungeons weren't adjusted.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://us.forums.blizzard.com/en/wow/t/2403040 ; https://news.blizzard.com/en-us/article/24315281 ; https://patchbot.io/games/world-of-warcraft-forever/articles/2455-hotfixes-december-1-2026",
+   "added": "2026-12-02",
+   "verified": "2026-12-02",
+   "expires": null,
+   "note": ""
+  },
+  {
    "text": "Since Nov 12, Enhancement's Mental Dexterity turns 33/66/100% of your Intellect into Attack Power, down from 50/100/150%.",
    "pool": "DID_YOU_KNOW.vet",
    "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-11-2026/2403040/9",
@@ -2910,10 +2928,10 @@
   {
    "text": "Since Nov 25, Rogue poisons and Blinding Powder are temporarily bind-on-pickup, so for now you can't trade them or sell them on the Auction House.",
    "pool": "DID_YOU_KNOW.vet",
-   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026 ; https://us.forums.blizzard.com/en/wow/t/2403040 ; https://www.bluetracker.gg/wow/topic/eu-en/639885-wow-forever-hotfixes-november-25-2026/ ; https://wow.gg/guides/wow-forever-hotfixes-25-11-26",
+   "source": "https://news.blizzard.com/en-us/article/24315281 (Nov 25 section; Dec 1 section doesn't lift it)",
    "added": "2026-11-26",
-   "verified": "2026-11-26",
-   "expires": "2026-12-03",
+   "verified": "2026-12-02",
+   "expires": "2026-12-09",
    "note": ""
   },
   {
@@ -3639,10 +3657,10 @@
   {
    "text": "**Don't vendor or delete gear you might want back** → Blizzard switched off Item Restoration on Nov 11 while it fixes a critical bug, so there's no undo for now.",
    "pool": "TIPS.gold",
-   "source": "https://worldofwarcraft.blizzard.com/en-us/news/24315281 ; https://www.icy-veins.com/wow-forever/news/dont-vendor-gear-you-might-want-back-item-restoration-disabled/",
+   "source": "https://news.blizzard.com/en-us/article/24315281 (Nov 11 bullet; nothing newer through Dec 1)",
    "added": "2026-11-12",
-   "verified": "2026-11-26",
-   "expires": "2026-12-03",
+   "verified": "2026-12-02",
+   "expires": "2026-12-09",
    "note": "Nov 26: Blizzard's article through Nov 25 still has only the Nov 11 disabled bullet; extended a week"
   },
   {
@@ -3984,6 +4002,15 @@
    "source": "",
    "added": null,
    "verified": null,
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Keep food, bandages and potions stocked while you quest** → since Dec 1 outdoor enemies hit 20% harder, but all three now restore 25% more health, and drinks 25% more mana.",
+   "pool": "TIPS.leveling",
+   "source": "https://us.forums.blizzard.com/en/wow/t/2403040 ; https://news.blizzard.com/en-us/article/24315281 ; https://patchbot.io/games/world-of-warcraft-forever/articles/2455-hotfixes-december-1-2026",
+   "added": "2026-12-02",
+   "verified": "2026-12-02",
    "expires": null,
    "note": ""
   },
@@ -4407,6 +4434,15 @@
    "source": "",
    "added": null,
    "verified": null,
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Purge or Dispel Magic Frigid Power off enemy Mages** → since Dec 1 it's a Magic effect, so you can strip it.",
+   "pool": "TIPS.pvp",
+   "source": "https://us.forums.blizzard.com/en/wow/t/2403040 ; https://news.blizzard.com/en-us/article/24315281 ; https://patchbot.io/games/world-of-warcraft-forever/articles/2455-hotfixes-december-1-2026",
+   "added": "2026-12-02",
+   "verified": "2026-12-02",
    "expires": null,
    "note": ""
   },

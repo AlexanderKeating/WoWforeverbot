@@ -1053,7 +1053,7 @@ DID_YOU_KNOW += [
     ("vet", "Dwarves lost their crit racial in the final pass and got +1% hit instead."),
     ("horde", "Will of the Forsaken breaks Charm, Fear and Sleep, but it no longer leaves you immune afterward."),
     ("horde", "Cannibalize restores mana as well as health in Forever."),
-    ("horde", "Undead Touch of the Grave now has a 15-second internal cooldown, down from 25."),
+    ("horde", "Undead Touch of the Grave now has a 15-second internal cooldown, down from 25, and since Dec 1 it can't trigger on targets in breakable crowd control or roots, like Frost Nova."),
     ("horde", "Troll Berserking now lasts 15 seconds, up from 10."),
     ("horde", "Orc Command is back: +5% pet damage for Hunters and Warlocks. Blood Fury is on a 2-minute cooldown."),
     ("horde", "Tauren Plainsrunning lost its mounted speed in the final pass, but now builds to +60% on foot."),
@@ -1257,6 +1257,20 @@ DID_YOU_KNOW += [
     ("vet", "Since Nov 25, Rogue poisons and Blinding Powder are temporarily bind-on-pickup, so for now you can't trade them or sell them on the Auction House."),
 ]
 
+# ------------------------------------------------------------------ 1.12.21: facts pass, Dec 2 (deep)
+# Blizzard: WoW: Forever Hotfixes - December 1, 2026 (news.blizzard.com/en-us/article/24315281;
+# us.forums.blizzard.com/en/wow/t/2403040), matched by patchbot.io (articles/2455-hotfixes-december-1-2026).
+TIPS["leveling"] += [
+    "**Keep food, bandages and potions stocked while you quest** → since Dec 1 outdoor enemies hit 20% harder, but all three now restore 25% more health, and drinks 25% more mana.",
+]
+TIPS["pvp"] += [
+    "**Purge or Dispel Magic Frigid Power off enemy Mages** → since Dec 1 it's a Magic effect, so you can strip it.",
+]
+DID_YOU_KNOW += [
+    ("vet", "Since Dec 1, each point of Stamina above the first 20 gives 15 health instead of 10. Blizzard puts that at about 25% more health while leveling and about 35% at 60 in dungeon or Honor gear."),
+    ("vet", "Since Dec 1, enemies in level 50+ dungeons deal 10% more damage. Lower-level dungeons weren't adjusted."),
+]
+
 
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
@@ -1265,6 +1279,9 @@ DID_YOU_KNOW += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.21", "date": "2026-12-02", "title": "Dec 1 hotfixes",
+     "line": None, "internal": False,
+     "notes": ["New: Stamina gives 15 health per point, food, bandages and potions heal 25% more while outdoor enemies hit 20% harder, level 50+ dungeons hit 10% harder, and Frigid Power can be dispelled. Touch of the Grave line updated."]},
     {"version": "1.12.20", "date": "2026-11-28", "title": "Facts check: Earthbound line trimmed",
      "line": None, "internal": True,
      "notes": ["No new hotfixes since Nov 25. The Earthbound line no longer gives a talent level or root duration that only one site lists."]},
