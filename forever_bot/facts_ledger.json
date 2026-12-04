@@ -2764,6 +2764,33 @@
    "note": ""
   },
   {
+   "text": "Since Dec 3, Dire Maul Tribute buffs fall off when you die. Before that fix they were surviving death.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-3-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18",
+   "added": "2026-12-04",
+   "verified": "2026-12-04",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "Since Dec 3, Preparation resets Shank's cooldowns, and Relentless Strikes only gives what your talent points pay for; before, it acted as if every Rogue had all 5 points.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-3-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18",
+   "added": "2026-12-04",
+   "verified": "2026-12-04",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "Since Dec 3, Tastyfish schools at the Stranglethorn Fishing Extravaganza keep spawning until the event ends, even after all the winners are declared.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-3-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18",
+   "added": "2026-12-04",
+   "verified": "2026-12-04",
+   "expires": null,
+   "note": ""
+  },
+  {
    "text": "Since Nov 12, Enhancement's Mental Dexterity turns 33/66/100% of your Intellect into Attack Power, down from 50/100/150%.",
    "pool": "DID_YOU_KNOW.vet",
    "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-11-2026/2403040/9",
@@ -4353,6 +4380,15 @@
    "source": "",
    "added": null,
    "verified": null,
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Engineers: keep a Discombobulator Ray on your bars for world PvP** → since Dec 3 it dismounts its target, so a rider trying to run past you gets pulled off the mount.",
+   "pool": "TIPS.pvp",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-3-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18",
+   "added": "2026-12-04",
+   "verified": "2026-12-04",
    "expires": null,
    "note": ""
   },

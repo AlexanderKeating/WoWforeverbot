@@ -1271,6 +1271,18 @@ DID_YOU_KNOW += [
     ("vet", "Since Dec 1, enemies in level 50+ dungeons deal 10% more damage. Lower-level dungeons weren't adjusted."),
 ]
 
+# ------------------------------------------------------------------ 1.12.22: facts pass, Dec 4
+# Blizzard: WoW: Forever Hotfixes - December 3, 2026 (news.blizzard.com/en-us/article/24315281;
+# us.forums.blizzard.com/en/wow/t/2403040/18, Kaivax, Dec 4 00:06 UTC).
+TIPS["pvp"] += [
+    "**Engineers: keep a Discombobulator Ray on your bars for world PvP** → since Dec 3 it dismounts its target, so a rider trying to run past you gets pulled off the mount.",
+]
+DID_YOU_KNOW += [
+    ("vet", "Since Dec 3, Dire Maul Tribute buffs fall off when you die. Before that fix they were surviving death."),
+    ("vet", "Since Dec 3, Preparation resets Shank's cooldowns, and Relentless Strikes only gives what your talent points pay for; before, it acted as if every Rogue had all 5 points."),
+    ("vet", "Since Dec 3, Tastyfish schools at the Stranglethorn Fishing Extravaganza keep spawning until the event ends, even after all the winners are declared."),
+]
+
 
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
@@ -1279,6 +1291,9 @@ DID_YOU_KNOW += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.22", "date": "2026-12-04", "title": "Dec 3 hotfixes",
+     "line": None, "internal": False,
+     "notes": ["New: the Discombobulator Ray dismounts its target, Dire Maul Tribute buffs drop on death, Preparation resets Shank and Relentless Strikes follows your talent points, and Tastyfish schools keep spawning until the Fishing Extravaganza ends."]},
     {"version": "1.12.21", "date": "2026-12-02", "title": "Dec 1 hotfixes",
      "line": None, "internal": False,
      "notes": ["New: Stamina gives 15 health per point, food, bandages and potions heal 25% more while outdoor enemies hit 20% harder, level 50+ dungeons hit 10% harder, and Frigid Power can be dispelled. Touch of the Grave line updated."]},

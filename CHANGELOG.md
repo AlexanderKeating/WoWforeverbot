@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.12.22 (2026-12-04)
+Rolling facts check. New Blizzard post since the last run: "WoW: Forever Hotfixes - December 3, 2026" (news.blizzard.com/en-us/article/24315281; us.forums.blizzard.com/en/wow/t/2403040/18, Kaivax, Dec 4 00:06 UTC). All bug fixes. Nothing in the bot contradicted it (checked Dire Maul Tribute, Eye for an Eye, Sanctified Judgements, Relentless Strikes, Shank, Preparation, Demonic Aegis, Discombobulator, Stratholme, Tastyfish lines).
+- **New lines (Dec 3 post):** pvp tip (Discombobulator Ray now dismounts its target), did-you-knows: Dire Maul Tribute buffs drop on death; Preparation resets Shank's cooldowns and Relentless Strikes no longer acts as 5/5; Tastyfish schools keep spawning until the Fishing Extravaganza ends.
+- **Not added:** Retribution Eye for an Eye and Sanctified Judgements/Benediction fixes, Demonic Aegis armor on instance transitions, Rivendare's portcullis, Stormwind Crier line, "A Crumpled-Up Note" for Horde (narrow or obvious to veterans).
+- **Kept** the Rogue poisons bind-on-pickup line and Item Restoration tip (expire Dec 9): the Dec 3 post changes neither.
+- **Re-verified:** the 15 "due" lines are the same countdown-only deep dives that no longer post plus the Priest/Rogue/Warrior beta tournament lines (one source); nothing changed or retired.
+- **Base branch:** stacked on facts/2026-12-02-deep (1.12.21, unshipped).
+
 ## 1.12.21 (2026-12-02)
 Rolling facts check, Wednesday deep pass. New Blizzard post since the last run: "WoW: Forever Hotfixes - December 1, 2026" (us.forums.blizzard.com/en/wow/t/2403040, Kaivax; news.blizzard.com/en-us/article/24315281), matched line for line by patchbot.io (articles/2455-hotfixes-december-1-2026). Nothing in the bot contradicted it (checked Stamina, potions, bandages, Fingers of Frost, Heating Up, Frostfire Bolt, Hack and Slash, Windfury Totem, Demonic Sacrifice, Wrack, Bane of Havoc, Soulstone, Demoralizing Roar, Feral Charge lines).
 - **Touch of the Grave (update):** "15-second internal cooldown, down from 25" → adds "since Dec 1 it can't trigger on targets in breakable crowd control or roots, like Frost Nova" (Blizzard: "can no longer activate on targets affected by breakable crowd control or roots").
