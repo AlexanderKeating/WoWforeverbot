@@ -73,7 +73,7 @@ CLASSES = {
             "**Aimed Shot** is baseline at 20 for every Hunter.",
             "Traps work **in combat**, and all traps share one 30-second cooldown.",
             "Pets scale with your gear, and every pet family has its own unique ability. Foxes are a new family.",
-            "**Lone Wolf** (Marksmanship): 20% more damage with no pet out.",
+            "**Lone Wolf** (Marksmanship): 15% more damage with no pet out.",
             "Survival is a real melee spec now, with Strider Kick and Lacerating Strikes.",
         ],
         "leveling": [

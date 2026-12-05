@@ -136,11 +136,11 @@
    "note": ""
   },
   {
-   "text": "**Lone Wolf** (Marksmanship): 20% more damage with no pet out.",
+   "text": "**Lone Wolf** (Marksmanship): 15% more damage with no pet out.",
    "pool": "CLASSES.Hunter.new",
-   "source": "https://news.blizzard.com/en-us/article/24301515/world-of-warcraft-forever-class-deep-dives-hunter-and-druid",
-   "added": null,
-   "verified": "2026-11-11",
+   "source": "https://us.forums.blizzard.com/en/wow/t/2403040/19 ; https://news.blizzard.com/en-us/article/24315281",
+   "added": "2026-12-05",
+   "verified": "2026-12-05",
    "expires": null,
    "note": ""
   },
@@ -2791,6 +2791,24 @@
    "note": ""
   },
   {
+   "text": "Since Dec 4, Elder Bloodmane's Purge in Blackmaw Hold can no longer strip your buffs.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://us.forums.blizzard.com/en/wow/t/2403040/19 ; https://news.blizzard.com/en-us/article/24315281",
+   "added": "2026-12-05",
+   "verified": "2026-12-05",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "Since Dec 4, Hunters hit softer across every spec: Arcane Shot does about 30% less damage, Hunter's Mark gives 90 Ranged Attack Power instead of 143, Trueshot Aura 90 instead of 100, Lone Wolf 15% instead of 20%, Volley has a 30-second cooldown and Summon Hawk does about 25% less.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://us.forums.blizzard.com/en/wow/t/2403040/19 ; https://news.blizzard.com/en-us/article/24315281",
+   "added": "2026-12-05",
+   "verified": "2026-12-05",
+   "expires": null,
+   "note": ""
+  },
+  {
    "text": "Since Nov 12, Enhancement's Mental Dexterity turns 33/66/100% of your Intellect into Attack Power, down from 50/100/150%.",
    "pool": "DID_YOU_KNOW.vet",
    "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-11-2026/2403040/9",
@@ -4407,6 +4425,15 @@
    "source": "",
    "added": null,
    "verified": null,
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Hunters: stop weaving Strider Kick between Aimed Shot and Multi-Shot** → since Dec 4 all three share one cooldown, and the tooltips don't show it yet.",
+   "pool": "TIPS.pvp",
+   "source": "https://us.forums.blizzard.com/en/wow/t/2403040/19 ; https://news.blizzard.com/en-us/article/24315281",
+   "added": "2026-12-05",
+   "verified": "2026-12-05",
    "expires": null,
    "note": ""
   },

@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.12.23 (2026-12-05)
+Rolling facts check. New Blizzard post since the last run: "WoW: Forever Hotfixes - December 4, 2026" (us.forums.blizzard.com/en/wow/t/2403040/19, Kaivax, Dec 5 02:13 UTC; news.blizzard.com/en-us/article/24315281). A Hunter damage reduction across all specs, plus one dungeon and one quest fix.
+- **Lone Wolf (correction):** "20% more damage with no pet out" → "15% more damage with no pet out" (Blizzard: 15%, down from 20%).
+- **Hunter rotation (Survival):** "Strider Kick at 21 for burst and speed" → adds "(shares a cooldown with Aimed Shot and Multi-Shot)" (Blizzard: tooltips to be updated in a future hotfix).
+- **New lines (Dec 4 post):** pvp tip (Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot), did-you-knows: Hunter damage cuts (Arcane Shot about -30%, Hunter's Mark 143 → 90 RAP, Trueshot Aura 100 → 90, Lone Wolf 20% → 15%, Volley 30-second cooldown, Summon Hawk about -25%); Elder Bloodmane's Purge in Blackmaw Hold no longer removes player buffs.
+- **Not added:** Reginald Windsor immune to Sap during "The Great Masquerade" (narrow).
+- **Kept** the Rogue poisons bind-on-pickup line and Item Restoration tip (expire Dec 9): the Dec 4 post changes neither.
+- **Re-verified:** the 15 "due" lines are the same countdown-only deep dives that no longer post plus the Priest/Rogue/Warrior beta tournament lines (one source); nothing changed or retired.
+- **Base branch:** stacked on facts/2026-12-04 (1.12.22, unshipped), which stacks on facts/2026-12-02-deep (1.12.21).
+
 ## 1.12.22 (2026-12-04)
 Rolling facts check. New Blizzard post since the last run: "WoW: Forever Hotfixes - December 3, 2026" (news.blizzard.com/en-us/article/24315281; us.forums.blizzard.com/en/wow/t/2403040/18, Kaivax, Dec 4 00:06 UTC). All bug fixes. Nothing in the bot contradicted it (checked Dire Maul Tribute, Eye for an Eye, Sanctified Judgements, Relentless Strikes, Shank, Preparation, Demonic Aegis, Discombobulator, Stratholme, Tastyfish lines).
 - **New lines (Dec 3 post):** pvp tip (Discombobulator Ray now dismounts its target), did-you-knows: Dire Maul Tribute buffs drop on death; Preparation resets Shank's cooldowns and Relentless Strikes no longer acts as 5/5; Tastyfish schools keep spawning until the Fishing Extravaganza ends.

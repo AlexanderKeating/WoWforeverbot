@@ -1283,6 +1283,17 @@ DID_YOU_KNOW += [
     ("vet", "Since Dec 3, Tastyfish schools at the Stranglethorn Fishing Extravaganza keep spawning until the event ends, even after all the winners are declared."),
 ]
 
+# ------------------------------------------------------------------ 1.12.23: facts pass, Dec 5
+# Blizzard: WoW: Forever Hotfixes - December 4, 2026 (news.blizzard.com/en-us/article/24315281;
+# us.forums.blizzard.com/en/wow/t/2403040/19, Kaivax, Dec 5 02:13 UTC).
+TIPS["pvp"] += [
+    "**Hunters: stop weaving Strider Kick between Aimed Shot and Multi-Shot** → since Dec 4 all three share one cooldown, and the tooltips don't show it yet.",
+]
+DID_YOU_KNOW += [
+    ("vet", "Since Dec 4, Hunters hit softer across every spec: Arcane Shot does about 30% less damage, Hunter's Mark gives 90 Ranged Attack Power instead of 143, Trueshot Aura 90 instead of 100, Lone Wolf 15% instead of 20%, Volley has a 30-second cooldown and Summon Hawk does about 25% less."),
+    ("vet", "Since Dec 4, Elder Bloodmane's Purge in Blackmaw Hold can no longer strip your buffs."),
+]
+
 
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
@@ -1291,6 +1302,9 @@ DID_YOU_KNOW += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.23", "date": "2026-12-05", "title": "Dec 4 hotfixes",
+     "line": None, "internal": False,
+     "notes": ["New: the Dec 4 Hunter damage cuts (Arcane Shot, Hunter's Mark, Trueshot Aura, Lone Wolf, Volley, Summon Hawk), Strider Kick sharing a cooldown with Aimed Shot and Multi-Shot, and Elder Bloodmane's Purge no longer stripping buffs. Lone Wolf line updated to 15%."]},
     {"version": "1.12.22", "date": "2026-12-04", "title": "Dec 3 hotfixes",
      "line": None, "internal": False,
      "notes": ["New: the Discombobulator Ray dismounts its target, Dire Maul Tribute buffs drop on death, Preparation resets Shank and Relentless Strikes follows your talent points, and Tastyfish schools keep spawning until the Fishing Extravaganza ends."]},

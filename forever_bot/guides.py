@@ -255,7 +255,7 @@ ROTATIONS = {
                                           "Aimed Shot (20+) or Multi-Shot; they share a cooldown", "Auto Shot in between",
                                           "If something reaches you: Frost Trap, step back"]),
         ("Survival (melee)", ["Hunter's Mark", "Raptor Strike on cooldown", "Mongoose Bite whenever it procs",
-                              "Strider Kick at 21 for burst and speed", "Wing Clip anything that runs"]),
+                              "Strider Kick at 21 for burst and speed (shares a cooldown with Aimed Shot and Multi-Shot)", "Wing Clip anything that runs"]),
     ],
     "Rogue": [
         ("Combat (leveling)", ["Open with Cheap Shot or Ambush", "Sinister Strike to build combo points",
