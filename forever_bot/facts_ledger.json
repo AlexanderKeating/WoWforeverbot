@@ -1801,11 +1801,20 @@
    "note": ""
   },
   {
-   "text": "**Three raids open Dec 9:** Barrow Deeps (10 players), Hyjal Summit (20) and the returning Onyxia's Lair (40).",
+   "text": "**Three raids open Dec 9 at 3 PM PST (5 PM CST):** Barrow Deeps (10 players), Hyjal Summit (20) and the returning Onyxia's Lair (40).",
    "pool": "DEEP_DIVES.raids",
-   "source": "https://timesaver.gg/blog/wow-forever-roadmap-after-launch ; https://www.hardcorehelper.com/forever/guides/wow-forever-raids-roadmap ; Blizzard news 24303009",
-   "added": null,
-   "verified": "2026-12-02",
+   "source": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9",
+   "added": "2026-12-06",
+   "verified": "2026-12-06",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Weekly reset:** every raid, Onyxia included, resets Tuesdays at 7 AM PST in the Americas and Wednesdays at 5 AM CET in Europe.",
+   "pool": "DEEP_DIVES.raids",
+   "source": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9",
+   "added": "2026-12-06",
+   "verified": "2026-12-06",
    "expires": null,
    "note": ""
   },
@@ -2593,6 +2602,15 @@
    "note": ""
   },
   {
+   "text": "Onyxia is on a weekly lockout in Forever, resetting with the other raids instead of every five days.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9",
+   "added": "2026-12-06",
+   "verified": "2026-12-06",
+   "expires": null,
+   "note": ""
+  },
+  {
    "text": "Onyxia's Lair returns as a 40-player raid on Dec 9, with the classic Drakefire Amulet attunement.",
    "pool": "DID_YOU_KNOW.vet",
    "source": "",
@@ -3166,6 +3184,15 @@
    "added": null,
    "verified": null,
    "expires": null,
+   "note": ""
+  },
+  {
+   "text": "The first raid week in the Americas is short: raids unlock Wednesday Dec 9 at 3 PM PST and reset Tuesday Dec 15 at 7 AM PST, five days and 16 hours later.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9 https://halfbakedwarcraft.com/news/wow-forever-raids-unlock-time-weekly-reset/ https://timesaver.gg/blog/wow-forever-raid-lockouts-reset",
+   "added": "2026-12-06",
+   "verified": "2026-12-06",
+   "expires": "2026-12-15",
    "note": ""
   },
   {

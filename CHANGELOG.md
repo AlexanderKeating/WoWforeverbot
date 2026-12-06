@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.12.24 (2026-12-06)
+Rolling facts check. No new Blizzard hotfix post since the Dec 4 one (Blizzard's hotfix article and forum thread are still titled "December 4, 2026"; wowhead, bluetracker and metammo list nothing newer). Missed by the last two runs: Blizzard's "World of Warcraft: Forever Raids Go Live December 9" (news.blizzard.com/en-us/article/24320506, Dec 3) gives the unlock hour: **Dec 9 at 3:00 pm PST globally**, with all raids resetting weekly (Americas Tuesdays 7:00 am PST, Europe Wednesdays 5:00 am CET).
+- **Dec 9 callout:** "all open today" → "all open today at 3 PM PST · 5 PM CST · 6 PM EST · 23:00 UTC" (still not "open" at noon, since the post goes out before unlock).
+- **/dates:** "Raids unlock: …" → "Raids unlock, 3 PM Pacific / 5 PM Central: …".
+- **FAQ "When do raids open?":** "Dec 9: …" → "Wed, Dec 9: 3 PM PST · 5 PM CST · 6 PM EST · 23:00 UTC. …".
+- **Raids deep dive and RAIDS_INFO:** "Three raids open Dec 9" / "Raids open Dec 9" → adds "at 3 PM PST (5 PM CST)".
+- **New lines:** raids deep dive: weekly reset Tuesdays 7 AM PST (Americas) / Wednesdays 5 AM CET (Europe), Onyxia included (Blizzard). Did-you-knows: Onyxia is on the weekly reset rather than every five days (Blizzard: "All raids in each region reset at the same time weekly"); the first Americas lockout runs 5 days 16 hours to Tue Dec 15 7 AM PST (Blizzard times; halfbakedwarcraft.com and timesaver.gg both state it), expires Dec 15.
+- **Not added:** Barrow Deeps' last three bosses needing the Brooch of the Wardens (timesaver.gg only), world buffs dropping on raid entry (one source).
+- **Re-verified:** the 15 "due" lines are the same countdown-only deep dives that no longer post plus the Priest/Rogue/Warrior beta tournament lines (one source); nothing changed or retired.
+- **Base branch:** stacked on facts/2026-12-05 (1.12.23, unshipped), which stacks on facts/2026-12-04 and facts/2026-12-02-deep.
+
 ## 1.12.23 (2026-12-05)
 Rolling facts check. New Blizzard post since the last run: "WoW: Forever Hotfixes - December 4, 2026" (us.forums.blizzard.com/en/wow/t/2403040/19, Kaivax, Dec 5 02:13 UTC; news.blizzard.com/en-us/article/24315281). A Hunter damage reduction across all specs, plus one dungeon and one quest fix.
 - **Lone Wolf (correction):** "20% more damage with no pet out" → "15% more damage with no pet out" (Blizzard: 15%, down from 20%).

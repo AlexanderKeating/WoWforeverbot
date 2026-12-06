@@ -40,8 +40,8 @@ def show(item):
 # ------------------------------------------------------------------ milestones
 # Nov 4, 2026 3:00 PM PST == 23:00 UTC (DST ends Nov 1, so PST not PDT)
 LAUNCH = datetime(2026, 11, 4, 23, 0, tzinfo=timezone.utc)
-# Raid unlock time not announced; reset is Tuesday but Dec 9 is a Wednesday.
-# Treated as a date-only milestone (count days, no exact time).
+# Raids unlock Dec 9 at 3:00 PM PST globally (23:00 UTC), per Blizzard (news.blizzard.com/en-us/article/24320506).
+# Still treated as a date-only milestone (count days, no exact time).
 RAIDS_DATE = "2026-12-09"
 
 DEFAULT_TZ = "America/Chicago"
@@ -55,7 +55,7 @@ KEY_DATES = [
     ("2026-10-27", "Name reservation opens, 1 PM Pacific / 3 PM Central (Skyborne pack owners; 3 names)"),
     ("2026-11-03", "Name reservation ends"),
     ("2026-11-04", "Launch"),
-    ("2026-12-09", "Raids unlock: Barrow Deeps (10), Hyjal Summit (20) and Onyxia's Lair (40)"),
+    ("2026-12-09", "Raids unlock, 3 PM Pacific / 5 PM Central: Barrow Deeps (10), Hyjal Summit (20) and Onyxia's Lair (40)"),
 ]
 PAST_DATES = [
     ("2026-09-12", "Announced at BlizzCon"),
@@ -94,7 +94,7 @@ TODAY_CALLOUTS = {
     "2026-10-27": "📛 **Name reservation opens today at 1 PM Pacific / 3 PM Central.** Skyborne pack owners can reserve **3 names total** across all rulesets, through Nov 3. Create your characters now rather than on launch night: if a faction gets crowded on PvP, Blizzard can pause *new* characters.",
     "2026-11-03": "⏰ **Last day of name reservation.**",
     "2026-11-04": "🚀 **It's launch day.**",
-    "2026-12-09": "🐉 **Raid day.** Barrow Deeps, Hyjal Summit and Onyxia's Lair all open today.",  # unlock hour not announced: don't say "open" at noon
+    "2026-12-09": "🐉 **Raid day.** Barrow Deeps, Hyjal Summit and Onyxia's Lair all open today at 3 PM PST · 5 PM CST · 6 PM EST · 23:00 UTC.",  # noon post is before unlock: don't say "open" yet
     "2026-12-10": "🧭 **The countdowns are done, but Forever Sherpa isn't.** Daily posts keep going: tips, news, clips and the roll call, for as long as you're playing.",
 }
 
@@ -452,7 +452,7 @@ FAQ = [
     ("What's a PvP ruleset?", "Players from the other faction can attack you out in the world. It's part of the fun; travel in groups."),
     ("Is this retail or Classic?", "Neither. It's a third version of WoW: the classic-era world with new zones, dungeons, systems and a permanent level 60 cap."),
     ("When does it launch?", "Wed, Nov 4: 3 PM PST · 5 PM CST · 6 PM EST · 23:00 UTC."),
-    ("When do raids open?", "Dec 9: Barrow Deeps (10-player), Hyjal Summit (20-player) and Onyxia's Lair (40-player, with its classic attunement)."),
+    ("When do raids open?", "Wed, Dec 9: 3 PM PST · 5 PM CST · 6 PM EST · 23:00 UTC. Barrow Deeps (10-player), Hyjal Summit (20-player) and Onyxia's Lair (40-player, with its classic attunement)."),
     ("Is there arena?", "No arena or rated PvP announced. PvP is battlegrounds and world PvP with Honor and Rank Points."),
 ]
 
@@ -781,7 +781,8 @@ POST_LAUNCH_TOPICS += ["legacy", "camping"]
 # ------------------------------------------------------------------ 1.12: raids and beyond
 RAIDS_SHORT = "Barrow Deeps (10), Hyjal Summit (20) and Onyxia's Lair (40)"
 DEEP_DIVES["raids"] = ("Raid night", [
-    "**Three raids open Dec 9:** Barrow Deeps (10 players), Hyjal Summit (20) and the returning Onyxia's Lair (40).",
+    "**Three raids open Dec 9 at 3 PM PST (5 PM CST):** Barrow Deeps (10 players), Hyjal Summit (20) and the returning Onyxia's Lair (40).",
+    "**Weekly reset:** every raid, Onyxia included, resets Tuesdays at 7 AM PST in the Americas and Wednesdays at 5 AM CET in Europe.",
     "**Hyjal Summit** is set after Archimonde's defeat. Blizzard hasn't said where Taldramir, Forever's first legendary, comes from.",
     "**Barrow Deeps** has three entrances: Mount Hyjal, Winterspring and Blackmaw Hold. Use whichever is closest to your group.",
     "**Onyxia's Lair** keeps its classic attunement: the **Drakefire Amulet** quest chain. Start it before raid night, not on it.",
@@ -827,7 +828,7 @@ DUNGEONS = [
     ("Shaper's Terrace", "58–60", "Northern hills of Un'Goro Crater",
      "Gather Un'Goro power crystals before you go; the consoles inside use them."),
 ]
-RAIDS_INFO = "**Raids open Dec 9:** Barrow Deeps (10 players), Hyjal Summit (20 players) and the returning Onyxia's Lair (40 players)."
+RAIDS_INFO = "**Raids open Dec 9 at 3 PM PST (5 PM CST):** Barrow Deeps (10 players), Hyjal Summit (20 players) and the returning Onyxia's Lair (40 players)."
 
 
 # ------------------------------------------------------------------ 1.5: /addons
@@ -1294,6 +1295,15 @@ DID_YOU_KNOW += [
     ("vet", "Since Dec 4, Elder Bloodmane's Purge in Blackmaw Hold can no longer strip your buffs."),
 ]
 
+# ------------------------------------------------------------------ 1.12.24: facts pass, Dec 6
+# Blizzard: "World of Warcraft: Forever Raids Go Live December 9" (news.blizzard.com/en-us/article/24320506, Dec 3):
+# unlock Dec 9 at 3:00 pm PST globally; Americas reset Tuesdays 7:00 am PST. Short first lockout also in
+# halfbakedwarcraft.com and timesaver.gg.
+DID_YOU_KNOW += [
+    ("vet", "Onyxia is on a weekly lockout in Forever, resetting with the other raids instead of every five days."),
+    ("vet", "The first raid week in the Americas is short: raids unlock Wednesday Dec 9 at 3 PM PST and reset Tuesday Dec 15 at 7 AM PST, five days and 16 hours later."),
+]
+
 
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
@@ -1302,6 +1312,9 @@ DID_YOU_KNOW += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.24", "date": "2026-12-06", "title": "Raid unlock time",
+     "line": None, "internal": False,
+     "notes": ["Raids unlock Dec 9 at 3 PM PST (5 PM CST, 23:00 UTC), now in the Dec 9 post, /dates, the FAQ and the raid deep dive. New: weekly raid reset times, Onyxia on the weekly reset, and the short first raid week in the Americas."]},
     {"version": "1.12.23", "date": "2026-12-05", "title": "Dec 4 hotfixes",
      "line": None, "internal": False,
      "notes": ["New: the Dec 4 Hunter damage cuts (Arcane Shot, Hunter's Mark, Trueshot Aura, Lone Wolf, Volley, Summon Hawk), Strider Kick sharing a cooldown with Aimed Shot and Multi-Shot, and Elder Bloodmane's Purge no longer stripping buffs. Lone Wolf line updated to 15%."]},
