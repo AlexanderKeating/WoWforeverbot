@@ -586,6 +586,15 @@
    "note": ""
   },
   {
+   "text": "**Elemental: take Call of Thunder at 21** → Blizzard's Dec 7 tuning makes it also halve the mana cost of Lightning Bolt and Chain Lightning, so you drink less between pulls.",
+   "pool": "CLASSES.Shaman.leveling",
+   "source": "https://us.forums.blizzard.com/en/wow/t/2438971 https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/ https://www.mmo-champion.com/content/14757-WoW-Forever-Class-Tuning-December-4-7",
+   "added": "2026-12-07",
+   "verified": "2026-12-07",
+   "expires": null,
+   "note": ""
+  },
+  {
    "text": "**Enhancement: keep Strength and Attack Power gear from now on** → Blizzard is retuning Enhancement so Strength is always its best stat.",
    "pool": "CLASSES.Shaman.leveling",
    "source": "https://us.forums.blizzard.com/en/wow/t/2404092",
@@ -2508,6 +2517,33 @@
    "source": "",
    "added": null,
    "verified": null,
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "In Blizzard's Dec 7 tuning, Righteous Fury's threat bonus goes from 33% to 80% and Seal of Fury turns all of its damage into an absorb instead of half, while Seal of Fury, Judgement of Fury and Holy Shield deal about 18% less damage.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://us.forums.blizzard.com/en/wow/t/2438971 https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/ https://www.mmo-champion.com/content/14757-WoW-Forever-Class-Tuning-December-4-7",
+   "added": "2026-12-07",
+   "verified": "2026-12-07",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "In Blizzard's Dec 7 tuning, Rogues get a damage pass: Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture +18%, Mutilate up to 100% weapon damage with a 50% bonus on poisoned targets, and Hemorrhage up to 145% weapon damage (210% with a dagger).",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://us.forums.blizzard.com/en/wow/t/2438971 https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/ https://www.mmo-champion.com/content/14757-WoW-Forever-Class-Tuning-December-4-7",
+   "added": "2026-12-07",
+   "verified": "2026-12-07",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "In Blizzard's Dec 7 tuning, bear Druids get sturdier but less threatening: Natural Reaction gives up to 10% dodge, Thick Hide more armor and Lacerate twice the weapon damage per stack, while Maul, Lacerate and Primal Bite generate less threat.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://us.forums.blizzard.com/en/wow/t/2438971 https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/ https://www.mmo-champion.com/content/14757-WoW-Forever-Class-Tuning-December-4-7",
+   "added": "2026-12-07",
+   "verified": "2026-12-07",
    "expires": null,
    "note": ""
   },

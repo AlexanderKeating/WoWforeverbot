@@ -297,6 +297,7 @@ _DO = {
             "**Set up a Call of the Elements preset at 20** → one cast drops all four totems.",
             "**Imbue your weapon once when you log in** → imbues last an hour now, not 5 minutes.",
             "**Pair Rockbiter with Spirit Weapons as Enhancement** → you can off-tank small groups.",
+            "**Elemental: take Call of Thunder at 21** → Blizzard's Dec 7 tuning makes it also halve the mana cost of Lightning Bolt and Chain Lightning, so you drink less between pulls.",
             "**Enhancement: keep Strength and Attack Power gear from now on** → Blizzard is retuning Enhancement so Strength is always its best stat.",
             "**Keep Windfury Weapon on even under a Windfury Totem** → since Nov 12 a weapon imbue and a weapon totem work together.",
             "**Enhancement: put all 5 points in Maelstrom Weapon** → since Nov 12 each rank adds a proc per minute (6 up to 10), and every stack takes 20% off your next spell's cast time and mana at any rank.",

@@ -1304,6 +1304,16 @@ DID_YOU_KNOW += [
     ("vet", "The first raid week in the Americas is short: raids unlock Wednesday Dec 9 at 3 PM PST and reset Tuesday Dec 15 at 7 AM PST, five days and 16 hours later."),
 ]
 
+# ------------------------------------------------------------------ 1.12.25: facts pass, Dec 7
+# Blizzard (Kaivax): "Class Tuning Incoming – December 4 & 7" (us.forums.blizzard.com/en/wow/t/2438971): Hunter
+# changes Dec 4, the rest "on Monday, December 7". Transcribed by warcrafttavern.com and mmo-champion.com
+# (content/14757); Icy Veins drops the Garrote line, so Garrote stays out.
+DID_YOU_KNOW += [
+    ("vet", "In Blizzard's Dec 7 tuning, Rogues get a damage pass: Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture +18%, Mutilate up to 100% weapon damage with a 50% bonus on poisoned targets, and Hemorrhage up to 145% weapon damage (210% with a dagger)."),
+    ("vet", "In Blizzard's Dec 7 tuning, Righteous Fury's threat bonus goes from 33% to 80% and Seal of Fury turns all of its damage into an absorb instead of half, while Seal of Fury, Judgement of Fury and Holy Shield deal about 18% less damage."),
+    ("vet", "In Blizzard's Dec 7 tuning, bear Druids get sturdier but less threatening: Natural Reaction gives up to 10% dodge, Thick Hide more armor and Lacerate twice the weapon damage per stack, while Maul, Lacerate and Primal Bite generate less threat."),
+]
+
 
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
@@ -1312,6 +1322,9 @@ DID_YOU_KNOW += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.25", "date": "2026-12-07", "title": "Dec 7 class tuning",
+     "line": None, "internal": False,
+     "notes": ["New: Blizzard's Dec 7 pre-raid tuning for Rogues (Eviscerate, poisons, Rupture, Mutilate, Hemorrhage), Protection Paladins (Righteous Fury threat, Seal of Fury absorb), bear Druids (dodge, armor, Lacerate, lower threat) and Elemental Shamans (Call of Thunder halves Lightning Bolt and Chain Lightning mana cost)."]},
     {"version": "1.12.24", "date": "2026-12-06", "title": "Raid unlock time",
      "line": None, "internal": False,
      "notes": ["Raids unlock Dec 9 at 3 PM PST (5 PM CST, 23:00 UTC), now in the Dec 9 post, /dates, the FAQ and the raid deep dive. New: weekly raid reset times, Onyxia on the weekly reset, and the short first raid week in the Americas."]},
