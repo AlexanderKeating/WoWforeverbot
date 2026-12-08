@@ -588,9 +588,9 @@
   {
    "text": "**Elemental: take Call of Thunder at 21** → Blizzard's Dec 7 tuning makes it also halve the mana cost of Lightning Bolt and Chain Lightning, so you drink less between pulls.",
    "pool": "CLASSES.Shaman.leveling",
-   "source": "https://us.forums.blizzard.com/en/wow/t/2438971 https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/ https://www.mmo-champion.com/content/14757-WoW-Forever-Class-Tuning-December-4-7",
+   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
    "added": "2026-12-07",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "expires": null,
    "note": ""
   },
@@ -2523,27 +2523,27 @@
   {
    "text": "In Blizzard's Dec 7 tuning, Righteous Fury's threat bonus goes from 33% to 80% and Seal of Fury turns all of its damage into an absorb instead of half, while Seal of Fury, Judgement of Fury and Holy Shield deal about 18% less damage.",
    "pool": "DID_YOU_KNOW.vet",
-   "source": "https://us.forums.blizzard.com/en/wow/t/2438971 https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/ https://www.mmo-champion.com/content/14757-WoW-Forever-Class-Tuning-December-4-7",
+   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
    "added": "2026-12-07",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "expires": null,
    "note": ""
   },
   {
-   "text": "In Blizzard's Dec 7 tuning, Rogues get a damage pass: Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture +18%, Mutilate up to 100% weapon damage with a 50% bonus on poisoned targets, and Hemorrhage up to 145% weapon damage (210% with a dagger).",
+   "text": "In Blizzard's Dec 7 tuning, Rogues get a damage pass: Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture and Garrote +18%, Mutilate up to 100% weapon damage with a 50% bonus on poisoned targets, and Hemorrhage up to 145% weapon damage (210% with a dagger).",
    "pool": "DID_YOU_KNOW.vet",
-   "source": "https://us.forums.blizzard.com/en/wow/t/2438971 https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/ https://www.mmo-champion.com/content/14757-WoW-Forever-Class-Tuning-December-4-7",
-   "added": "2026-12-07",
-   "verified": "2026-12-07",
+   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20 ; https://www.mmo-champion.com/content/14757",
+   "added": "2026-12-08",
+   "verified": "2026-12-08",
    "expires": null,
    "note": ""
   },
   {
    "text": "In Blizzard's Dec 7 tuning, bear Druids get sturdier but less threatening: Natural Reaction gives up to 10% dodge, Thick Hide more armor and Lacerate twice the weapon damage per stack, while Maul, Lacerate and Primal Bite generate less threat.",
    "pool": "DID_YOU_KNOW.vet",
-   "source": "https://us.forums.blizzard.com/en/wow/t/2438971 https://www.warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7/ https://www.mmo-champion.com/content/14757-WoW-Forever-Class-Tuning-December-4-7",
+   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
    "added": "2026-12-07",
-   "verified": "2026-12-07",
+   "verified": "2026-12-08",
    "expires": null,
    "note": ""
   },
@@ -2859,6 +2859,42 @@
    "source": "https://us.forums.blizzard.com/en/wow/t/2403040/19 ; https://news.blizzard.com/en-us/article/24315281",
    "added": "2026-12-05",
    "verified": "2026-12-05",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "Since Dec 7, Lightning Mastery, Elemental's 31-point talent, is on a 2-minute cooldown instead of 3.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
+   "added": "2026-12-08",
+   "verified": "2026-12-08",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "Since Dec 7, Potion of Demon Slaying and Potion of Beast Slaying also grant ranged attack power against demons and beasts.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
+   "added": "2026-12-08",
+   "verified": "2026-12-08",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "Since Dec 7, Shadow Weaving gives 3% Shadow damage per stack instead of 2%, and Improved Mind Flay ramps each tick by 18/25% instead of 10/20%.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
+   "added": "2026-12-08",
+   "verified": "2026-12-08",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "Since Dec 7, bind-on-pickup boss loot in dungeons, the Dire Maul Tribute chest included, only goes to players who were there when the boss died.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
+   "added": "2026-12-08",
+   "verified": "2026-12-08",
    "expires": null,
    "note": ""
   },
@@ -4192,6 +4228,15 @@
    "added": "2026-11-09",
    "verified": "2026-11-09",
    "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Priest or Hunter? Open your talents before raid night** → on Dec 7 Blizzard removed early-development talents that were wrongly available and refunded the points spent on them.",
+   "pool": "TIPS.leveling",
+   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
+   "added": "2026-12-08",
+   "verified": "2026-12-08",
+   "expires": "2026-12-15",
    "note": ""
   },
   {

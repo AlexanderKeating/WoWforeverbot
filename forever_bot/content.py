@@ -1307,11 +1307,26 @@ DID_YOU_KNOW += [
 # ------------------------------------------------------------------ 1.12.25: facts pass, Dec 7
 # Blizzard (Kaivax): "Class Tuning Incoming – December 4 & 7" (us.forums.blizzard.com/en/wow/t/2438971): Hunter
 # changes Dec 4, the rest "on Monday, December 7". Transcribed by warcrafttavern.com and mmo-champion.com
-# (content/14757); Icy Veins drops the Garrote line, so Garrote stays out.
+# (content/14757). Confirmed live by "WoW: Forever Hotfixes - December 7, 2026" (us.forums.blizzard.com/en/wow/t/2403040/20,
+# Kaivax, Dec 8 01:19 UTC), which also lists Garrote +18%, so Garrote is now in the Rogue line.
 DID_YOU_KNOW += [
-    ("vet", "In Blizzard's Dec 7 tuning, Rogues get a damage pass: Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture +18%, Mutilate up to 100% weapon damage with a 50% bonus on poisoned targets, and Hemorrhage up to 145% weapon damage (210% with a dagger)."),
+    ("vet", "In Blizzard's Dec 7 tuning, Rogues get a damage pass: Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture and Garrote +18%, Mutilate up to 100% weapon damage with a 50% bonus on poisoned targets, and Hemorrhage up to 145% weapon damage (210% with a dagger)."),
     ("vet", "In Blizzard's Dec 7 tuning, Righteous Fury's threat bonus goes from 33% to 80% and Seal of Fury turns all of its damage into an absorb instead of half, while Seal of Fury, Judgement of Fury and Holy Shield deal about 18% less damage."),
     ("vet", "In Blizzard's Dec 7 tuning, bear Druids get sturdier but less threatening: Natural Reaction gives up to 10% dodge, Thick Hide more armor and Lacerate twice the weapon damage per stack, while Maul, Lacerate and Primal Bite generate less threat."),
+]
+
+
+# ------------------------------------------------------------------ 1.12.26: facts pass, Dec 8
+# Blizzard: "WoW: Forever Hotfixes - December 7, 2026" (us.forums.blizzard.com/en/wow/t/2403040/20, Kaivax,
+# Dec 8 01:19 UTC; also news.blizzard.com/en-us/article/24315281 and Wowhead's Forever blue tracker).
+TIPS["leveling"] += [
+    "**Priest or Hunter? Open your talents before raid night** → on Dec 7 Blizzard removed early-development talents that were wrongly available and refunded the points spent on them.",
+]
+DID_YOU_KNOW += [
+    ("vet", "Since Dec 7, bind-on-pickup boss loot in dungeons, the Dire Maul Tribute chest included, only goes to players who were there when the boss died."),
+    ("vet", "Since Dec 7, Potion of Demon Slaying and Potion of Beast Slaying also grant ranged attack power against demons and beasts."),
+    ("vet", "Since Dec 7, Shadow Weaving gives 3% Shadow damage per stack instead of 2%, and Improved Mind Flay ramps each tick by 18/25% instead of 10/20%."),
+    ("vet", "Since Dec 7, Lightning Mastery, Elemental's 31-point talent, is on a 2-minute cooldown instead of 3."),
 ]
 
 
@@ -1322,6 +1337,9 @@ DID_YOU_KNOW += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.26", "date": "2026-12-08", "title": "Dec 7 hotfixes",
+     "line": None, "internal": False,
+     "notes": ["Blizzard's Dec 7 hotfix post confirms the class tuning is live. New: refunded Priest and Hunter talent points, bind-on-pickup dungeon loot only for players at the kill, Demon and Beast Slaying potions giving ranged attack power, Shadow Weaving and Improved Mind Flay buffs, and a 2-minute Lightning Mastery. Rogue line adds Garrote +18%."]},
     {"version": "1.12.25", "date": "2026-12-07", "title": "Dec 7 class tuning",
      "line": None, "internal": False,
      "notes": ["New: Blizzard's Dec 7 pre-raid tuning for Rogues (Eviscerate, poisons, Rupture, Mutilate, Hemorrhage), Protection Paladins (Righteous Fury threat, Seal of Fury absorb), bear Druids (dodge, armor, Lacerate, lower threat) and Elemental Shamans (Call of Thunder halves Lightning Bolt and Chain Lightning mana cost)."]},
