@@ -730,15 +730,6 @@
    "note": ""
   },
   {
-   "text": "**Did \"Summon Felsteed\" before Nov 9? Summon the Felsteed once** → that grants the riding skill the quest skipped.",
-   "pool": "CLASSES.Warlock.leveling",
-   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-9-2026/2403040",
-   "added": "2026-11-10",
-   "verified": "2026-11-10",
-   "expires": "2026-12-09",
-   "note": ""
-  },
-  {
    "text": "**Do the free Summon Felsteed class quest at 40 instead of buying a mount** → save the gold for training and gear.",
    "pool": "CLASSES.Warlock.leveling",
    "source": "https://conquestcapped.com/guides/wow-forever/wow-forever-warlock-quests/ ; U4N Forever Warlock guide (Nov 23 run)",
@@ -766,11 +757,11 @@
    "note": ""
   },
   {
-   "text": "**Pets scale with your stats**, but launch tuning cut pet health to 2 per point of your Stamina (was 7.5). A Nov 6 hotfix gave the Voidwalker about 40 more base health, and on Nov 10 the Imp, Voidwalker, Succubus and Incubus got about 15% more.",
+   "text": "**Pets scale with your stats**, but launch tuning cut pet health to 2 per point of your Stamina (was 7.5). A Nov 6 hotfix gave the Voidwalker about 40 more base health, on Nov 10 the Imp, Voidwalker, Succubus and Incubus got about 15% more, and on Dec 8 every pet got 25% more base health and health scaling (with 20% less auto-attack damage).",
    "pool": "CLASSES.Warlock.new",
-   "source": "https://us.forums.blizzard.com/en/wow/t/2403040 ; https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-10-2026 ; https://us.forums.blizzard.com/en/wow/t/2403040/6",
-   "added": null,
-   "verified": "2026-11-11",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040",
+   "added": "2026-12-09",
+   "verified": "2026-12-09",
    "expires": null,
    "note": ""
   },
@@ -1765,6 +1756,15 @@
    "note": ""
   },
   {
+   "text": "**Barrow Deeps' last three bosses** are behind the Brooch of the Wardens: the first five bosses drop its fragments, and it also needs Watchers reputation (Blizzard hasn't said how much).",
+   "pool": "DEEP_DIVES.raids",
+   "source": "https://www.shanethegamer.com/news/wow-forever-raids-open-today-week-one-bosses-tank-changes/ https://wowforever.vi.ki/raids https://metammo.com/wow-forever/raids",
+   "added": "2026-12-09",
+   "verified": "2026-12-09",
+   "expires": null,
+   "note": ""
+  },
+  {
    "text": "**Barrow Deeps** has three entrances: Mount Hyjal, Winterspring and Blackmaw Hold. Use whichever is closest to your group.",
    "pool": "DEEP_DIVES.raids",
    "source": "",
@@ -1810,11 +1810,11 @@
    "note": ""
   },
   {
-   "text": "**Three raids open Dec 9 at 3 PM PST (5 PM CST):** Barrow Deeps (10 players), Hyjal Summit (20) and the returning Onyxia's Lair (40).",
+   "text": "**Three raids, unlocked Dec 9 at 3 PM PST (5 PM CST):** Barrow Deeps (10 players), Hyjal Summit (20) and the returning Onyxia's Lair (40).",
    "pool": "DEEP_DIVES.raids",
    "source": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9",
-   "added": "2026-12-06",
-   "verified": "2026-12-06",
+   "added": "2026-12-09",
+   "verified": "2026-12-09",
    "expires": null,
    "note": ""
   },
@@ -1918,11 +1918,11 @@
    "note": ""
   },
   {
-   "text": "Undead Touch of the Grave now has a 15-second internal cooldown, down from 25, and since Dec 1 it can't trigger on targets in breakable crowd control or roots, like Frost Nova.",
+   "text": "Undead Touch of the Grave now has a 15-second internal cooldown, down from 25, since Dec 1 it can't trigger on targets in breakable crowd control or roots, like Frost Nova, and since Dec 8 it hits for 4% of your maximum health instead of 5%.",
    "pool": "DID_YOU_KNOW.horde",
-   "source": "https://us.forums.blizzard.com/en/wow/t/2403040 ; https://news.blizzard.com/en-us/article/24315281 ; https://patchbot.io/games/world-of-warcraft-forever/articles/2455-hotfixes-december-1-2026",
-   "added": "2026-12-02",
-   "verified": "2026-12-02",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040",
+   "added": "2026-12-09",
+   "verified": "2026-12-09",
    "expires": null,
    "note": ""
   },
@@ -2854,11 +2854,11 @@
    "note": ""
   },
   {
-   "text": "Since Dec 4, Hunters hit softer across every spec: Arcane Shot does about 30% less damage, Hunter's Mark gives 90 Ranged Attack Power instead of 143, Trueshot Aura 90 instead of 100, Lone Wolf 15% instead of 20%, Volley has a 30-second cooldown and Summon Hawk does about 25% less.",
+   "text": "Since Dec 4, Hunters hit softer across every spec: Arcane Shot does about 30% less damage, Hunter's Mark gives 90 Ranged Attack Power instead of 143, Trueshot Aura 90 instead of 100, Lone Wolf 15% instead of 20%, Volley has a 30-second cooldown and Summon Hawk does less (partly restored Dec 8).",
    "pool": "DID_YOU_KNOW.vet",
-   "source": "https://us.forums.blizzard.com/en/wow/t/2403040/19 ; https://news.blizzard.com/en-us/article/24315281",
-   "added": "2026-12-05",
-   "verified": "2026-12-05",
+   "source": "",
+   "added": null,
+   "verified": null,
    "expires": null,
    "note": ""
   },
@@ -2895,6 +2895,33 @@
    "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
    "added": "2026-12-08",
    "verified": "2026-12-08",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "Since Dec 8, Craftsman's Writs are one-time quests instead of dailies, and pay more: Journeyman 175 reputation and up to 1 gold, Expert 225 and 2g 50s, Artisan 300 and 6 gold.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040",
+   "added": "2026-12-09",
+   "verified": "2026-12-09",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "Since Dec 8, Healthstones and healing items like the Recombobulators heal 25% more, and absorbs like the Arena Grand Master and Gnomish Harm Prevention Belt soak 25% more.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040",
+   "added": "2026-12-09",
+   "verified": "2026-12-09",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "Since Dec 8, Hunter and Warlock pets have 25% more base health and health scaling but 20% less auto-attack damage, Mend Pet and Health Funnel heal 25% more, and Hunter pets use your ranged hit chance.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040",
+   "added": "2026-12-09",
+   "verified": "2026-12-09",
    "expires": null,
    "note": ""
   },
@@ -3063,10 +3090,10 @@
   {
    "text": "Since Nov 25, Rogue poisons and Blinding Powder are temporarily bind-on-pickup, so for now you can't trade them or sell them on the Auction House.",
    "pool": "DID_YOU_KNOW.vet",
-   "source": "https://news.blizzard.com/en-us/article/24315281 (Nov 25 section; Dec 1 section doesn't lift it)",
+   "source": "https://news.blizzard.com/en-us/article/24315281 (Nov 25 section; Dec 1-8 sections don't lift it); classicwowforever.com/blue-tracker/rogue (still listed as unfixed, Dec 8)",
    "added": "2026-11-26",
-   "verified": "2026-12-02",
-   "expires": "2026-12-09",
+   "verified": "2026-12-09",
+   "expires": "2026-12-16",
    "note": ""
   },
   {
@@ -3799,15 +3826,6 @@
    "note": ""
   },
   {
-   "text": "**Don't vendor or delete gear you might want back** → Blizzard switched off Item Restoration on Nov 11 while it fixes a critical bug, so there's no undo for now.",
-   "pool": "TIPS.gold",
-   "source": "https://news.blizzard.com/en-us/article/24315281 (Nov 11 bullet; nothing newer through Dec 1)",
-   "added": "2026-11-12",
-   "verified": "2026-12-02",
-   "expires": "2026-12-09",
-   "note": "Nov 26: Blizzard's article through Nov 25 still has only the Nov 11 disabled bullet; extended a week"
-  },
-  {
    "text": "**Hit Honored with your home faction before buying riding** → the beta took 10% off riding and your race's mounts, and Legacy Bartering took up to 10% more off mounts.",
    "pool": "TIPS.gold",
    "source": "",
@@ -3934,11 +3952,11 @@
    "note": ""
   },
   {
-   "text": "**Clear Onyxia, all 13 Hyjal Summit bosses and all 8 Barrow Deeps bosses** → each is a Legacy Point once raids open Dec 9.",
+   "text": "**Clear Onyxia, all 13 Hyjal Summit bosses and all 8 Barrow Deeps bosses** → each is a Legacy Point.",
    "pool": "TIPS.legacy",
-   "source": "",
-   "added": null,
-   "verified": null,
+   "source": "unchanged from the pre-raid line (no source on record); date dropped now that raids are unlocked",
+   "added": "2026-12-09",
+   "verified": "2026-12-09",
    "expires": null,
    "note": ""
   },
@@ -4335,6 +4353,15 @@
    "source": "",
    "added": null,
    "verified": null,
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Hold your Waylaid Crates for Dokimi and Marcy Baker's new quests** → since Dec 8 \"You're Hired!\" (3 more stocked crates) gives 3,000 reputation and \"Special Deliveries\" (3 Craftsman's Writs) 4,000, plus Merchant's Favor and a Sealed Writ each.",
+   "pool": "TIPS.professions",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040",
+   "added": "2026-12-09",
+   "verified": "2026-12-09",
    "expires": null,
    "note": ""
   },
@@ -4749,6 +4776,15 @@
    "source": "",
    "added": null,
    "verified": null,
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Paladin or Warlock with no Apprentice Riding after your level-40 class mount quests? Summon the class mount once** → since Dec 8 that grants the missing skill.",
+   "pool": "TIPS.travel",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040",
+   "added": "2026-12-09",
+   "verified": "2026-12-09",
    "expires": null,
    "note": ""
   },

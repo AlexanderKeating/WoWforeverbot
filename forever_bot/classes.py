@@ -184,7 +184,7 @@ CLASSES = {
         "races": "Orc · Troll (new) · Undead",
         "role": "Damage over time, demons and fear. A Warlock won the $100K beta duel tournament.",
         "new": [
-            "**Pets scale with your stats**, but launch tuning cut pet health to 2 per point of your Stamina (was 7.5). A Nov 6 hotfix gave the Voidwalker about 40 more base health, and on Nov 10 the Imp, Voidwalker, Succubus and Incubus got about 15% more.",
+            "**Pets scale with your stats**, but launch tuning cut pet health to 2 per point of your Stamina (was 7.5). A Nov 6 hotfix gave the Voidwalker about 40 more base health, on Nov 10 the Imp, Voidwalker, Succubus and Incubus got about 15% more, and on Dec 8 every pet got 25% more base health and health scaling (with 20% less auto-attack damage).",
             "Curse of Agony and Curse of Doom are now **Banes**: one Bane per Warlock per target.",
             "Firestone and Spellstone are weapon imbues that stack with Wizard Oil.",
             "**Soul Link** is a 21-point talent; **Demonic Pact** (31) keeps Demonic Sacrifice when you swap pets.",
@@ -323,7 +323,6 @@ _DO = {
     "Warlock": {
         "leveling": [
             "**Do the free Summon Felsteed class quest at 40 instead of buying a mount** → save the gold for training and gear.",
-            "**Did \"Summon Felsteed\" before Nov 9? Summon the Felsteed once** → that grants the riding skill the quest skipped.",
             "**Finish low targets with Drain Soul** → the kill gives you a Soul Shard; damage ticks alone rarely do since launch tuning.",
             "**Stack some Spirit** → Life Tap scales with it, so you sit to drink less.",
             "**Affliction: get Corruption, Siphon Life and Bane of Agony up before Wrack or Drain Life** → since Nov 10 each one adds to Soul Siphon's bonus (up to 36%), and Wrack makes them tick twice as fast.",
