@@ -1150,7 +1150,6 @@ DID_YOU_KNOW += [
     ("vet", "Since Nov 13, stuns between players and creatures have diminishing returns in both directions; before the fix they had none."),
     ("vet", "Since Nov 13, Windfury Totem can proc from melee abilities that don't use your main-hand weapon. The off-hand strikes of Whirlwind and Mutilate still can't trigger it."),
     ("vet", "Since Nov 13, the Warrior's Berserker Rage removes Sap, not just fear."),
-    ("vet", "Since Nov 13, the Channeler's Ring has spell power instead of Spirit and the Blessed Band of Light lost its hit. Until raids open on Dec 9, Pix Xizzix will swap a Blessed Band for a Channeler's Ring, and the swap can't be undone."),
 ]
 
 # ------------------------------------------------------------------ 1.12.10: facts pass, Nov 16
@@ -1345,6 +1344,19 @@ DID_YOU_KNOW += [
 ]
 
 
+# ------------------------------------------------------------------ 1.12.28: facts pass, Dec 10
+# Blizzard: "WoW: Forever Hotfixes - December 9, 2026" (news.blizzard.com/en-us/article/24315281, Kaivax,
+# Dec 9 13:48 PT; reposted by mmo-champion.com/content/14772 and classicwowforever.com's blue tracker).
+TIPS["leveling"] += [
+    "**Leveling an alt? Be in a capital when a world buff goes up** → since Dec 9 Warchief's Blessing and Might of Stormwind no longer reach Durotar, The Barrens, Elwynn, Westfall or Redridge, but they and Rallying Cry of the Dragonslayer now cover all six capitals.",
+]
+DID_YOU_KNOW += [
+    ("vet", "Since Dec 9, Enchant Bracer - Lesser Deflection and Enchant Necklace - Deflection give the +5 Defense their tooltips promise instead of +2."),
+    ("vet", "Since Dec 9, Grand Crusader Dathrohan in Stratholme always transforms at 40% health, and Premium Grimm Tobacco reliably spawns Ezra Grimm."),
+    ("vet", "Darkmoon Faire Decks work in Forever as of Blizzard's Dec 9 hotfixes."),
+]
+
+
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
 # What's new page (foreversherpa.github.io/whatsnew.html). Newest first. "line" is the one-liner a
@@ -1352,6 +1364,9 @@ DID_YOU_KNOW += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.28", "date": "2026-12-10", "title": "Dec 9 hotfixes",
+     "line": None, "internal": False,
+     "notes": ["New from Blizzard's Dec 9 hotfixes: Warchief's Blessing, Might of Stormwind and Rallying Cry now reach all six capitals and no longer the starter zones, Deflection enchants give their full +5 Defense, Stratholme's Dathrohan and Ezra Grimm fixes, and working Darkmoon Faire Decks. Dropped the expired Channeler's Ring swap line."]},
     {"version": "1.12.27", "date": "2026-12-09", "title": "Dec 8 hotfixes and raid day",
      "line": None, "internal": False,
      "notes": ["New from Blizzard's Dec 8 hotfixes: tougher Hunter and Warlock pets, Healthstones and healing items +25%, bigger Craftsman's Writ rewards and two new crate quests, and the Apprentice Riding fix for Paladin and Warlock class mounts. Touch of the Grave now hits for 4% of max health. Raids rundown adds the Brooch of the Wardens gate on Barrow Deeps' last three bosses. Dropped the outdated Item Restoration warning: Blizzard switched it back on Nov 16."]},

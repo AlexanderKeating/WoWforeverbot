@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.12.28 (2026-12-10)
+Rolling facts check. New Blizzard post since the last run: "WoW: Forever Hotfixes - December 9, 2026" (news.blizzard.com/en-us/article/24315281, Kaivax, Dec 9 13:48 PT; reposted by mmo-champion.com/content/14772 and classicwowforever.com's blue tracker). World buffs move from the starter zones to all six capitals, Deflection enchants fixed, Stratholme and quest fixes. Nothing in the bot contradicted it (checked world buff, Darkmoon, Deflection, Stratholme, Bloody Missive and Alcaz lines).
+- **New lines (Dec 9 post):** leveling tip (alts: be in a capital when a world buff goes up; Warchief's Blessing and Might of Stormwind no longer reach Durotar, The Barrens, Elwynn, Westfall or Redridge, but they and Rallying Cry of the Dragonslayer now cover all six capitals); did-you-knows: Lesser Deflection and Necklace Deflection give +5 Defense instead of +2; Dathrohan always transforms at 40% and Premium Grimm Tobacco reliably spawns Ezra Grimm; Darkmoon Faire Decks work as of Dec 9.
+- **Retired:** Channeler's Ring swap line (expired Dec 9; deleting it no longer trips the tests).
+- **Not added:** "The Man in the Iron Chains" turn-in, Paladin Bloody Missive from Bartender Lillian, "Release Them" loot timer, Magregan Deepshadow respawn, "Wet Job" gamepad fix (narrow).
+- **Kept:** Rogue poisons and Blinding Powder bind-on-pickup (expires Dec 16): the Dec 9 post doesn't lift it and classicwowforever.com's tracker still lists it as unfixed. The Nov 23 "world buffs drop on raid entry" line stays; Dec 9 doesn't change it.
+- **Re-verified:** the 15 "due" lines are the same countdown-only deep dives that no longer post plus the Priest/Rogue/Warrior beta tournament lines (one source); nothing changed or retired.
+- **Base branch:** stacked on facts/2026-12-09-deep (1.12.27, unshipped), which stacks on 12-08, 12-07, 12-06, 12-05, 12-04 and 12-02-deep.
+
 ## 1.12.27 (2026-12-09)
 Rolling facts check, Wednesday deep pass. New Blizzard post since the last run: "WoW: Forever Hotfixes - December 8, 2026" (news.blizzard.com/en-us/article/24315281; us.forums.blizzard.com/en/wow/t/2403040; Wowhead's Forever blue tracker matches). Hunter and Warlock pet changes, the Stamina follow-up for healing and absorb items, a Craftsman's Writ overhaul, the Paladin/Warlock Apprentice Riding fix, and a Touch of the Grave damage cut.
 - **Item Restoration tip (retired, was wrong):** "Blizzard switched off Item Restoration on Nov 11 … there's no undo for now" → removed. Blizzard Customer Support said on Nov 16 that "the item restoration service is once again available" (eu.forums.blizzard.com/en/wow/t/642380); the 1.12.13 run missed it.

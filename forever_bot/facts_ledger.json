@@ -2314,6 +2314,15 @@
    "note": ""
   },
   {
+   "text": "Darkmoon Faire Decks work in Forever as of Blizzard's Dec 9 hotfixes.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026 https://www.mmo-champion.com/content/14772-WoW-Forever-Hotfixes-December-9-2026",
+   "added": "2026-12-10",
+   "verified": "2026-12-10",
+   "expires": null,
+   "note": ""
+  },
+  {
    "text": "Darkspear Islands is for levels 30–60, and the first team to 2,000 points wins.",
    "pool": "DID_YOU_KNOW.vet",
    "source": "",
@@ -2926,6 +2935,24 @@
    "note": ""
   },
   {
+   "text": "Since Dec 9, Enchant Bracer - Lesser Deflection and Enchant Necklace - Deflection give the +5 Defense their tooltips promise instead of +2.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026 https://www.mmo-champion.com/content/14772-WoW-Forever-Hotfixes-December-9-2026",
+   "added": "2026-12-10",
+   "verified": "2026-12-10",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "Since Dec 9, Grand Crusader Dathrohan in Stratholme always transforms at 40% health, and Premium Grimm Tobacco reliably spawns Ezra Grimm.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026 https://www.mmo-champion.com/content/14772-WoW-Forever-Hotfixes-December-9-2026",
+   "added": "2026-12-10",
+   "verified": "2026-12-10",
+   "expires": null,
+   "note": ""
+  },
+  {
    "text": "Since Nov 12, Enhancement's Mental Dexterity turns 33/66/100% of your Intellect into Attack Power, down from 50/100/150%.",
    "pool": "DID_YOU_KNOW.vet",
    "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-11-2026/2403040/9",
@@ -2959,15 +2986,6 @@
    "added": "2026-11-14",
    "verified": "2026-11-14",
    "expires": null,
-   "note": ""
-  },
-  {
-   "text": "Since Nov 13, the Channeler's Ring has spell power instead of Spirit and the Blessed Band of Light lost its hit. Until raids open on Dec 9, Pix Xizzix will swap a Blessed Band for a Channeler's Ring, and the swap can't be undone.",
-   "pool": "DID_YOU_KNOW.vet",
-   "source": "https://worldofwarcraft.blizzard.com/en-us/news/24315281",
-   "added": "2026-11-16",
-   "verified": "2026-11-16",
-   "expires": "2026-12-09",
    "note": ""
   },
   {
@@ -4182,6 +4200,15 @@
    "source": "https://us.forums.blizzard.com/en/wow/t/2416343 ; https://www.icy-veins.com/wow-forever/news/level-difference-needed-to-remove-enemy-xp-in-dungeons-increased/ ; https://foreverchanges.pro/patch-notes",
    "added": "2026-11-16",
    "verified": "2026-11-16",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Leveling an alt? Be in a capital when a world buff goes up** → since Dec 9 Warchief's Blessing and Might of Stormwind no longer reach Durotar, The Barrens, Elwynn, Westfall or Redridge, but they and Rallying Cry of the Dragonslayer now cover all six capitals.",
+   "pool": "TIPS.leveling",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026 https://www.mmo-champion.com/content/14772-WoW-Forever-Hotfixes-December-9-2026",
+   "added": "2026-12-10",
+   "verified": "2026-12-10",
    "expires": null,
    "note": ""
   },
