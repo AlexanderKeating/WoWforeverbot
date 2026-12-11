@@ -1810,6 +1810,24 @@
    "note": ""
   },
   {
+   "text": "**Softer since Dec 10:** every enemy in Barrow Deeps and Hyjal Summit does 25% less melee damage, and many early and mid bosses lost 10–20% of their health. Blizzard wants groups who clear Upper Blackrock Spire, Stratholme, Scholomance and Shaper's Terrace to make real progress on a first visit.",
+   "pool": "DEEP_DIVES.raids",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-10-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040 https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1",
+   "added": "2026-12-11",
+   "verified": "2026-12-11",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**The Wild King Must Die** gives no rewards right now. Blizzard plans the fix next week and will grant the rewards by hotfix to anyone who finishes it first, so turn it in anyway.",
+   "pool": "DEEP_DIVES.raids",
+   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1 https://classicwowforever.com/blue-tracker/",
+   "added": "2026-12-11",
+   "verified": "2026-12-11",
+   "expires": "2026-12-18",
+   "note": ""
+  },
+  {
    "text": "**Three raids, unlocked Dec 9 at 3 PM PST (5 PM CST):** Barrow Deeps (10 players), Hyjal Summit (20) and the returning Onyxia's Lair (40).",
    "pool": "DEEP_DIVES.raids",
    "source": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9",
@@ -2823,6 +2841,15 @@
    "source": "https://us.forums.blizzard.com/en/wow/t/2403040 ; https://news.blizzard.com/en-us/article/24315281 ; https://patchbot.io/games/world-of-warcraft-forever/articles/2455-hotfixes-december-1-2026",
    "added": "2026-12-02",
    "verified": "2026-12-02",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "Since Dec 10, Rend Blackhand, Pyroguard Emberseer and Lord Valthalak in Blackrock Spire count as Elite, and the Chromatic Elite Guards respawn with General Drakkisath.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-10-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040",
+   "added": "2026-12-11",
+   "verified": "2026-12-11",
    "expires": null,
    "note": ""
   },
@@ -4573,6 +4600,15 @@
    "note": ""
   },
   {
+   "text": "**Grab the flag in Warsong Gulch** → since Dec 10 each capture is worth 180 honor instead of 80.",
+   "pool": "TIPS.pvp",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-10-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040",
+   "added": "2026-12-11",
+   "verified": "2026-12-11",
+   "expires": null,
+   "note": ""
+  },
+  {
    "text": "**Head to the Darkspear Raiders base at the Merchant Coast in the Barrens** → that's where you queue for Darkspear Islands.",
    "pool": "TIPS.pvp",
    "source": "",
@@ -4587,6 +4623,15 @@
    "source": "",
    "added": null,
    "verified": null,
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Hunter in a premade? Lay traps on the flag carrier alongside the other Hunters** → since Dec 10 each Hunter's Explosive Trap and Frost Trap can sit on the same target at once, Explosive Trap hits reliably, and it triggers Entrapment.",
+   "pool": "TIPS.pvp",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-10-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040",
+   "added": "2026-12-11",
+   "verified": "2026-12-11",
    "expires": null,
    "note": ""
   },

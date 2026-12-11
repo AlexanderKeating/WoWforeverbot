@@ -1357,6 +1357,23 @@ DID_YOU_KNOW += [
 ]
 
 
+# ------------------------------------------------------------------ 1.12.29: facts pass, Dec 11
+# Blizzard: "WoW: Forever Hotfixes - December 10, 2026" (news.blizzard.com/en-us/article/24315281;
+# us.forums.blizzard.com/en/wow/t/2403040) and Kaivax's "WoW Forever Raid Adjustments – December 10"
+# (us.forums.blizzard.com/en/wow/t/2446356; copied by classicwowforever.com's blue tracker).
+DEEP_DIVES["raids"][1].extend([
+    "**Softer since Dec 10:** every enemy in Barrow Deeps and Hyjal Summit does 25% less melee damage, and many early and mid bosses lost 10–20% of their health. Blizzard wants groups who clear Upper Blackrock Spire, Stratholme, Scholomance and Shaper's Terrace to make real progress on a first visit.",
+    "**The Wild King Must Die** gives no rewards right now. Blizzard plans the fix next week and will grant the rewards by hotfix to anyone who finishes it first, so turn it in anyway.",
+])
+TIPS["pvp"] += [
+    "**Grab the flag in Warsong Gulch** → since Dec 10 each capture is worth 180 honor instead of 80.",
+    "**Hunter in a premade? Lay traps on the flag carrier alongside the other Hunters** → since Dec 10 each Hunter's Explosive Trap and Frost Trap can sit on the same target at once, Explosive Trap hits reliably, and it triggers Entrapment.",
+]
+DID_YOU_KNOW += [
+    ("vet", "Since Dec 10, Rend Blackhand, Pyroguard Emberseer and Lord Valthalak in Blackrock Spire count as Elite, and the Chromatic Elite Guards respawn with General Drakkisath."),
+]
+
+
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
 # What's new page (foreversherpa.github.io/whatsnew.html). Newest first. "line" is the one-liner a
@@ -1364,6 +1381,9 @@ DID_YOU_KNOW += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.29", "date": "2026-12-11", "title": "Dec 10 hotfixes",
+     "line": None, "internal": False,
+     "notes": ["New from Blizzard's Dec 10 hotfixes: Barrow Deeps and Hyjal Summit are softer (25% less enemy melee damage, lower boss health), The Wild King Must Die rewards are coming by hotfix, Warsong Gulch flag captures give 180 honor, Hunter trap fixes, and Blackrock Spire's Rend, Emberseer and Valthalak now count as Elite."]},
     {"version": "1.12.28", "date": "2026-12-10", "title": "Dec 9 hotfixes",
      "line": None, "internal": False,
      "notes": ["New from Blizzard's Dec 9 hotfixes: Warchief's Blessing, Might of Stormwind and Rallying Cry now reach all six capitals and no longer the starter zones, Deflection enchants give their full +5 Defense, Stratholme's Dathrohan and Ezra Grimm fixes, and working Darkmoon Faire Decks. Dropped the expired Channeler's Ring swap line."]},
