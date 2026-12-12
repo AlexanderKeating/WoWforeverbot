@@ -1374,6 +1374,23 @@ DID_YOU_KNOW += [
 ]
 
 
+# ------------------------------------------------------------------ 1.12.30: facts pass, Dec 12
+# Blizzard: "WoW: Forever Hotfixes - December 11, 2026" (news.blizzard.com/en-us/article/24315281;
+# us.forums.blizzard.com/en/wow/t/2403040; seramate.com's blue tracker copy matches).
+TIPS["leveling"] += [
+    "**Leveling a Priest, Mage or Warlock? Lean on your low-rank shields and Drain Life** → since Dec 11 Power Word: Shield ranks 1–6 absorb 30% more, Mana Shield ranks 1–4 and Ice Barrier ranks 1–2 20% more, and Drain Life ranks 1–4 drains 20% more. Max ranks are unchanged.",
+]
+TIPS["professions"] += [
+    "**Alchemists: redo your Flask of the Titans math** → since Dec 11 it takes 20 Gromsblood (was 30) and 6 Stonescale Oil (was 10), and every 30-minute stat elixir now lasts an hour, so raiders use half as many.",
+]
+DEEP_DIVES["raids"][1].extend([
+    "**Anara Chillwind (Hyjal Summit), since Dec 11:** Singularity, Starfall and Lunar Venting hit 35% softer, Singularity and Starfall can now be resisted, and Lunar Mark hits 5 targets instead of 6 on a longer cooldown.",
+])
+DID_YOU_KNOW += [
+    ("vet", "Since Dec 11, Damaged Undermine Supply Crates drop more materials, weighted toward raiding herbs, and can hold Dark Rune and Death Lotus. Raw Winter Squid, Stonescale Eel, Devilsaur Leather and Huge Emerald are out."),
+]
+
+
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
 # What's new page (foreversherpa.github.io/whatsnew.html). Newest first. "line" is the one-liner a
@@ -1381,6 +1398,9 @@ DID_YOU_KNOW += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.30", "date": "2026-12-12", "title": "Dec 11 hotfixes",
+     "line": None, "internal": False,
+     "notes": ["New from Blizzard's Dec 11 hotfixes: stronger low-rank Power Word: Shield, Mana Shield, Ice Barrier and Drain Life for leveling, cheaper Flask of the Titans and hour-long stat elixirs, a softer Anara Chillwind in Hyjal Summit, and better Damaged Undermine Supply Crates."]},
     {"version": "1.12.29", "date": "2026-12-11", "title": "Dec 10 hotfixes",
      "line": None, "internal": False,
      "notes": ["New from Blizzard's Dec 10 hotfixes: Barrow Deeps and Hyjal Summit are softer (25% less enemy melee damage, lower boss health), The Wild King Must Die rewards are coming by hotfix, Warsong Gulch flag captures give 180 honor, Hunter trap fixes, and Blackrock Spire's Rend, Emberseer and Valthalak now count as Elite."]},

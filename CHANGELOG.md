@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.12.30 (2026-12-12)
+Rolling facts check. New Blizzard post since the last run: "WoW: Forever Hotfixes - December 11, 2026" (news.blizzard.com/en-us/article/24315281; us.forums.blizzard.com/en/wow/t/2403040; seramate.com's blue tracker copy matches). Low-rank absorb and Drain Life buffs for leveling, Anara Chillwind tuning in Hyjal Summit, cheaper raid consumables with longer elixirs, and a better Damaged Undermine Supply Crate. Nothing in the bot contradicted it (checked Power Word: Shield, Mana Shield, Ice Barrier, Drain Life, elixir, flask and Hyjal lines; class cards and keybinds only name the spells).
+- **New line (leveling tip):** Priest/Mage/Warlock: Power Word: Shield ranks 1–6 +30%, Mana Shield ranks 1–4 and Ice Barrier ranks 1–2 +20%, Drain Life ranks 1–4 +20%; max ranks unchanged.
+- **New line (professions tip):** Flask of the Titans 20 Gromsblood (was 30) and 6 Stonescale Oil (was 10); all 30-minute stat elixirs now last 1 hour.
+- **New line (raid deep dive):** Anara Chillwind: Singularity, Starfall and Lunar Venting -35%, Singularity and Starfall resistible, Lunar Mark 5 targets (was 6) with a longer cooldown.
+- **New line (did-you-know):** Damaged Undermine Supply Crates: higher yields weighted to raiding herbs, Dark Rune and Death Lotus added; Raw Winter Squid, Stonescale Eel, Devilsaur Leather and Huge Emerald removed.
+- **Not added:** Fire Ward/Frost Ward low-rank buff, Winterfall/Distilled Firewater 30 minutes, Crystal Vial swaps and the rest of the reagent list, no Malleable Essence of Nature from disenchanting crafted raid items, two enemies removed outside the Barrow Deeps portal (narrow).
+- **Kept:** Rogue poisons and Blinding Powder bind-on-pickup (expires Dec 16) and The Wild King Must Die line (expires Dec 18): the Dec 11 post doesn't touch either.
+- **Re-verified:** the 15 "due" lines are the same countdown-only deep dives that no longer post plus the Priest/Rogue/Warrior beta tournament lines (one source); nothing changed or retired. Nothing past its expiry.
+- **Base branch:** stacked on facts/2026-12-11 (1.12.29, unshipped), which stacks on 12-10, 12-09-deep, 12-08, 12-07, 12-06, 12-05, 12-04 and 12-02-deep.
+
 ## 1.12.29 (2026-12-11)
 Rolling facts check. Two new Blizzard posts since the last run: "WoW: Forever Hotfixes - December 10, 2026" (news.blizzard.com/en-us/article/24315281; us.forums.blizzard.com/en/wow/t/2403040) and Kaivax's "WoW Forever Raid Adjustments – December 10" (us.forums.blizzard.com/en/wow/t/2446356, 15:20 PT; copied by classicwowforever.com's blue tracker). Raid tuning for Barrow Deeps and Hyjal Summit, a Warsong Gulch honor bump, Hunter trap fixes and Blackrock Spire changes. Nothing in the bot contradicted it (checked Frost Trap, Warsong Gulch, Blackrock Spire, Valthalak, Ruins of Lordaeron, Wild King and raid lines).
 - **New lines (raid deep dive):** "Softer since Dec 10": all enemies in Barrow Deeps and Hyjal Summit -25% melee damage, many early and mid bosses -10–20% health, with Blizzard's goal (groups clearing UBRS, Strat, Scholo and Shaper's Terrace should progress on a first visit); The Wild King Must Die gives no rewards yet, fix planned next week and rewards granted later to anyone who finishes it first (expires Dec 18).
