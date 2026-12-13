@@ -40,8 +40,8 @@ def show(item):
 # ------------------------------------------------------------------ milestones
 # Nov 4, 2026 3:00 PM PST == 23:00 UTC (DST ends Nov 1, so PST not PDT)
 LAUNCH = datetime(2026, 11, 4, 23, 0, tzinfo=timezone.utc)
-# Raid unlock time not announced; reset is Tuesday but Dec 9 is a Wednesday.
-# Treated as a date-only milestone (count days, no exact time).
+# Raids unlock Dec 9 at 3:00 PM PST globally (23:00 UTC), per Blizzard (news.blizzard.com/en-us/article/24320506).
+# Still treated as a date-only milestone (count days, no exact time).
 RAIDS_DATE = "2026-12-09"
 
 DEFAULT_TZ = "America/Chicago"
@@ -55,7 +55,7 @@ KEY_DATES = [
     ("2026-10-27", "Name reservation opens, 1 PM Pacific / 3 PM Central (Skyborne pack owners; 3 names)"),
     ("2026-11-03", "Name reservation ends"),
     ("2026-11-04", "Launch"),
-    ("2026-12-09", "Raids unlock: Barrow Deeps (10), Hyjal Summit (20) and Onyxia's Lair (40)"),
+    ("2026-12-09", "Raids unlock, 3 PM Pacific / 5 PM Central: Barrow Deeps (10), Hyjal Summit (20) and Onyxia's Lair (40)"),
 ]
 PAST_DATES = [
     ("2026-09-12", "Announced at BlizzCon"),
@@ -94,7 +94,7 @@ TODAY_CALLOUTS = {
     "2026-10-27": "📛 **Name reservation opens today at 1 PM Pacific / 3 PM Central.** Skyborne pack owners can reserve **3 names total** across all rulesets, through Nov 3. Create your characters now rather than on launch night: if a faction gets crowded on PvP, Blizzard can pause *new* characters.",
     "2026-11-03": "⏰ **Last day of name reservation.**",
     "2026-11-04": "🚀 **It's launch day.**",
-    "2026-12-09": "🐉 **Raid day.** Barrow Deeps, Hyjal Summit and Onyxia's Lair all open today.",  # unlock hour not announced: don't say "open" at noon
+    "2026-12-09": "🐉 **Raid day.** Barrow Deeps, Hyjal Summit and Onyxia's Lair all open today at 3 PM PST · 5 PM CST · 6 PM EST · 23:00 UTC.",  # noon post is before unlock: don't say "open" yet
     "2026-12-10": "🧭 **The countdowns are done, but Forever Sherpa isn't.** Daily posts keep going: tips, news, clips and the roll call, for as long as you're playing.",
 }
 
@@ -452,7 +452,7 @@ FAQ = [
     ("What's a PvP ruleset?", "Players from the other faction can attack you out in the world. It's part of the fun; travel in groups."),
     ("Is this retail or Classic?", "Neither. It's a third version of WoW: the classic-era world with new zones, dungeons, systems and a permanent level 60 cap."),
     ("When does it launch?", "Wed, Nov 4: 3 PM PST · 5 PM CST · 6 PM EST · 23:00 UTC."),
-    ("When do raids open?", "Dec 9: Barrow Deeps (10-player), Hyjal Summit (20-player) and Onyxia's Lair (40-player, with its classic attunement)."),
+    ("When do raids open?", "Wed, Dec 9: 3 PM PST · 5 PM CST · 6 PM EST · 23:00 UTC. Barrow Deeps (10-player), Hyjal Summit (20-player) and Onyxia's Lair (40-player, with its classic attunement)."),
     ("Is there arena?", "No arena or rated PvP announced. PvP is battlegrounds and world PvP with Honor and Rank Points."),
 ]
 
@@ -781,7 +781,9 @@ POST_LAUNCH_TOPICS += ["legacy", "camping"]
 # ------------------------------------------------------------------ 1.12: raids and beyond
 RAIDS_SHORT = "Barrow Deeps (10), Hyjal Summit (20) and Onyxia's Lair (40)"
 DEEP_DIVES["raids"] = ("Raid night", [
-    "**Three raids open Dec 9:** Barrow Deeps (10 players), Hyjal Summit (20) and the returning Onyxia's Lair (40).",
+    "**Three raids, unlocked Dec 9 at 3 PM PST (5 PM CST):** Barrow Deeps (10 players), Hyjal Summit (20) and the returning Onyxia's Lair (40).",
+    "**Barrow Deeps' last three bosses** are behind the Brooch of the Wardens: the first five bosses drop its fragments, and it also needs Watchers reputation (Blizzard hasn't said how much).",
+    "**Weekly reset:** every raid, Onyxia included, resets Tuesdays at 7 AM PST in the Americas and Wednesdays at 5 AM CET in Europe.",
     "**Hyjal Summit** is set after Archimonde's defeat. Blizzard hasn't said where Taldramir, Forever's first legendary, comes from.",
     "**Barrow Deeps** has three entrances: Mount Hyjal, Winterspring and Blackmaw Hold. Use whichever is closest to your group.",
     "**Onyxia's Lair** keeps its classic attunement: the **Drakefire Amulet** quest chain. Start it before raid night, not on it.",
@@ -827,7 +829,7 @@ DUNGEONS = [
     ("Shaper's Terrace", "58–60", "Northern hills of Un'Goro Crater",
      "Gather Un'Goro power crystals before you go; the consoles inside use them."),
 ]
-RAIDS_INFO = "**Raids open Dec 9:** Barrow Deeps (10 players), Hyjal Summit (20 players) and the returning Onyxia's Lair (40 players)."
+RAIDS_INFO = "**Raids unlocked Dec 9 at 3 PM PST (5 PM CST):** Barrow Deeps (10 players), Hyjal Summit (20 players) and the returning Onyxia's Lair (40 players)."
 
 
 # ------------------------------------------------------------------ 1.5: /addons
@@ -973,7 +975,7 @@ TIPS["legacy"] += [
     "**Spend Legacy Points per character** → points are shared across your account, but each character picks its own perks.",
     "**Aim for 15 points first** → that unlocks the first cosmetic reward, a Replica Ironforge Air Rifle toy.",
     "**Push to 55 points for the Spectral Bear mount** → the track also gives a cub pet at 25 and a tabard at 40.",
-    "**Clear Onyxia, all 13 Hyjal Summit bosses and all 8 Barrow Deeps bosses** → each is a Legacy Point once raids open Dec 9.",
+    "**Clear Onyxia, all 13 Hyjal Summit bosses and all 8 Barrow Deeps bosses** → each is a Legacy Point.",
     "**Pick up PvP points even as a casual** → Ranks 3 and 7 and Field of Honor weeks 4, 7 and 10 are all Legacy challenges.",
     "**Get Exalted with the battleground reputations** → each of the four is a Legacy Point.",
     "**Finish the Lord Valthalak dungeon set questline** → it's one of only two Adventure challenges.",
@@ -1053,7 +1055,7 @@ DID_YOU_KNOW += [
     ("vet", "Dwarves lost their crit racial in the final pass and got +1% hit instead."),
     ("horde", "Will of the Forsaken breaks Charm, Fear and Sleep, but it no longer leaves you immune afterward."),
     ("horde", "Cannibalize restores mana as well as health in Forever."),
-    ("horde", "Undead Touch of the Grave now has a 15-second internal cooldown, down from 25."),
+    ("horde", "Undead Touch of the Grave now has a 15-second internal cooldown, down from 25, since Dec 1 it can't trigger on targets in breakable crowd control or roots, like Frost Nova, and since Dec 8 it hits for 4% of your maximum health instead of 5%."),
     ("horde", "Troll Berserking now lasts 15 seconds, up from 10."),
     ("horde", "Orc Command is back: +5% pet damage for Hunters and Warlocks. Blood Fury is on a 2-minute cooldown."),
     ("horde", "Tauren Plainsrunning lost its mounted speed in the final pass, but now builds to +60% on foot."),
@@ -1126,9 +1128,6 @@ TIPS["professions"] += [
 TIPS["professions"] += [
     "**Tailors: stock one extra bolt per bag before you craft** → since Nov 11 the Woolen bags, Green Silk Pack and Red Mageweave Bag take 5 bolts and the Black Silk Pack 6, so you won't come up short mid-batch.",
 ]
-TIPS["gold"] += [
-    "**Don't vendor or delete gear you might want back** → Blizzard switched off Item Restoration on Nov 11 while it fixes a critical bug, so there's no undo for now.",
-]
 DID_YOU_KNOW += [
     ("vet", "Paladin Judgements are ranged attacks (ranged hit, no melee procs), but since Nov 13 Judgement of Command is melee and triggers on-hit effects."),
     ("vet", "A Nov 11 hotfix cut the Twilight Forgemaster's Mark of Flames in Riverglades from +1,000 damage to +50 and toned down the Twilight Enforcer's Smash."),
@@ -1151,7 +1150,6 @@ DID_YOU_KNOW += [
     ("vet", "Since Nov 13, stuns between players and creatures have diminishing returns in both directions; before the fix they had none."),
     ("vet", "Since Nov 13, Windfury Totem can proc from melee abilities that don't use your main-hand weapon. The off-hand strikes of Whirlwind and Mutilate still can't trigger it."),
     ("vet", "Since Nov 13, the Warrior's Berserker Rage removes Sap, not just fear."),
-    ("vet", "Since Nov 13, the Channeler's Ring has spell power instead of Spirit and the Blessed Band of Light lost its hit. Until raids open on Dec 9, Pix Xizzix will swap a Blessed Band for a Channeler's Ring, and the swap can't be undone."),
 ]
 
 # ------------------------------------------------------------------ 1.12.10: facts pass, Nov 16
@@ -1257,6 +1255,141 @@ DID_YOU_KNOW += [
     ("vet", "Since Nov 25, Rogue poisons and Blinding Powder are temporarily bind-on-pickup, so for now you can't trade them or sell them on the Auction House."),
 ]
 
+# ------------------------------------------------------------------ 1.12.21: facts pass, Dec 2 (deep)
+# Blizzard: WoW: Forever Hotfixes - December 1, 2026 (news.blizzard.com/en-us/article/24315281;
+# us.forums.blizzard.com/en/wow/t/2403040), matched by patchbot.io (articles/2455-hotfixes-december-1-2026).
+TIPS["leveling"] += [
+    "**Keep food, bandages and potions stocked while you quest** → since Dec 1 outdoor enemies hit 20% harder, but all three now restore 25% more health, and drinks 25% more mana.",
+]
+TIPS["pvp"] += [
+    "**Purge or Dispel Magic Frigid Power off enemy Mages** → since Dec 1 it's a Magic effect, so you can strip it.",
+]
+DID_YOU_KNOW += [
+    ("vet", "Since Dec 1, each point of Stamina above the first 20 gives 15 health instead of 10. Blizzard puts that at about 25% more health while leveling and about 35% at 60 in dungeon or Honor gear."),
+    ("vet", "Since Dec 1, enemies in level 50+ dungeons deal 10% more damage. Lower-level dungeons weren't adjusted."),
+]
+
+# ------------------------------------------------------------------ 1.12.22: facts pass, Dec 4
+# Blizzard: WoW: Forever Hotfixes - December 3, 2026 (news.blizzard.com/en-us/article/24315281;
+# us.forums.blizzard.com/en/wow/t/2403040/18, Kaivax, Dec 4 00:06 UTC).
+TIPS["pvp"] += [
+    "**Engineers: keep a Discombobulator Ray on your bars for world PvP** → since Dec 3 it dismounts its target, so a rider trying to run past you gets pulled off the mount.",
+]
+DID_YOU_KNOW += [
+    ("vet", "Since Dec 3, Dire Maul Tribute buffs fall off when you die. Before that fix they were surviving death."),
+    ("vet", "Since Dec 3, Preparation resets Shank's cooldowns, and Relentless Strikes only gives what your talent points pay for; before, it acted as if every Rogue had all 5 points."),
+    ("vet", "Since Dec 3, Tastyfish schools at the Stranglethorn Fishing Extravaganza keep spawning until the event ends, even after all the winners are declared."),
+]
+
+# ------------------------------------------------------------------ 1.12.23: facts pass, Dec 5
+# Blizzard: WoW: Forever Hotfixes - December 4, 2026 (news.blizzard.com/en-us/article/24315281;
+# us.forums.blizzard.com/en/wow/t/2403040/19, Kaivax, Dec 5 02:13 UTC).
+TIPS["pvp"] += [
+    "**Hunters: stop weaving Strider Kick between Aimed Shot and Multi-Shot** → since Dec 4 all three share one cooldown, and the tooltips don't show it yet.",
+]
+DID_YOU_KNOW += [
+    ("vet", "Since Dec 4, Hunters hit softer across every spec: Arcane Shot does about 30% less damage, Hunter's Mark gives 90 Ranged Attack Power instead of 143, Trueshot Aura 90 instead of 100, Lone Wolf 15% instead of 20%, Volley has a 30-second cooldown and Summon Hawk does less (partly restored Dec 8)."),
+    ("vet", "Since Dec 4, Elder Bloodmane's Purge in Blackmaw Hold can no longer strip your buffs."),
+]
+
+# ------------------------------------------------------------------ 1.12.24: facts pass, Dec 6
+# Blizzard: "World of Warcraft: Forever Raids Go Live December 9" (news.blizzard.com/en-us/article/24320506, Dec 3):
+# unlock Dec 9 at 3:00 pm PST globally; Americas reset Tuesdays 7:00 am PST. Short first lockout also in
+# halfbakedwarcraft.com and timesaver.gg.
+DID_YOU_KNOW += [
+    ("vet", "Onyxia is on a weekly lockout in Forever, resetting with the other raids instead of every five days."),
+    ("vet", "The first raid week in the Americas is short: raids unlock Wednesday Dec 9 at 3 PM PST and reset Tuesday Dec 15 at 7 AM PST, five days and 16 hours later."),
+]
+
+# ------------------------------------------------------------------ 1.12.25: facts pass, Dec 7
+# Blizzard (Kaivax): "Class Tuning Incoming – December 4 & 7" (us.forums.blizzard.com/en/wow/t/2438971): Hunter
+# changes Dec 4, the rest "on Monday, December 7". Transcribed by warcrafttavern.com and mmo-champion.com
+# (content/14757). Confirmed live by "WoW: Forever Hotfixes - December 7, 2026" (us.forums.blizzard.com/en/wow/t/2403040/20,
+# Kaivax, Dec 8 01:19 UTC), which also lists Garrote +18%, so Garrote is now in the Rogue line.
+DID_YOU_KNOW += [
+    ("vet", "In Blizzard's Dec 7 tuning, Rogues get a damage pass: Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Rupture and Garrote +18%, Mutilate up to 100% weapon damage with a 50% bonus on poisoned targets, and Hemorrhage up to 145% weapon damage (210% with a dagger)."),
+    ("vet", "In Blizzard's Dec 7 tuning, Righteous Fury's threat bonus goes from 33% to 80% and Seal of Fury turns all of its damage into an absorb instead of half, while Seal of Fury, Judgement of Fury and Holy Shield deal about 18% less damage."),
+    ("vet", "In Blizzard's Dec 7 tuning, bear Druids get sturdier but less threatening: Natural Reaction gives up to 10% dodge, Thick Hide more armor and Lacerate twice the weapon damage per stack, while Maul, Lacerate and Primal Bite generate less threat."),
+]
+
+
+# ------------------------------------------------------------------ 1.12.26: facts pass, Dec 8
+# Blizzard: "WoW: Forever Hotfixes - December 7, 2026" (us.forums.blizzard.com/en/wow/t/2403040/20, Kaivax,
+# Dec 8 01:19 UTC; also news.blizzard.com/en-us/article/24315281 and Wowhead's Forever blue tracker).
+TIPS["leveling"] += [
+    "**Priest or Hunter? Open your talents before raid night** → on Dec 7 Blizzard removed early-development talents that were wrongly available and refunded the points spent on them.",
+]
+DID_YOU_KNOW += [
+    ("vet", "Since Dec 7, bind-on-pickup boss loot in dungeons, the Dire Maul Tribute chest included, only goes to players who were there when the boss died."),
+    ("vet", "Since Dec 7, Potion of Demon Slaying and Potion of Beast Slaying also grant ranged attack power against demons and beasts."),
+    ("vet", "Since Dec 7, Shadow Weaving gives 3% Shadow damage per stack instead of 2%, and Improved Mind Flay ramps each tick by 18/25% instead of 10/20%."),
+    ("vet", "Since Dec 7, Lightning Mastery, Elemental's 31-point talent, is on a 2-minute cooldown instead of 3."),
+]
+
+
+# ------------------------------------------------------------------ 1.12.27: facts pass, Dec 9 (deep)
+# Blizzard: "WoW: Forever Hotfixes - December 8, 2026" (news.blizzard.com/en-us/article/24315281;
+# us.forums.blizzard.com/en/wow/t/2403040; Wowhead's Forever blue tracker matches). Brooch line: shanethegamer.com
+# (Dec 9), wowforever.vi.ki/raids and metammo.com/wow-forever/raids.
+TIPS["travel"] += [
+    "**Paladin or Warlock with no Apprentice Riding after your level-40 class mount quests? Summon the class mount once** → since Dec 8 that grants the missing skill.",
+]
+TIPS["professions"] += [
+    "**Hold your Waylaid Crates for Dokimi and Marcy Baker's new quests** → since Dec 8 \"You're Hired!\" (3 more stocked crates) gives 3,000 reputation and \"Special Deliveries\" (3 Craftsman's Writs) 4,000, plus Merchant's Favor and a Sealed Writ each.",
+]
+DID_YOU_KNOW += [
+    ("vet", "Since Dec 8, Hunter and Warlock pets have 25% more base health and health scaling but 20% less auto-attack damage, Mend Pet and Health Funnel heal 25% more, and Hunter pets use your ranged hit chance."),
+    ("vet", "Since Dec 8, Healthstones and healing items like the Recombobulators heal 25% more, and absorbs like the Arena Grand Master and Gnomish Harm Prevention Belt soak 25% more."),
+    ("vet", "Since Dec 8, Craftsman's Writs are one-time quests instead of dailies, and pay more: Journeyman 175 reputation and up to 1 gold, Expert 225 and 2g 50s, Artisan 300 and 6 gold."),
+]
+
+
+# ------------------------------------------------------------------ 1.12.28: facts pass, Dec 10
+# Blizzard: "WoW: Forever Hotfixes - December 9, 2026" (news.blizzard.com/en-us/article/24315281, Kaivax,
+# Dec 9 13:48 PT; reposted by mmo-champion.com/content/14772 and classicwowforever.com's blue tracker).
+TIPS["leveling"] += [
+    "**Leveling an alt? Be in a capital when a world buff goes up** → since Dec 9 Warchief's Blessing and Might of Stormwind no longer reach Durotar, The Barrens, Elwynn, Westfall or Redridge, but they and Rallying Cry of the Dragonslayer now cover all six capitals.",
+]
+DID_YOU_KNOW += [
+    ("vet", "Since Dec 9, Enchant Bracer - Lesser Deflection and Enchant Necklace - Deflection give the +5 Defense their tooltips promise instead of +2."),
+    ("vet", "Since Dec 9, Grand Crusader Dathrohan in Stratholme always transforms at 40% health, and Premium Grimm Tobacco reliably spawns Ezra Grimm."),
+    ("vet", "Darkmoon Faire Decks work in Forever as of Blizzard's Dec 9 hotfixes."),
+]
+
+
+# ------------------------------------------------------------------ 1.12.29: facts pass, Dec 11
+# Blizzard: "WoW: Forever Hotfixes - December 10, 2026" (news.blizzard.com/en-us/article/24315281;
+# us.forums.blizzard.com/en/wow/t/2403040) and Kaivax's "WoW Forever Raid Adjustments – December 10"
+# (us.forums.blizzard.com/en/wow/t/2446356; copied by classicwowforever.com's blue tracker).
+DEEP_DIVES["raids"][1].extend([
+    "**Softer since Dec 10:** every enemy in Barrow Deeps and Hyjal Summit does 25% less melee damage, and many early and mid bosses lost 10–20% of their health. Blizzard wants groups who clear Upper Blackrock Spire, Stratholme, Scholomance and Shaper's Terrace to make real progress on a first visit.",
+    "**The Wild King Must Die** gives no rewards right now. Blizzard plans the fix next week and will grant the rewards by hotfix to anyone who finishes it first, so turn it in anyway.",
+])
+TIPS["pvp"] += [
+    "**Grab the flag in Warsong Gulch** → since Dec 10 each capture is worth 180 honor instead of 80.",
+    "**Hunter in a premade? Lay traps on the flag carrier alongside the other Hunters** → since Dec 10 each Hunter's Explosive Trap and Frost Trap can sit on the same target at once, Explosive Trap hits reliably, and it triggers Entrapment.",
+]
+DID_YOU_KNOW += [
+    ("vet", "Since Dec 10, Rend Blackhand, Pyroguard Emberseer and Lord Valthalak in Blackrock Spire count as Elite, and the Chromatic Elite Guards respawn with General Drakkisath."),
+]
+
+
+# ------------------------------------------------------------------ 1.12.30: facts pass, Dec 12
+# Blizzard: "WoW: Forever Hotfixes - December 11, 2026" (news.blizzard.com/en-us/article/24315281;
+# us.forums.blizzard.com/en/wow/t/2403040; seramate.com's blue tracker copy matches).
+TIPS["leveling"] += [
+    "**Leveling a Priest, Mage or Warlock? Lean on your low-rank shields and Drain Life** → since Dec 11 Power Word: Shield ranks 1–6 absorb 30% more, Mana Shield ranks 1–4 and Ice Barrier ranks 1–2 20% more, and Drain Life ranks 1–4 drains 20% more. Max ranks are unchanged.",
+]
+TIPS["professions"] += [
+    "**Alchemists: redo your Flask of the Titans math** → since Dec 11 it takes 20 Gromsblood (was 30) and 6 Stonescale Oil (was 10), and every 30-minute stat elixir now lasts an hour, so raiders use half as many.",
+]
+DEEP_DIVES["raids"][1].extend([
+    "**Anara Chillwind (Hyjal Summit), since Dec 11:** Singularity, Starfall and Lunar Venting hit 35% softer, Singularity and Starfall can now be resisted, and Lunar Mark hits 5 targets instead of 6 on a longer cooldown.",
+])
+DID_YOU_KNOW += [
+    ("vet", "Since Dec 11, Damaged Undermine Supply Crates drop more materials, weighted toward raiding herbs, and can hold Dark Rune and Death Lotus. Raw Winter Squid, Stonescale Eel, Devilsaur Leather and Huge Emerald are out."),
+]
+
 
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
@@ -1265,6 +1398,36 @@ DID_YOU_KNOW += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.30", "date": "2026-12-12", "title": "Dec 11 hotfixes",
+     "line": None, "internal": False,
+     "notes": ["New from Blizzard's Dec 11 hotfixes: stronger low-rank Power Word: Shield, Mana Shield, Ice Barrier and Drain Life for leveling, cheaper Flask of the Titans and hour-long stat elixirs, a softer Anara Chillwind in Hyjal Summit, and better Damaged Undermine Supply Crates."]},
+    {"version": "1.12.29", "date": "2026-12-11", "title": "Dec 10 hotfixes",
+     "line": None, "internal": False,
+     "notes": ["New from Blizzard's Dec 10 hotfixes: Barrow Deeps and Hyjal Summit are softer (25% less enemy melee damage, lower boss health), The Wild King Must Die rewards are coming by hotfix, Warsong Gulch flag captures give 180 honor, Hunter trap fixes, and Blackrock Spire's Rend, Emberseer and Valthalak now count as Elite."]},
+    {"version": "1.12.28", "date": "2026-12-10", "title": "Dec 9 hotfixes",
+     "line": None, "internal": False,
+     "notes": ["New from Blizzard's Dec 9 hotfixes: Warchief's Blessing, Might of Stormwind and Rallying Cry now reach all six capitals and no longer the starter zones, Deflection enchants give their full +5 Defense, Stratholme's Dathrohan and Ezra Grimm fixes, and working Darkmoon Faire Decks. Dropped the expired Channeler's Ring swap line."]},
+    {"version": "1.12.27", "date": "2026-12-09", "title": "Dec 8 hotfixes and raid day",
+     "line": None, "internal": False,
+     "notes": ["New from Blizzard's Dec 8 hotfixes: tougher Hunter and Warlock pets, Healthstones and healing items +25%, bigger Craftsman's Writ rewards and two new crate quests, and the Apprentice Riding fix for Paladin and Warlock class mounts. Touch of the Grave now hits for 4% of max health. Raids rundown adds the Brooch of the Wardens gate on Barrow Deeps' last three bosses. Dropped the outdated Item Restoration warning: Blizzard switched it back on Nov 16."]},
+    {"version": "1.12.26", "date": "2026-12-08", "title": "Dec 7 hotfixes",
+     "line": None, "internal": False,
+     "notes": ["Blizzard's Dec 7 hotfix post confirms the class tuning is live. New: refunded Priest and Hunter talent points, bind-on-pickup dungeon loot only for players at the kill, Demon and Beast Slaying potions giving ranged attack power, Shadow Weaving and Improved Mind Flay buffs, and a 2-minute Lightning Mastery. Rogue line adds Garrote +18%."]},
+    {"version": "1.12.25", "date": "2026-12-07", "title": "Dec 7 class tuning",
+     "line": None, "internal": False,
+     "notes": ["New: Blizzard's Dec 7 pre-raid tuning for Rogues (Eviscerate, poisons, Rupture, Mutilate, Hemorrhage), Protection Paladins (Righteous Fury threat, Seal of Fury absorb), bear Druids (dodge, armor, Lacerate, lower threat) and Elemental Shamans (Call of Thunder halves Lightning Bolt and Chain Lightning mana cost)."]},
+    {"version": "1.12.24", "date": "2026-12-06", "title": "Raid unlock time",
+     "line": None, "internal": False,
+     "notes": ["Raids unlock Dec 9 at 3 PM PST (5 PM CST, 23:00 UTC), now in the Dec 9 post, /dates, the FAQ and the raid deep dive. New: weekly raid reset times, Onyxia on the weekly reset, and the short first raid week in the Americas."]},
+    {"version": "1.12.23", "date": "2026-12-05", "title": "Dec 4 hotfixes",
+     "line": None, "internal": False,
+     "notes": ["New: the Dec 4 Hunter damage cuts (Arcane Shot, Hunter's Mark, Trueshot Aura, Lone Wolf, Volley, Summon Hawk), Strider Kick sharing a cooldown with Aimed Shot and Multi-Shot, and Elder Bloodmane's Purge no longer stripping buffs. Lone Wolf line updated to 15%."]},
+    {"version": "1.12.22", "date": "2026-12-04", "title": "Dec 3 hotfixes",
+     "line": None, "internal": False,
+     "notes": ["New: the Discombobulator Ray dismounts its target, Dire Maul Tribute buffs drop on death, Preparation resets Shank and Relentless Strikes follows your talent points, and Tastyfish schools keep spawning until the Fishing Extravaganza ends."]},
+    {"version": "1.12.21", "date": "2026-12-02", "title": "Dec 1 hotfixes",
+     "line": None, "internal": False,
+     "notes": ["New: Stamina gives 15 health per point, food, bandages and potions heal 25% more while outdoor enemies hit 20% harder, level 50+ dungeons hit 10% harder, and Frigid Power can be dispelled. Touch of the Grave line updated."]},
     {"version": "1.12.20", "date": "2026-11-28", "title": "Facts check: Earthbound line trimmed",
      "line": None, "internal": True,
      "notes": ["No new hotfixes since Nov 25. The Earthbound line no longer gives a talent level or root duration that only one site lists."]},

@@ -1952,7 +1952,7 @@ def test_new_facts_present():
 
 
 def test_raid_day_does_not_claim_open_before_unlock():
-    """1.12.5: Blizzard hasn't announced the Dec 9 unlock hour, so noon/evening posts say 'Raid day', not 'Raids are open'."""
+    """1.12.5: noon/evening posts on Dec 9 come before the 3 PM PST unlock, so they say 'Raid day', not 'Raids are open'."""
     from forever_bot import content as C
     assert "Raids are open" not in C.TODAY_CALLOUTS[C.RAIDS_DATE]
     assert "open today" in C.TODAY_CALLOUTS[C.RAIDS_DATE]

@@ -73,7 +73,7 @@ CLASSES = {
             "**Aimed Shot** is baseline at 20 for every Hunter.",
             "Traps work **in combat**, and all traps share one 30-second cooldown.",
             "Pets scale with your gear, and every pet family has its own unique ability. Foxes are a new family.",
-            "**Lone Wolf** (Marksmanship): 20% more damage with no pet out.",
+            "**Lone Wolf** (Marksmanship): 15% more damage with no pet out.",
             "Survival is a real melee spec now, with Strider Kick and Lacerating Strikes.",
         ],
         "leveling": [
@@ -184,7 +184,7 @@ CLASSES = {
         "races": "Orc · Troll (new) · Undead",
         "role": "Damage over time, demons and fear. A Warlock won the $100K beta duel tournament.",
         "new": [
-            "**Pets scale with your stats**, but launch tuning cut pet health to 2 per point of your Stamina (was 7.5). A Nov 6 hotfix gave the Voidwalker about 40 more base health, and on Nov 10 the Imp, Voidwalker, Succubus and Incubus got about 15% more.",
+            "**Pets scale with your stats**, but launch tuning cut pet health to 2 per point of your Stamina (was 7.5). A Nov 6 hotfix gave the Voidwalker about 40 more base health, on Nov 10 the Imp, Voidwalker, Succubus and Incubus got about 15% more, and on Dec 8 every pet got 25% more base health and health scaling (with 20% less auto-attack damage).",
             "Curse of Agony and Curse of Doom are now **Banes**: one Bane per Warlock per target.",
             "Firestone and Spellstone are weapon imbues that stack with Wizard Oil.",
             "**Soul Link** is a 21-point talent; **Demonic Pact** (31) keeps Demonic Sacrifice when you swap pets.",
@@ -297,6 +297,7 @@ _DO = {
             "**Set up a Call of the Elements preset at 20** → one cast drops all four totems.",
             "**Imbue your weapon once when you log in** → imbues last an hour now, not 5 minutes.",
             "**Pair Rockbiter with Spirit Weapons as Enhancement** → you can off-tank small groups.",
+            "**Elemental: take Call of Thunder at 21** → Blizzard's Dec 7 tuning makes it also halve the mana cost of Lightning Bolt and Chain Lightning, so you drink less between pulls.",
             "**Enhancement: keep Strength and Attack Power gear from now on** → Blizzard is retuning Enhancement so Strength is always its best stat.",
             "**Keep Windfury Weapon on even under a Windfury Totem** → since Nov 12 a weapon imbue and a weapon totem work together.",
             "**Enhancement: put all 5 points in Maelstrom Weapon** → since Nov 12 each rank adds a proc per minute (6 up to 10), and every stack takes 20% off your next spell's cast time and mana at any rank.",
@@ -322,7 +323,6 @@ _DO = {
     "Warlock": {
         "leveling": [
             "**Do the free Summon Felsteed class quest at 40 instead of buying a mount** → save the gold for training and gear.",
-            "**Did \"Summon Felsteed\" before Nov 9? Summon the Felsteed once** → that grants the riding skill the quest skipped.",
             "**Finish low targets with Drain Soul** → the kill gives you a Soul Shard; damage ticks alone rarely do since launch tuning.",
             "**Stack some Spirit** → Life Tap scales with it, so you sit to drink less.",
             "**Affliction: get Corruption, Siphon Life and Bane of Agony up before Wrack or Drain Life** → since Nov 10 each one adds to Soul Siphon's bonus (up to 36%), and Wrack makes them tick twice as fast.",
