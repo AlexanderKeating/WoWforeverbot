@@ -2305,6 +2305,33 @@
    "note": ""
   },
   {
+   "text": "Blizzard's class tuning planned for the Dec 15 maintenance doubles Holy Shock's base healing, raises Oath of Light's max-level bonus to Holy Shock from 345 to 600 and to Flash of Light from 175 to 350, makes Oath of Light free, and has Illumination refund 70% of the mana instead of 50%.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984",
+   "added": "2026-12-13",
+   "verified": "2026-12-13",
+   "expires": "2026-12-15",
+   "note": ""
+  },
+  {
+   "text": "Blizzard's class tuning planned for the Dec 15 maintenance makes Soul Warding cut Power Word: Shield's cost by 60% instead of 15%, doubles Penance's base healing, and has Power Infusion always buff the Priest too and boost Power Word: Shield.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984",
+   "added": "2026-12-13",
+   "verified": "2026-12-13",
+   "expires": "2026-12-15",
+   "note": ""
+  },
+  {
+   "text": "Blizzard's class tuning planned for the Dec 15 maintenance takes Riptide from a 12- to an 8-second cooldown with an instant first tick, twice the spell power per tick and a 50% Chain Heal bonus (was 25%), and adds 25% to Mana Tide Totem.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984",
+   "added": "2026-12-13",
+   "verified": "2026-12-13",
+   "expires": "2026-12-15",
+   "note": ""
+  },
+  {
    "text": "Camp items come in three tiers per profession, at skill 20, 140 and 300.",
    "pool": "DID_YOU_KNOW.vet",
    "source": "",
@@ -4579,6 +4606,15 @@
    "added": null,
    "verified": null,
    "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Arms Warrior? Open with Spearing Strike after the Dec 15 maintenance** → Blizzard's planned tuning makes it generate 15 Rage instead of costing 15, adds its bonus damage against targets wearing a physical absorb, and raises Mortal Strike from 100% to 150% weapon damage.",
+   "pool": "TIPS.pvp",
+   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984",
+   "added": "2026-12-13",
+   "verified": "2026-12-13",
+   "expires": "2026-12-15",
    "note": ""
   },
   {
