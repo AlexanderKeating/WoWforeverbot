@@ -1391,6 +1391,20 @@ DID_YOU_KNOW += [
 ]
 
 
+# ------------------------------------------------------------------ 1.12.31: facts pass, Dec 13
+# Blizzard (Kaivax): "WoW Forever Class Tuning Incoming - December 15" (us.forums.blizzard.com/en/wow/t/2447984,
+# Dec 12 05:55 UTC; Warrior half in a second Kaivax post in the same thread). Planned "with scheduled weekly
+# maintenance next week", to be confirmed in the hotfix post once live, so every line expires Dec 15.
+DID_YOU_KNOW += [
+    ("vet", "Blizzard's class tuning planned for the Dec 15 maintenance doubles Holy Shock's base healing, raises Oath of Light's max-level bonus to Holy Shock from 345 to 600 and to Flash of Light from 175 to 350, makes Oath of Light free, and has Illumination refund 70% of the mana instead of 50%."),
+    ("vet", "Blizzard's class tuning planned for the Dec 15 maintenance makes Soul Warding cut Power Word: Shield's cost by 60% instead of 15%, doubles Penance's base healing, and has Power Infusion always buff the Priest too and boost Power Word: Shield."),
+    ("vet", "Blizzard's class tuning planned for the Dec 15 maintenance takes Riptide from a 12- to an 8-second cooldown with an instant first tick, twice the spell power per tick and a 50% Chain Heal bonus (was 25%), and adds 25% to Mana Tide Totem."),
+]
+TIPS["pvp"] += [
+    "**Arms Warrior? Open with Spearing Strike after the Dec 15 maintenance** → Blizzard's planned tuning makes it generate 15 Rage instead of costing 15, adds its bonus damage against targets wearing a physical absorb, and raises Mortal Strike from 100% to 150% weapon damage.",
+]
+
+
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
 # What's new page (foreversherpa.github.io/whatsnew.html). Newest first. "line" is the one-liner a
@@ -1398,6 +1412,9 @@ DID_YOU_KNOW += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.31", "date": "2026-12-13", "title": "Dec 15 class tuning preview",
+     "line": None, "internal": False,
+     "notes": ["New: Blizzard's class tuning planned for the Dec 15 maintenance, for Holy Paladins (Holy Shock, Oath of Light, Illumination), Discipline Priests (Soul Warding, Penance, Power Infusion), Restoration Shamans (Riptide, Mana Tide) and Arms Warriors (Spearing Strike makes Rage, Mortal Strike 150%). These lines drop off after Dec 15 until the hotfix post confirms them."]},
     {"version": "1.12.30", "date": "2026-12-12", "title": "Dec 11 hotfixes",
      "line": None, "internal": False,
      "notes": ["New from Blizzard's Dec 11 hotfixes: stronger low-rank Power Word: Shield, Mana Shield, Ice Barrier and Drain Life for leveling, cheaper Flask of the Titans and hour-long stat elixirs, a softer Anara Chillwind in Hyjal Summit, and better Damaged Undermine Supply Crates."]},
