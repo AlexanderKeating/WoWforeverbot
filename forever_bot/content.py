@@ -1405,6 +1405,14 @@ TIPS["pvp"] += [
 ]
 
 
+# ------------------------------------------------------------------ 1.12.32: facts pass, Dec 14
+# Blizzard (Kaivax): "WoW Forever Raid Items Update Incoming" (us.forums.blizzard.com/en/wow/t/2447823,
+# Dec 12; bluetracker.gg and classicwowforever.com copies). Planned for the Dec 14 hotfixes, not yet
+# confirmed live, so the line expires Dec 16.
+DEEP_DIVES["raids"][1].extend([
+    "**Raid loot update:** Blizzard plans to rework most Barrow Deeps and Hyjal Summit drops with the Dec 14 hotfixes, making early-boss loot more useful and giving later-boss loot a modest item-level bump. Blizzard suggests hanging on to raid drops until it lands.",
+])
+
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
 # What's new page (foreversherpa.github.io/whatsnew.html). Newest first. "line" is the one-liner a
@@ -1412,6 +1420,9 @@ TIPS["pvp"] += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.32", "date": "2026-12-14", "title": "Raid loot update heads-up",
+     "line": None, "internal": False,
+     "notes": ["New: Blizzard's raid item update, planned with the Dec 14 hotfixes, makes most Barrow Deeps and Hyjal Summit drops more useful and bumps item level on each raid's later bosses, so hang on to raid drops for now."]},
     {"version": "1.12.31", "date": "2026-12-13", "title": "Dec 15 class tuning preview",
      "line": None, "internal": False,
      "notes": ["New: Blizzard's class tuning planned for the Dec 15 maintenance, for Holy Paladins (Holy Shock, Oath of Light, Illumination), Discipline Priests (Soul Warding, Penance, Power Infusion), Restoration Shamans (Riptide, Mana Tide) and Arms Warriors (Spearing Strike makes Rage, Mortal Strike 150%). These lines drop off after Dec 15 until the hotfix post confirms them."]},
