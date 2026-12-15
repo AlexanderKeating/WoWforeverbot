@@ -1407,11 +1407,25 @@ TIPS["pvp"] += [
 
 # ------------------------------------------------------------------ 1.12.32: facts pass, Dec 14
 # Blizzard (Kaivax): "WoW Forever Raid Items Update Incoming" (us.forums.blizzard.com/en/wow/t/2447823,
-# Dec 12; bluetracker.gg and classicwowforever.com copies). Planned for the Dec 14 hotfixes, not yet
-# confirmed live, so the line expires Dec 16.
+# Dec 12; bluetracker.gg and classicwowforever.com copies). 1.12.33: live since the Dec 14 hotfixes
+# (news.blizzard.com/en-us/article/24315281: most raid gear "modestly improved"), so the line is no longer "planned".
 DEEP_DIVES["raids"][1].extend([
-    "**Raid loot update:** Blizzard plans to rework most Barrow Deeps and Hyjal Summit drops with the Dec 14 hotfixes, making early-boss loot more useful and giving later-boss loot a modest item-level bump. Blizzard suggests hanging on to raid drops until it lands.",
+    "**Raid loot update, Dec 14:** Blizzard improved most drops from Barrow Deeps, Hyjal Summit and Onyxia's Lair. Items from each raid's first-half bosses got more useful, and items from its later bosses also got modest item-level increases.",
 ])
+
+
+# ------------------------------------------------------------------ 1.12.33: facts pass, Dec 15
+# Blizzard: "WoW: Forever Hotfixes - December 14, 2026" (news.blizzard.com/en-us/article/24315281;
+# us.forums.blizzard.com/en/wow/t/2403040; Wowhead blue tracker and wow.gg copies match).
+DEEP_DIVES["raids"][1].extend([
+    "**Hyjal Summit and Barrow Deeps, since Dec 14:** Underdusk Frenzies hit significantly softer in melee, and in Barrow Deeps' Well of Sorrow you can cast again while both Power Overwhelming and Clearcasting are up. Power Overwhelming no longer follows you out of the raid.",
+])
+DID_YOU_KNOW += [
+    ("vet", "Since Dec 14, Frostbolt's chance to apply Winter's Chill scales with that Frostbolt's cast time against the maximum. Blizzard's examples: 40% on a 1-second Frostbolt with Improved Frostbolt, 50% on a 1.5-second one without it, so reaching five stacks takes about as long whatever rank you cast."),
+]
+TIPS["pvp"] += [
+    "**Picking fights at the Summit of Eternity flight point in Hyjal? Pull them away first** → since Dec 14 Blizzard has extra guards near the flight master there to cut down on skirmishes.",
+]
 
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
@@ -1420,6 +1434,9 @@ DEEP_DIVES["raids"][1].extend([
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.33", "date": "2026-12-15", "title": "Dec 14 hotfixes",
+     "line": None, "internal": False,
+     "notes": ["Updated: the raid loot rework is live since Dec 14, covering Barrow Deeps, Hyjal Summit and Onyxia's Lair. New: Winter's Chill now scales with Frostbolt cast time, Underdusk Frenzies hit softer, the Well of Sorrow casting fix, and extra guards at the Summit of Eternity flight point."]},
     {"version": "1.12.32", "date": "2026-12-14", "title": "Raid loot update heads-up",
      "line": None, "internal": False,
      "notes": ["New: Blizzard's raid item update, planned with the Dec 14 hotfixes, makes most Barrow Deeps and Hyjal Summit drops more useful and bumps item level on each raid's later bosses, so hang on to raid drops for now."]},

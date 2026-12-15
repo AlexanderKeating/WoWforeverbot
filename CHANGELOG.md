@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.12.33 (2026-12-15)
+Rolling facts check. New Blizzard post since the last run: "WoW: Forever Hotfixes - December 14, 2026" (news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-14-2026; us.forums.blizzard.com/en/wow/t/2403040; Kaivax, Dec 14 17:09 PT per classicwowforever.com; wowhead.com/forever/blue-tracker and wow.gg/guides/wow-forever-hotfixes-14-12-26 copies match). Raid gear improved, Winter's Chill rework, Underdusk Frenzy nerf, Well of Sorrow and Power Overwhelming fixes, extra guards at the Summit of Eternity flight point. Kaivax also replied in the raid items thread (us.forums.blizzard.com/en/wow/t/2447823/389, Dec 14 13:12 PT, quoted by icy-veins.com and classicwowforever.com) that the change is live. No Dec 15 section yet: the Dec 15 class tuning is still unconfirmed.
+- **Raid loot line (updated, expiry removed):** "Blizzard plans to rework most Barrow Deeps and Hyjal Summit drops with the Dec 14 hotfixes … hang on to raid drops until it lands" → "Raid loot update, Dec 14: Blizzard improved most drops from Barrow Deeps, Hyjal Summit and Onyxia's Lair; first-half boss items more useful, later bosses also modest item-level increases." No item-level numbers published.
+- **New line (raid deep dive):** Underdusk Frenzies' melee significantly reduced; Well of Sorrow casting fix with Power Overwhelming + Clearcasting; Power Overwhelming no longer carried outside the raid.
+- **New line (did-you-know):** Winter's Chill chance from Frostbolt scales with cast time (Blizzard's 40%/50% examples).
+- **New line (pvp tip):** extra guards near the Summit of Eternity flight master in Hyjal.
+- **Not added:** Miranda Breechlock Horde dialog fix, "The True Masters" NPC availability (narrow).
+- **Expiry extended to Dec 23:** Rogue poisons and Blinding Powder bind-on-pickup (Dec 14 doesn't lift it; classicwowforever.com still lists it as unfixed).
+- **Kept:** Dec 15 class tuning lines and Arms tip (expire today, still "planned"; the opening post of us.forums.blizzard.com/en/wow/t/2447984 couldn't be re-read this run, only the Warrior reply), The Wild King Must Die (expires Dec 18; still unfixed).
+- **Re-verified:** the 15 "due" lines are the same countdown-only deep dives that no longer post plus the Priest/Rogue/Warrior beta tournament lines (one source); nothing changed or retired.
+- **Base branch:** stacked on facts/2026-12-14 (1.12.32, unshipped).
+
 ## 1.12.32 (2026-12-14)
 Rolling facts check. No new Blizzard hotfix post since Dec 11 (worldofwarcraft.blizzard.com/en-us/news/24315281 is still titled "December 11, 2026"; classicwowforever.com's blue tracker shows its last Blizzard post at Dec 11 21:56 PT). Earlier runs missed one Blizzard post: Kaivax's "WoW Forever Raid Items Update Incoming" (us.forums.blizzard.com/en/wow/t/2447823, Dec 12; copied by bluetracker.gg and classicwowforever.com). It says most raid drops change with hotfixes expected Monday Dec 14: more useful items from first-half bosses, plus modest item-level increases from latter-half bosses, and asks raiders to hold on to drops. No item numbers in the text (the examples are screenshots). Nothing in the bot contradicts it.
 - **New line (raid deep dive, expires Dec 16):** raid loot update planned with the Dec 14 hotfixes; hang on to raid drops.

@@ -1792,6 +1792,15 @@
    "note": ""
   },
   {
+   "text": "**Hyjal Summit and Barrow Deeps, since Dec 14:** Underdusk Frenzies hit significantly softer in melee, and in Barrow Deeps' Well of Sorrow you can cast again while both Power Overwhelming and Clearcasting are up. Power Overwhelming no longer follows you out of the raid.",
+   "pool": "DEEP_DIVES.raids",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-14-2026 ; https://wow.gg/guides/wow-forever-hotfixes-14-12-26",
+   "added": "2026-12-15",
+   "verified": "2026-12-15",
+   "expires": null,
+   "note": ""
+  },
+  {
    "text": "**Hyjal Summit** is set after Archimonde's defeat. Blizzard hasn't said where Taldramir, Forever's first legendary, comes from.",
    "pool": "DEEP_DIVES.raids",
    "source": "https://kami-labs.fr/en/wow-forever/taldramir-legendaire-wow-forever/ ; https://lfcarry.com/guides/wow-forever-raids",
@@ -1819,12 +1828,12 @@
    "note": ""
   },
   {
-   "text": "**Raid loot update:** Blizzard plans to rework most Barrow Deeps and Hyjal Summit drops with the Dec 14 hotfixes, making early-boss loot more useful and giving later-boss loot a modest item-level bump. Blizzard suggests hanging on to raid drops until it lands.",
+   "text": "**Raid loot update, Dec 14:** Blizzard improved most drops from Barrow Deeps, Hyjal Summit and Onyxia's Lair. Items from each raid's first-half bosses got more useful, and items from its later bosses also got modest item-level increases.",
    "pool": "DEEP_DIVES.raids",
-   "source": "https://us.forums.blizzard.com/en/wow/t/2447823 https://www.bluetracker.gg/wow/topic/us-en/2447823-wow-forever-raid-items-update-incoming/",
-   "added": "2026-12-14",
-   "verified": "2026-12-14",
-   "expires": "2026-12-16",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-14-2026 ; https://us.forums.blizzard.com/en/wow/t/2447823 ; https://www.icy-veins.com/wow-forever/news/raid-gear-buffs-coming-soon-to-wow-forever/",
+   "added": "2026-12-15",
+   "verified": "2026-12-15",
+   "expires": null,
    "note": ""
   },
   {
@@ -2908,6 +2917,15 @@
    "note": ""
   },
   {
+   "text": "Since Dec 14, Frostbolt's chance to apply Winter's Chill scales with that Frostbolt's cast time against the maximum. Blizzard's examples: 40% on a 1-second Frostbolt with Improved Frostbolt, 50% on a 1.5-second one without it, so reaching five stacks takes about as long whatever rank you cast.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-14-2026 ; https://wow.gg/guides/wow-forever-hotfixes-14-12-26",
+   "added": "2026-12-15",
+   "verified": "2026-12-15",
+   "expires": null,
+   "note": ""
+  },
+  {
    "text": "Since Dec 3, Dire Maul Tribute buffs fall off when you die. Before that fix they were surviving death.",
    "pool": "DID_YOU_KNOW.vet",
    "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-3-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18",
@@ -3189,10 +3207,10 @@
   {
    "text": "Since Nov 25, Rogue poisons and Blinding Powder are temporarily bind-on-pickup, so for now you can't trade them or sell them on the Auction House.",
    "pool": "DID_YOU_KNOW.vet",
-   "source": "https://news.blizzard.com/en-us/article/24315281 (Nov 25 section; Dec 1-8 sections don't lift it); classicwowforever.com/blue-tracker/rogue (still listed as unfixed, Dec 8)",
+   "source": "https://news.blizzard.com/en-us/article/24315281 (Nov 25 section; Dec 1-14 sections don't lift it); https://classicwowforever.com/blue-tracker/ (still listed as unfixed, Dec 15)",
    "added": "2026-11-26",
-   "verified": "2026-12-09",
-   "expires": "2026-12-16",
+   "verified": "2026-12-15",
+   "expires": "2026-12-23",
    "note": ""
   },
   {
@@ -4740,6 +4758,15 @@
    "source": "",
    "added": null,
    "verified": null,
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Picking fights at the Summit of Eternity flight point in Hyjal? Pull them away first** → since Dec 14 Blizzard has extra guards near the flight master there to cut down on skirmishes.",
+   "pool": "TIPS.pvp",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-14-2026 ; https://wow.gg/guides/wow-forever-hotfixes-14-12-26",
+   "added": "2026-12-15",
+   "verified": "2026-12-15",
    "expires": null,
    "note": ""
   },
