@@ -667,11 +667,11 @@
    "note": ""
   },
   {
-   "text": "Lava Burst was cut before launch: **Call of Thunder** (+5% crit on Lightning Bolt and Chain Lightning) takes its spot, and Elemental Mastery is now **Lightning Mastery**. Also new: Maelstrom Weapon (Enhancement), Riptide (Restoration, healing over time only, 12-second cooldown).",
+   "text": "Lava Burst was cut before launch: **Call of Thunder** (+5% crit on Lightning Bolt and Chain Lightning) takes its spot, and Elemental Mastery is now **Lightning Mastery**. Also new: Maelstrom Weapon (Enhancement), Riptide (Restoration, healing over time with an instant first tick, 8-second cooldown since Dec 15).",
    "pool": "CLASSES.Shaman.new",
-   "source": "https://us.forums.blizzard.com/en/wow/t/2360696/9; https://news.blizzard.com/en-us/article/24302097/",
-   "added": null,
-   "verified": "2026-11-14",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026 https://www.mmo-champion.com/content/14787-WoW-Forever-Hotfixes-December-15-2026",
+   "added": "2026-12-16",
+   "verified": "2026-12-16",
    "expires": null,
    "note": ""
   },
@@ -1837,6 +1837,15 @@
    "note": ""
   },
   {
+   "text": "**Softer again:** since Dec 15 every non-boss enemy in Barrow Deeps and Hyjal Summit has 15% less health, and on Dec 15 Blizzard announced further \"impactful\" health and damage cuts to almost every encounter in both raids, rolling out from Dec 16. No percentages yet. Umbrinoth is left alone on purpose: Blizzard calls him an optional challenge.",
+   "pool": "DEEP_DIVES.raids",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026 https://www.mmo-champion.com/content/14787-WoW-Forever-Hotfixes-December-15-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302",
+   "added": "2026-12-16",
+   "verified": "2026-12-16",
+   "expires": "2026-12-23",
+   "note": ""
+  },
+  {
    "text": "**Softer since Dec 10:** every enemy in Barrow Deeps and Hyjal Summit does 25% less melee damage, and many early and mid bosses lost 10–20% of their health. Blizzard wants groups who clear Upper Blackrock Spire, Stratholme, Scholomance and Shaper's Terrace to make real progress on a first visit.",
    "pool": "DEEP_DIVES.raids",
    "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-10-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040 https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1",
@@ -1846,12 +1855,12 @@
    "note": ""
   },
   {
-   "text": "**The Wild King Must Die** gives no rewards right now. Blizzard plans the fix next week and will grant the rewards by hotfix to anyone who finishes it first, so turn it in anyway.",
+   "text": "**The Wild King Must Die** has given a reward since Dec 15. Already turned it in? Collect it from Rix Xizzix, the Lost and Found vendor in Booty Bay.",
    "pool": "DEEP_DIVES.raids",
-   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1 https://classicwowforever.com/blue-tracker/",
-   "added": "2026-12-11",
-   "verified": "2026-12-11",
-   "expires": "2026-12-18",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026 https://www.mmo-champion.com/content/14787-WoW-Forever-Hotfixes-December-15-2026",
+   "added": "2026-12-16",
+   "verified": "2026-12-16",
+   "expires": null,
    "note": ""
   },
   {
@@ -2320,33 +2329,6 @@
    "added": "2026-11-10",
    "verified": "2026-11-10",
    "expires": null,
-   "note": ""
-  },
-  {
-   "text": "Blizzard's class tuning planned for the Dec 15 maintenance doubles Holy Shock's base healing, raises Oath of Light's max-level bonus to Holy Shock from 345 to 600 and to Flash of Light from 175 to 350, makes Oath of Light free, and has Illumination refund 70% of the mana instead of 50%.",
-   "pool": "DID_YOU_KNOW.vet",
-   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984",
-   "added": "2026-12-13",
-   "verified": "2026-12-13",
-   "expires": "2026-12-15",
-   "note": ""
-  },
-  {
-   "text": "Blizzard's class tuning planned for the Dec 15 maintenance makes Soul Warding cut Power Word: Shield's cost by 60% instead of 15%, doubles Penance's base healing, and has Power Infusion always buff the Priest too and boost Power Word: Shield.",
-   "pool": "DID_YOU_KNOW.vet",
-   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984",
-   "added": "2026-12-13",
-   "verified": "2026-12-13",
-   "expires": "2026-12-15",
-   "note": ""
-  },
-  {
-   "text": "Blizzard's class tuning planned for the Dec 15 maintenance takes Riptide from a 12- to an 8-second cooldown with an instant first tick, twice the spell power per tick and a 50% Chain Heal bonus (was 25%), and adds 25% to Mana Tide Totem.",
-   "pool": "DID_YOU_KNOW.vet",
-   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984",
-   "added": "2026-12-13",
-   "verified": "2026-12-13",
-   "expires": "2026-12-15",
    "note": ""
   },
   {
@@ -2926,6 +2908,42 @@
    "note": ""
   },
   {
+   "text": "Since Dec 15, Fury Warriors Enrage for 12 seconds: a 30% chance for 2–10% more physical damage when hit, and a sure 5–25% when crit. A crit Enrage is only overwritten by the weaker one in its last 3 seconds.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026 https://www.mmo-champion.com/content/14787-WoW-Forever-Hotfixes-December-15-2026",
+   "added": "2026-12-16",
+   "verified": "2026-12-16",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "Since Dec 15, Holy Shock's base healing is doubled, Oath of Light's max-level bonus is 600 to Holy Shock (was 345) and 350 to Flash of Light (was 175) and costs no mana, Illumination refunds 70% (was 50%), and Infusion of Light has no charges: it cuts Holy Light's cast by 1 second for its full 15 seconds.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026 https://www.mmo-champion.com/content/14787-WoW-Forever-Hotfixes-December-15-2026",
+   "added": "2026-12-16",
+   "verified": "2026-12-16",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "Since Dec 15, Riptide has an 8-second cooldown (was 12) with an instant first tick, twice the spell power per tick and a 50% Chain Heal bonus (was 25%). Tidal Focus saves 2–10% mana (was 1–5%) and Mana Tide Totem gives 25% more.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026 https://www.mmo-champion.com/content/14787-WoW-Forever-Hotfixes-December-15-2026",
+   "added": "2026-12-16",
+   "verified": "2026-12-16",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "Since Dec 15, Soul Warding cuts Power Word: Shield's cost by 60% instead of 15%, Penance's base healing is doubled, and Power Infusion always buffs the Priest too and boosts Power Word: Shield.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026 https://www.mmo-champion.com/content/14787-WoW-Forever-Hotfixes-December-15-2026",
+   "added": "2026-12-16",
+   "verified": "2026-12-16",
+   "expires": null,
+   "note": ""
+  },
+  {
    "text": "Since Dec 3, Dire Maul Tribute buffs fall off when you die. Before that fix they were surviving death.",
    "pool": "DID_YOU_KNOW.vet",
    "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-3-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18",
@@ -3400,15 +3418,6 @@
    "added": null,
    "verified": null,
    "expires": null,
-   "note": ""
-  },
-  {
-   "text": "The first raid week in the Americas is short: raids unlock Wednesday Dec 9 at 3 PM PST and reset Tuesday Dec 15 at 7 AM PST, five days and 16 hours later.",
-   "pool": "DID_YOU_KNOW.vet",
-   "source": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9 https://halfbakedwarcraft.com/news/wow-forever-raids-unlock-time-weekly-reset/ https://timesaver.gg/blog/wow-forever-raid-lockouts-reset",
-   "added": "2026-12-06",
-   "verified": "2026-12-06",
-   "expires": "2026-12-15",
    "note": ""
   },
   {
@@ -4384,15 +4393,6 @@
    "note": ""
   },
   {
-   "text": "**Priest or Hunter? Open your talents before raid night** → on Dec 7 Blizzard removed early-development talents that were wrongly available and refunded the points spent on them.",
-   "pool": "TIPS.leveling",
-   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
-   "added": "2026-12-08",
-   "verified": "2026-12-08",
-   "expires": "2026-12-15",
-   "note": ""
-  },
-  {
    "text": "**Quest with friends freely** → grouping doesn't reduce the XP you get for turning in quests.",
    "pool": "TIPS.leveling",
    "source": "",
@@ -4636,12 +4636,12 @@
    "note": ""
   },
   {
-   "text": "**Arms Warrior? Open with Spearing Strike after the Dec 15 maintenance** → Blizzard's planned tuning makes it generate 15 Rage instead of costing 15, adds its bonus damage against targets wearing a physical absorb, and raises Mortal Strike from 100% to 150% weapon damage.",
+   "text": "**Arms Warrior? Open with Spearing Strike** → since Dec 15 it generates 15 Rage instead of costing 15, comes up every 15 seconds (was 20), and gets its bonus damage against targets wearing a physical absorb like Power Word: Shield or Ice Barrier. Mortal Strike now hits for 150% weapon damage (was 100%).",
    "pool": "TIPS.pvp",
-   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984",
-   "added": "2026-12-13",
-   "verified": "2026-12-13",
-   "expires": "2026-12-15",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026 https://www.mmo-champion.com/content/14787-WoW-Forever-Hotfixes-December-15-2026",
+   "added": "2026-12-16",
+   "verified": "2026-12-16",
+   "expires": null,
    "note": ""
   },
   {
@@ -4723,6 +4723,15 @@
    "added": null,
    "verified": null,
    "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Hold off on judging your epic PvP gear** → Blizzard plans to raise epic PvP armor to item level 68 (chests and legs to 70) and Rank 14 weapons to 68 with more Stamina, confirmed in a coming hotfix post. Not live yet.",
+   "pool": "TIPS.pvp",
+   "source": "https://us.forums.blizzard.com/en/wow/t/is-pvp-gear-going-to-be-updated-as-well/2450860/2 https://eu.forums.blizzard.com/en/wow/t/pvp-gear-also-needs-to-get-buffed-accordingly/650468/66",
+   "added": "2026-12-16",
+   "verified": "2026-12-16",
+   "expires": "2026-12-23",
    "note": ""
   },
   {

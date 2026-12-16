@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.12.34 (2026-12-16)
+Rolling facts check, Wednesday deep pass. New Blizzard posts since the last run: "WoW: Forever Hotfixes - December 15, 2026" (news.blizzard.com/en-us/article/24315281; Wowhead blue tracker and mmo-champion.com/content/14787 copies match, icy-veins.com and bluetracker.gg too), which confirms the Dec 15 class tuning is live and adds raid trash health cuts; Kaivax's "WoW: Forever Additional Raid Adjustments - December 16" (us.forums.blizzard.com/en/wow/t/2452302, Dec 16 02:13 UTC); Kaivax on PvP items (us.forums.blizzard.com/en/wow/t/2450860/2 and eu.forums.blizzard.com/en/wow/t/650468/66, Dec 15 03:21 UTC); and the Patch 1.60.2 PTR opening (us.forums.blizzard.com/en/wow/t/2452142, contents not announced).
+- **Class tuning lines (planned → live, expiry removed):** Holy Paladin (adds Infusion of Light: no charges, -1 s Holy Light cast for 15 s), Priest, Restoration Shaman (adds Tidal Focus 2–10%, was 1–5%), each now "Since Dec 15, …".
+- **Arms pvp tip (planned → live):** adds Spearing Strike cooldown 15 s (was 20); physical absorb examples.
+- **Shaman card:** Riptide "12-second cooldown" → "instant first tick, 8-second cooldown since Dec 15".
+- **The Wild King Must Die (expiry removed):** "gives no rewards right now … fix next week" → "has given a reward since Dec 15; earlier finishers claim it from Rix Xizzix (Lost and Found, Booty Bay)".
+- **New line (raid deep dive, expires Dec 23):** Dec 15 non-boss enemies -15% health in Barrow Deeps and Hyjal Summit; further health and damage cuts to almost every encounter announced, rolling out from Dec 16, no percentages yet; Umbrinoth excluded as an optional challenge.
+- **New line (pvp tip, expires Dec 23):** planned epic PvP armor iLvl 68 (chests/legs 70), Rank 14 weapons iLvl 68 with more Stamina; not live yet.
+- **New line (did-you-know):** Fury Enrage rework (30% for 2–10% when hit, 100% for 5–25% when crit, 12 s).
+- **Retired (expired Dec 15):** short first Americas raid week; Priest/Hunter talent refund tip.
+- **Not added:** Light's Vigil -20% mana, Purification cast time, Iron Will 3-point talent, individual boss nerfs, Shaper's Terrace Tarnished Undermine Reals, Beren's Peril respawn, 4-piece proc fixes, 1.60.2 PTR finds (Skyborne SD models, streamer mode: Warcraft Tavern only, one source).
+- **Kept:** Rogue poisons and Blinding Powder bind-on-pickup (expires Dec 23; classicwowforever.com still lists it as not fixed).
+- **Deep pass:** class cards, /keybinds and rotations re-checked for Paladin, Priest, Shaman and Warrior (only the Riptide card line needed a change). Raid lines, KEY_DATES and NEXT_UP re-checked: no new unlock dates or Hardcore date from Blizzard.
+- **Re-verified:** `due 40` is the countdown-only numbered deep dives (no longer post) plus the Priest/Rogue/Warrior beta tournament card lines (one source); nothing changed or retired.
+- **Base branch:** stacked on facts/2026-12-15 (1.12.33, unshipped), which stacks on facts/2026-12-14 (1.12.32).
+
 ## 1.12.33 (2026-12-15)
 Rolling facts check. New Blizzard post since the last run: "WoW: Forever Hotfixes - December 14, 2026" (news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-14-2026; us.forums.blizzard.com/en/wow/t/2403040; Kaivax, Dec 14 17:09 PT per classicwowforever.com; wowhead.com/forever/blue-tracker and wow.gg/guides/wow-forever-hotfixes-14-12-26 copies match). Raid gear improved, Winter's Chill rework, Underdusk Frenzy nerf, Well of Sorrow and Power Overwhelming fixes, extra guards at the Summit of Eternity flight point. Kaivax also replied in the raid items thread (us.forums.blizzard.com/en/wow/t/2447823/389, Dec 14 13:12 PT, quoted by icy-veins.com and classicwowforever.com) that the change is live. No Dec 15 section yet: the Dec 15 class tuning is still unconfirmed.
 - **Raid loot line (updated, expiry removed):** "Blizzard plans to rework most Barrow Deeps and Hyjal Summit drops with the Dec 14 hotfixes … hang on to raid drops until it lands" → "Raid loot update, Dec 14: Blizzard improved most drops from Barrow Deeps, Hyjal Summit and Onyxia's Lair; first-half boss items more useful, later bosses also modest item-level increases." No item-level numbers published.

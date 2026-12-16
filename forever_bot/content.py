@@ -1298,7 +1298,6 @@ DID_YOU_KNOW += [
 # halfbakedwarcraft.com and timesaver.gg.
 DID_YOU_KNOW += [
     ("vet", "Onyxia is on a weekly lockout in Forever, resetting with the other raids instead of every five days."),
-    ("vet", "The first raid week in the Americas is short: raids unlock Wednesday Dec 9 at 3 PM PST and reset Tuesday Dec 15 at 7 AM PST, five days and 16 hours later."),
 ]
 
 # ------------------------------------------------------------------ 1.12.25: facts pass, Dec 7
@@ -1317,7 +1316,6 @@ DID_YOU_KNOW += [
 # Blizzard: "WoW: Forever Hotfixes - December 7, 2026" (us.forums.blizzard.com/en/wow/t/2403040/20, Kaivax,
 # Dec 8 01:19 UTC; also news.blizzard.com/en-us/article/24315281 and Wowhead's Forever blue tracker).
 TIPS["leveling"] += [
-    "**Priest or Hunter? Open your talents before raid night** → on Dec 7 Blizzard removed early-development talents that were wrongly available and refunded the points spent on them.",
 ]
 DID_YOU_KNOW += [
     ("vet", "Since Dec 7, bind-on-pickup boss loot in dungeons, the Dire Maul Tribute chest included, only goes to players who were there when the boss died."),
@@ -1363,7 +1361,7 @@ DID_YOU_KNOW += [
 # (us.forums.blizzard.com/en/wow/t/2446356; copied by classicwowforever.com's blue tracker).
 DEEP_DIVES["raids"][1].extend([
     "**Softer since Dec 10:** every enemy in Barrow Deeps and Hyjal Summit does 25% less melee damage, and many early and mid bosses lost 10–20% of their health. Blizzard wants groups who clear Upper Blackrock Spire, Stratholme, Scholomance and Shaper's Terrace to make real progress on a first visit.",
-    "**The Wild King Must Die** gives no rewards right now. Blizzard plans the fix next week and will grant the rewards by hotfix to anyone who finishes it first, so turn it in anyway.",
+    "**The Wild King Must Die** has given a reward since Dec 15. Already turned it in? Collect it from Rix Xizzix, the Lost and Found vendor in Booty Bay.",
 ])
 TIPS["pvp"] += [
     "**Grab the flag in Warsong Gulch** → since Dec 10 each capture is worth 180 honor instead of 80.",
@@ -1393,15 +1391,15 @@ DID_YOU_KNOW += [
 
 # ------------------------------------------------------------------ 1.12.31: facts pass, Dec 13
 # Blizzard (Kaivax): "WoW Forever Class Tuning Incoming - December 15" (us.forums.blizzard.com/en/wow/t/2447984,
-# Dec 12 05:55 UTC; Warrior half in a second Kaivax post in the same thread). Planned "with scheduled weekly
-# maintenance next week", to be confirmed in the hotfix post once live, so every line expires Dec 15.
+# Dec 12 05:55 UTC). 1.12.34: live, confirmed by "WoW: Forever Hotfixes - December 15, 2026"
+# (news.blizzard.com/en-us/article/24315281; Wowhead blue tracker and mmo-champion.com/content/14787 copies match).
 DID_YOU_KNOW += [
-    ("vet", "Blizzard's class tuning planned for the Dec 15 maintenance doubles Holy Shock's base healing, raises Oath of Light's max-level bonus to Holy Shock from 345 to 600 and to Flash of Light from 175 to 350, makes Oath of Light free, and has Illumination refund 70% of the mana instead of 50%."),
-    ("vet", "Blizzard's class tuning planned for the Dec 15 maintenance makes Soul Warding cut Power Word: Shield's cost by 60% instead of 15%, doubles Penance's base healing, and has Power Infusion always buff the Priest too and boost Power Word: Shield."),
-    ("vet", "Blizzard's class tuning planned for the Dec 15 maintenance takes Riptide from a 12- to an 8-second cooldown with an instant first tick, twice the spell power per tick and a 50% Chain Heal bonus (was 25%), and adds 25% to Mana Tide Totem."),
+    ("vet", "Since Dec 15, Holy Shock's base healing is doubled, Oath of Light's max-level bonus is 600 to Holy Shock (was 345) and 350 to Flash of Light (was 175) and costs no mana, Illumination refunds 70% (was 50%), and Infusion of Light has no charges: it cuts Holy Light's cast by 1 second for its full 15 seconds."),
+    ("vet", "Since Dec 15, Soul Warding cuts Power Word: Shield's cost by 60% instead of 15%, Penance's base healing is doubled, and Power Infusion always buffs the Priest too and boosts Power Word: Shield."),
+    ("vet", "Since Dec 15, Riptide has an 8-second cooldown (was 12) with an instant first tick, twice the spell power per tick and a 50% Chain Heal bonus (was 25%). Tidal Focus saves 2–10% mana (was 1–5%) and Mana Tide Totem gives 25% more."),
 ]
 TIPS["pvp"] += [
-    "**Arms Warrior? Open with Spearing Strike after the Dec 15 maintenance** → Blizzard's planned tuning makes it generate 15 Rage instead of costing 15, adds its bonus damage against targets wearing a physical absorb, and raises Mortal Strike from 100% to 150% weapon damage.",
+    "**Arms Warrior? Open with Spearing Strike** → since Dec 15 it generates 15 Rage instead of costing 15, comes up every 15 seconds (was 20), and gets its bonus damage against targets wearing a physical absorb like Power Word: Shield or Ice Barrier. Mortal Strike now hits for 150% weapon damage (was 100%).",
 ]
 
 
@@ -1427,6 +1425,21 @@ TIPS["pvp"] += [
     "**Picking fights at the Summit of Eternity flight point in Hyjal? Pull them away first** → since Dec 14 Blizzard has extra guards near the flight master there to cut down on skirmishes.",
 ]
 
+# ------------------------------------------------------------------ 1.12.34: facts pass, Dec 16 (deep)
+# Blizzard: "WoW: Forever Hotfixes - December 15, 2026" (news.blizzard.com/en-us/article/24315281; Wowhead blue tracker,
+# mmo-champion.com/content/14787 and icy-veins.com copies match); Kaivax's "WoW: Forever Additional Raid Adjustments -
+# December 16" (us.forums.blizzard.com/en/wow/t/2452302, Dec 16 02:13 UTC); Kaivax on PvP items
+# (us.forums.blizzard.com/en/wow/t/2450860/2, Dec 15 03:21 UTC; same text eu.forums.blizzard.com/en/wow/t/650468/66).
+DEEP_DIVES["raids"][1].extend([
+    "**Softer again:** since Dec 15 every non-boss enemy in Barrow Deeps and Hyjal Summit has 15% less health, and on Dec 15 Blizzard announced further \"impactful\" health and damage cuts to almost every encounter in both raids, rolling out from Dec 16. No percentages yet. Umbrinoth is left alone on purpose: Blizzard calls him an optional challenge.",
+])
+TIPS["pvp"] += [
+    "**Hold off on judging your epic PvP gear** → Blizzard plans to raise epic PvP armor to item level 68 (chests and legs to 70) and Rank 14 weapons to 68 with more Stamina, confirmed in a coming hotfix post. Not live yet.",
+]
+DID_YOU_KNOW += [
+    ("vet", "Since Dec 15, Fury Warriors Enrage for 12 seconds: a 30% chance for 2–10% more physical damage when hit, and a sure 5–25% when crit. A crit Enrage is only overwritten by the weaker one in its last 3 seconds."),
+]
+
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
 # What's new page (foreversherpa.github.io/whatsnew.html). Newest first. "line" is the one-liner a
@@ -1434,6 +1447,9 @@ TIPS["pvp"] += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.34", "date": "2026-12-16", "title": "Dec 15 hotfixes and class tuning",
+     "line": None, "internal": False,
+     "notes": ["Updated: Blizzard's Dec 15 class tuning is live, so the Holy Paladin, Priest, Restoration Shaman and Arms lines now say \"since Dec 15\" (Spearing Strike's cooldown also drops to 15 seconds), and the Shaman card shows Riptide's 8-second cooldown. The Wild King Must Die now gives its reward (earlier finishers claim it from Rix Xizzix in Booty Bay). New: Fury's reworked Enrage, 15% less trash health in Barrow Deeps and Hyjal Summit with more raid cuts rolling out from Dec 16 (Umbrinoth excluded), and Blizzard's planned epic PvP gear and Rank 14 weapon upgrade. Dropped the expired short-raid-week and talent-refund lines."]},
     {"version": "1.12.33", "date": "2026-12-15", "title": "Dec 14 hotfixes",
      "line": None, "internal": False,
      "notes": ["Updated: the raid loot rework is live since Dec 14, covering Barrow Deeps, Hyjal Summit and Onyxia's Lair. New: Winter's Chill now scales with Frostbolt cast time, Underdusk Frenzies hit softer, the Well of Sorrow casting fix, and extra guards at the Summit of Eternity flight point."]},
