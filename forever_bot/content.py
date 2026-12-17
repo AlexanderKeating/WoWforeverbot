@@ -1382,7 +1382,7 @@ TIPS["professions"] += [
     "**Alchemists: redo your Flask of the Titans math** → since Dec 11 it takes 20 Gromsblood (was 30) and 6 Stonescale Oil (was 10), and every 30-minute stat elixir now lasts an hour, so raiders use half as many.",
 ]
 DEEP_DIVES["raids"][1].extend([
-    "**Anara Chillwind (Hyjal Summit), since Dec 11:** Singularity, Starfall and Lunar Venting hit 35% softer, Singularity and Starfall can now be resisted, and Lunar Mark hits 5 targets instead of 6 on a longer cooldown.",
+    "**Anara Chillwind (Hyjal Summit):** Singularity and Starfall can be resisted since Dec 11. After the Dec 15–16 cuts Lunar Mark hits 3 targets, Lunar and Umbral Expulsion reach 10 yards instead of 20, and Singularity ticks every second instead of every half-second.",
 ])
 DID_YOU_KNOW += [
     ("vet", "Since Dec 11, Damaged Undermine Supply Crates drop more materials, weighted toward raiding herbs, and can hold Dark Rune and Death Lotus. Raw Winter Squid, Stonescale Eel, Devilsaur Leather and Huge Emerald are out."),
@@ -1431,13 +1431,23 @@ TIPS["pvp"] += [
 # December 16" (us.forums.blizzard.com/en/wow/t/2452302, Dec 16 02:13 UTC); Kaivax on PvP items
 # (us.forums.blizzard.com/en/wow/t/2450860/2, Dec 15 03:21 UTC; same text eu.forums.blizzard.com/en/wow/t/650468/66).
 DEEP_DIVES["raids"][1].extend([
-    "**Softer again:** since Dec 15 every non-boss enemy in Barrow Deeps and Hyjal Summit has 15% less health, and on Dec 15 Blizzard announced further \"impactful\" health and damage cuts to almost every encounter in both raids, rolling out from Dec 16. No percentages yet. Umbrinoth is left alone on purpose: Blizzard calls him an optional challenge.",
+    "**Softer again, Dec 15–16:** non-boss enemies in Barrow Deeps and Hyjal Summit lost 15% health twice, plus 10% melee damage, and almost every boss got cut: the Wild King -60% health, Ravus and Darlissa and the Time-Lost Battalion -40%, Onyxia -33%, and Well of Sorrow's enrage timer is 60 seconds longer. Umbrinoth is left alone on purpose as an optional challenge.",
 ])
 TIPS["pvp"] += [
     "**Hold off on judging your epic PvP gear** → Blizzard plans to raise epic PvP armor to item level 68 (chests and legs to 70) and Rank 14 weapons to 68 with more Stamina, confirmed in a coming hotfix post. Not live yet.",
 ]
 DID_YOU_KNOW += [
     ("vet", "Since Dec 15, Fury Warriors Enrage for 12 seconds: a 30% chance for 2–10% more physical damage when hit, and a sure 5–25% when crit. A crit Enrage is only overwritten by the weaker one in its last 3 seconds."),
+]
+
+# ------------------------------------------------------------------ 1.12.35: facts pass, Dec 17
+# Blizzard: "WoW: Forever Hotfixes - December 16, 2026" (us.forums.blizzard.com/en/wow/t/2403040/27, Kaivax;
+# Wowhead blue tracker and bluetracker.gg copies of news.blizzard.com/en-us/article/24315281 match).
+DEEP_DIVES["raids"][1].extend([
+    "**Council of Thorns (Hyjal Summit), since Dec 16:** Lady Starsong's Astral Influence, Starsurge and Arcane Wrath can no longer be dodged by breaking line of sight, Dire Cat Form deals half the damage, and Hurricane and Rake tick every 3 seconds.",
+])
+TIPS["leveling"] += [
+    "**Tirion missing for \"In Dreams\" in Western Plaguelands? Hand it in to him in Eastern Plaguelands** → since Dec 16 either Tirion takes the turn-in, so you're not stuck waiting on him in the west.",
 ]
 
 # ------------------------------------------------------------------ 1.9: what's new
@@ -1447,6 +1457,9 @@ DID_YOU_KNOW += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.35", "date": "2026-12-17", "title": "Dec 16 raid nerfs",
+     "line": None, "internal": False,
+     "notes": ["Updated: Blizzard's Dec 16 raid cuts are live, so the raid deep dive now has the numbers (non-boss enemies lost another 15% health and 10% melee damage; the Wild King -60% health, Ravus and Darlissa and the Time-Lost Battalion -40%, Onyxia -33%, a longer Well of Sorrow enrage timer) and the Anara Chillwind line shows Lunar Mark on 3 targets. New: Council of Thorns line-of-sight change, and the \"In Dreams\" turn-in fix in the Plaguelands."]},
     {"version": "1.12.34", "date": "2026-12-16", "title": "Dec 15 hotfixes and class tuning",
      "line": None, "internal": False,
      "notes": ["Updated: Blizzard's Dec 15 class tuning is live, so the Holy Paladin, Priest, Restoration Shaman and Arms lines now say \"since Dec 15\" (Spearing Strike's cooldown also drops to 15 seconds), and the Shaman card shows Riptide's 8-second cooldown. The Wild King Must Die now gives its reward (earlier finishers claim it from Rix Xizzix in Booty Bay). New: Fury's reworked Enrage, 15% less trash health in Barrow Deeps and Hyjal Summit with more raid cuts rolling out from Dec 16 (Umbrinoth excluded), and Blizzard's planned epic PvP gear and Rank 14 weapon upgrade. Dropped the expired short-raid-week and talent-refund lines."]},

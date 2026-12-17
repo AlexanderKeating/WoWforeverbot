@@ -1756,11 +1756,11 @@
    "note": ""
   },
   {
-   "text": "**Anara Chillwind (Hyjal Summit), since Dec 11:** Singularity, Starfall and Lunar Venting hit 35% softer, Singularity and Starfall can now be resisted, and Lunar Mark hits 5 targets instead of 6 on a longer cooldown.",
+   "text": "**Anara Chillwind (Hyjal Summit):** Singularity and Starfall can be resisted since Dec 11. After the Dec 15–16 cuts Lunar Mark hits 3 targets, Lunar and Umbral Expulsion reach 10 yards instead of 20, and Singularity ticks every second instead of every half-second.",
    "pool": "DEEP_DIVES.raids",
-   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026 https://seramate.com/forever/blue-tracker/wow-forever-hotfixes-december-11-2026-33dd1df8",
-   "added": "2026-12-12",
-   "verified": "2026-12-12",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/27 https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-december-16-2026-world-of-warcraft-blizzard-news-24315281 https://www.bluetracker.gg/wow/topic/us-en/24315281-wow-forever-hotfixes-december-16-2026/",
+   "added": "2026-12-17",
+   "verified": "2026-12-17",
    "expires": null,
    "note": ""
   },
@@ -1788,6 +1788,15 @@
    "source": "",
    "added": null,
    "verified": null,
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Council of Thorns (Hyjal Summit), since Dec 16:** Lady Starsong's Astral Influence, Starsurge and Arcane Wrath can no longer be dodged by breaking line of sight, Dire Cat Form deals half the damage, and Hurricane and Rake tick every 3 seconds.",
+   "pool": "DEEP_DIVES.raids",
+   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/27 https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-december-16-2026-world-of-warcraft-blizzard-news-24315281 https://www.bluetracker.gg/wow/topic/us-en/24315281-wow-forever-hotfixes-december-16-2026/",
+   "added": "2026-12-17",
+   "verified": "2026-12-17",
    "expires": null,
    "note": ""
   },
@@ -1837,12 +1846,12 @@
    "note": ""
   },
   {
-   "text": "**Softer again:** since Dec 15 every non-boss enemy in Barrow Deeps and Hyjal Summit has 15% less health, and on Dec 15 Blizzard announced further \"impactful\" health and damage cuts to almost every encounter in both raids, rolling out from Dec 16. No percentages yet. Umbrinoth is left alone on purpose: Blizzard calls him an optional challenge.",
+   "text": "**Softer again, Dec 15–16:** non-boss enemies in Barrow Deeps and Hyjal Summit lost 15% health twice, plus 10% melee damage, and almost every boss got cut: the Wild King -60% health, Ravus and Darlissa and the Time-Lost Battalion -40%, Onyxia -33%, and Well of Sorrow's enrage timer is 60 seconds longer. Umbrinoth is left alone on purpose as an optional challenge.",
    "pool": "DEEP_DIVES.raids",
-   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026 https://www.mmo-champion.com/content/14787-WoW-Forever-Hotfixes-December-15-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302",
-   "added": "2026-12-16",
-   "verified": "2026-12-16",
-   "expires": "2026-12-23",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/27 https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-december-16-2026-world-of-warcraft-blizzard-news-24315281 https://www.bluetracker.gg/wow/topic/us-en/24315281-wow-forever-hotfixes-december-16-2026/",
+   "added": "2026-12-17",
+   "verified": "2026-12-17",
+   "expires": null,
    "note": ""
   },
   {
@@ -4425,6 +4434,15 @@
    "source": "",
    "added": null,
    "verified": null,
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Tirion missing for \"In Dreams\" in Western Plaguelands? Hand it in to him in Eastern Plaguelands** → since Dec 16 either Tirion takes the turn-in, so you're not stuck waiting on him in the west.",
+   "pool": "TIPS.leveling",
+   "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/27 https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-december-16-2026-world-of-warcraft-blizzard-news-24315281 https://www.bluetracker.gg/wow/topic/us-en/24315281-wow-forever-hotfixes-december-16-2026/",
+   "added": "2026-12-17",
+   "verified": "2026-12-17",
    "expires": null,
    "note": ""
   },

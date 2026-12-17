@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.12.35 (2026-12-17)
+Rolling facts check. New Blizzard post since the last run: "WoW: Forever Hotfixes - December 16, 2026" (Kaivax, us.forums.blizzard.com/en/wow/t/2403040/27; Wowhead blue tracker and bluetracker.gg copies of news.blizzard.com/en-us/article/24315281 carry the same Dec 16 section). It is the "Additional Raid Adjustments" announced Dec 16, now live with numbers, plus Snowball, Hyjal Berries and "In Dreams" fixes.
+- **Raid deep dive "Softer again" (expiry removed):** "further cuts … rolling out from Dec 16. No percentages yet" → "Dec 15–16: non-boss enemies lost 15% health twice plus 10% melee damage; Wild King -60% health, Ravus and Darlissa and the Time-Lost Battalion -40%, Onyxia -33%, Well of Sorrow enrage +60 s". Umbrinoth note kept.
+- **Anara Chillwind line:** "Lunar Mark hits 5 targets instead of 6 on a longer cooldown" and "-35% Singularity/Starfall/Lunar Venting" → "Singularity and Starfall resistible since Dec 11; after Dec 15–16 Lunar Mark hits 3 targets, Lunar and Umbral Expulsion 10 yards (was 20), Singularity ticks every 1 s (was 0.5 s)". Dec 15 (5 → 4) and Dec 16 (Lunar Mark targets → 3) made the old count wrong.
+- **New line (raid deep dive):** Council of Thorns: Lady Starsong's Astral Influence, Starsurge and Arcane Wrath no longer avoidable by line of sight; Dire Cat Form deals half damage; Hurricane and Rake tick every 3 s.
+- **New line (leveling tip):** "In Dreams" can be turned in to Tirion in Eastern Plaguelands if he's unavailable in Western Plaguelands.
+- **Not added:** individual boss percentages beyond the headline ones, Snowballs no longer trigger other effects, Hyjal Berries from Hyjal Bears and Deadwood Furbolgs (no source says what they're for), Fury Enrage crit fix (the existing line already describes the intended behaviour).
+- **Kept:** epic PvP gear plan (expires Dec 23; Dec 16 post doesn't mention it), Rogue poisons bind-on-pickup (expires Dec 23).
+- **Re-verified:** `due 15` is the same countdown-only numbered deep dives plus the Priest/Rogue/Warrior beta tournament lines (one source); nothing changed or retired. Nothing past its expiry.
+- **Base branch:** stacked on facts/2026-12-16-deep (1.12.34, unshipped), which stacks on 12-15 and 12-14.
+
 ## 1.12.34 (2026-12-16)
 Rolling facts check, Wednesday deep pass. New Blizzard posts since the last run: "WoW: Forever Hotfixes - December 15, 2026" (news.blizzard.com/en-us/article/24315281; Wowhead blue tracker and mmo-champion.com/content/14787 copies match, icy-veins.com and bluetracker.gg too), which confirms the Dec 15 class tuning is live and adds raid trash health cuts; Kaivax's "WoW: Forever Additional Raid Adjustments - December 16" (us.forums.blizzard.com/en/wow/t/2452302, Dec 16 02:13 UTC); Kaivax on PvP items (us.forums.blizzard.com/en/wow/t/2450860/2 and eu.forums.blizzard.com/en/wow/t/650468/66, Dec 15 03:21 UTC); and the Patch 1.60.2 PTR opening (us.forums.blizzard.com/en/wow/t/2452142, contents not announced).
 - **Class tuning lines (planned → live, expiry removed):** Holy Paladin (adds Infusion of Light: no charges, -1 s Holy Light cast for 15 s), Priest, Restoration Shaman (adds Tidal Focus 2–10%, was 1–5%), each now "Since Dec 15, …".
