@@ -5,7 +5,9 @@ Goal: posts track the live game within a day, every line has a source, and serve
 
 ## Hard rules
 - **Never push to `main`, merge, or deploy.** Work on a new branch `facts/YYYY-MM-DD` (add `-deep` on Wednesdays) off the latest `main`.
-  Alex merges only after he says "ship it".
+  The facts verifier (`tools/VERIFY.md`, a separate scheduled run) checks the branch and merges it if every gate
+  passes; otherwise it holds it and Alex merges by hand after he says "ship it". Keep each run inside the verifier's
+  gates (only the facts files, under 60 content lines) or it will be held.
 - **No pings, no posts, no Discord messages.** Render is read-only (logs only), never trigger a deploy or change env vars.
 - **Sources, in order:** Blizzard (news.blizzard.com, the "WoW: Forever Hotfixes" forum thread, Kaivax/Aggrend blue posts,
   development notes, known issues) → Wowhead, Warcraft Tavern, Icy Veins → everything else.
