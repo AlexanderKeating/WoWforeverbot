@@ -1470,9 +1470,9 @@
   {
    "text": "**Treat Hardcore as a free second shot when it arrives** → a Hardcore character that dies can transfer to another ruleset, PvP included, so a death isn't the end of that character.",
    "pool": "DEEP_DIVES.9",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24319210 https://www.wowhead.com/forever/news/world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4th-384264 https://www.mmo-champion.com/content/14793-The-World-of-Warcraft-Forever-Hardcore-Ruleset-Goes-Live-February-4",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
@@ -1558,56 +1558,56 @@
    "note": ""
   },
   {
-   "text": "**Hardcore:** points earned there count everywhere, but not the other way around. PvP challenges are swapped for Hardcore-only ones.",
+   "text": "**Hardcore:** points from challenges shared with other rulesets count there too, but not the other way around. The 12 Hardcore-only points at launch stay in Hardcore.",
    "pool": "DEEP_DIVES.legacy",
-   "source": "",
-   "added": null,
-   "verified": null,
+   "source": "https://news.blizzard.com/en-us/article/24319210 https://www.wowhead.com/forever/news/world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4th-384264 https://www.mmo-champion.com/content/14793-The-World-of-Warcraft-Forever-Hardcore-Ruleset-Goes-Live-February-4",
+   "added": "2026-12-18",
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Rewards:** points also unlock account-wide cosmetics. At launch: a Replica Ironforge Air Rifle toy, a Spectral Bear Cub pet, a Spectral Bear Tabard and the Reins of the Spectral Bear mount.",
    "pool": "DEEP_DIVES.legacy",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Spending:** each character can spend up to 16 points at launch across three trees: Professions, Adventure and Resourcefulness.",
    "pool": "DEEP_DIVES.legacy",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Unlock:** your first point, usually at level 25. 150 in a crafting profession or exploring the entire world map also counts. Open it with **Y**.",
    "pool": "DEEP_DIVES.legacy",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
   {
    "text": "**What it is:** Forever's replacement for achievements. 65 challenges, each worth one Legacy Point, earned across your whole Battle.net account.",
    "pool": "DEEP_DIVES.legacy",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Where points come from:** Classes 27 (levels 25, 45 and 60 on all nine) · Tradeskills 18 · PvP 12 · Dungeons 3 · Raids 3 · Adventure 2.",
    "pool": "DEEP_DIVES.legacy",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
@@ -1801,6 +1801,15 @@
    "note": ""
   },
   {
+   "text": "**Died in Barrow Deeps?** Since Dec 17, talk to the ghostly Fallen Warden near the Winterspring entrance while you're a ghost, to teleport your spirit to the Mount Hyjal entrance.",
+   "pool": "DEEP_DIVES.raids",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-17-2026 https://www.mmo-champion.com/content/14797-WoW-Forever-Hotfixes-December-17-2026",
+   "added": "2026-12-18",
+   "verified": "2026-12-18",
+   "expires": null,
+   "note": ""
+  },
+  {
    "text": "**Hyjal Summit and Barrow Deeps, since Dec 14:** Underdusk Frenzies hit significantly softer in melee, and in Barrow Deeps' Well of Sorrow you can cast again while both Power Overwhelming and Clearcasting are up. Power Overwhelming no longer follows you out of the raid.",
    "pool": "DEEP_DIVES.raids",
    "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-14-2026 ; https://wow.gg/guides/wow-forever-hotfixes-14-12-26",
@@ -1846,11 +1855,11 @@
    "note": ""
   },
   {
-   "text": "**Softer again, Dec 15–16:** non-boss enemies in Barrow Deeps and Hyjal Summit lost 15% health twice, plus 10% melee damage, and almost every boss got cut: the Wild King -60% health, Ravus and Darlissa and the Time-Lost Battalion -40%, Onyxia -33%, and Well of Sorrow's enrage timer is 60 seconds longer. Umbrinoth is left alone on purpose as an optional challenge.",
+   "text": "**Softer again, Dec 15–16:** non-boss enemies in Barrow Deeps and Hyjal Summit lost 15% health twice, plus 10% melee damage, and almost every boss got cut: the Wild King, Ravus and Darlissa and the Time-Lost Battalion -40% health, Onyxia -33%, and Well of Sorrow's enrage timer is 60 seconds longer. Umbrinoth is left alone on purpose as an optional challenge.",
    "pool": "DEEP_DIVES.raids",
-   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/27 https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-december-16-2026-world-of-warcraft-blizzard-news-24315281 https://www.bluetracker.gg/wow/topic/us-en/24315281-wow-forever-hotfixes-december-16-2026/",
-   "added": "2026-12-17",
-   "verified": "2026-12-17",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-17-2026 https://www.mmo-champion.com/content/14797-WoW-Forever-Hotfixes-December-17-2026 https://us.forums.blizzard.com/en/wow/t/2403040",
+   "added": "2026-12-16",
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
@@ -2190,15 +2199,6 @@
   {
    "text": "Your regular WoW subscription already includes Forever. No separate purchase.",
    "pool": "DID_YOU_KNOW.new",
-   "source": "",
-   "added": null,
-   "verified": null,
-   "expires": null,
-   "note": ""
-  },
-  {
-   "text": "A Hardcore character who dies can transfer to another ruleset, even PvP.",
-   "pool": "DID_YOU_KNOW.vet",
    "source": "",
    "added": null,
    "verified": null,
@@ -2548,6 +2548,15 @@
    "note": ""
   },
   {
+   "text": "Hardcore opens Feb 4, 2027 at 3 PM Pacific / 5 PM Central, with battlegrounds off. A character who dies there can transfer to another ruleset, even PvP, but never back.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://news.blizzard.com/en-us/article/24319210 https://www.wowhead.com/forever/news/world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4th-384264 https://www.mmo-champion.com/content/14793-The-World-of-Warcraft-Forever-Hardcore-Ruleset-Goes-Live-February-4",
+   "added": "2026-12-18",
+   "verified": "2026-12-18",
+   "expires": "2027-02-04",
+   "note": ""
+  },
+  {
    "text": "Hemet Nesingwary's Stranglethorn quests add a Master Hunter's Spellsword option for casters.",
    "pool": "DID_YOU_KNOW.vet",
    "source": "",
@@ -2649,9 +2658,9 @@
   {
    "text": "Legacy Points are shared account-wide across rulesets, except Hardcore.",
    "pool": "DID_YOU_KNOW.vet",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
@@ -3961,6 +3970,15 @@
    "note": ""
   },
   {
+   "text": "**Got a spare Formula: Enchant Bracer - Agility? Pass it on** → since Dec 17 it's no longer bind-on-pickup, so it can go to your guild's enchanter or the Auction House.",
+   "pool": "TIPS.gold",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-17-2026 https://www.mmo-champion.com/content/14797-WoW-Forever-Hotfixes-December-17-2026",
+   "added": "2026-12-18",
+   "verified": "2026-12-18",
+   "expires": null,
+   "note": ""
+  },
+  {
    "text": "**Hit Honored with your home faction before buying riding** → the beta took 10% off riding and your race's mounts, and Legacy Bartering took up to 10% more off mounts.",
    "pool": "TIPS.gold",
    "source": "",
@@ -3990,9 +4008,9 @@
   {
    "text": "**Look at Bartering in the Legacy Professions tree** → it lowers vendor prices on everything you buy.",
    "pool": "TIPS.gold",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
@@ -4011,6 +4029,15 @@
    "source": "",
    "added": null,
    "verified": null,
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Put an herb run back in your routine** → since Dec 17 the average node gives twice the herbs (scarce and zone- or quest-specific ones excluded), and high-level herbs like Dreamfoil, Plaguebloom and Icecap have a 1–3% chance to include a bonus Black Lotus.",
+   "pool": "TIPS.gold",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-17-2026 https://www.mmo-champion.com/content/14797-WoW-Forever-Hotfixes-December-17-2026",
+   "added": "2026-12-18",
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
@@ -4053,9 +4080,9 @@
   {
    "text": "**Take Reagent Economy in the Legacy Resourcefulness tree** → your class abilities stop needing vendor reagents, which adds up fast on reagent-heavy classes.",
    "pool": "TIPS.gold",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
@@ -4080,9 +4107,9 @@
   {
    "text": "**Aim for 15 points first** → that unlocks the first cosmetic reward, a Replica Ironforge Air Rifle toy.",
    "pool": "TIPS.legacy",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
@@ -4098,117 +4125,117 @@
   {
    "text": "**Clear one dungeon from each difficulty group** → finishing a Novice, an Experienced and a Master dungeon is worth a Legacy Point each.",
    "pool": "TIPS.legacy",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Finish the Lord Valthalak dungeon set questline** → it's one of only two Adventure challenges.",
    "pool": "TIPS.legacy",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Get Exalted with the battleground reputations** → each of the four is a Legacy Point.",
    "pool": "TIPS.legacy",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Grab Talented in the Adventure tree on new alts** → your talent points start arriving before level 10.",
    "pool": "TIPS.legacy",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Level a crafting profession to 150, 225 and 300** → each milestone is a Legacy Point, and there are 18 to collect across six crafting professions.",
    "pool": "TIPS.legacy",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Level crafting professions, not gathering ones, for points** → only the six crafting professions have Legacy challenges.",
    "pool": "TIPS.legacy",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Open the Legacy System with Y** → it unlocks with your first Legacy Point, usually at level 25. Hitting 150 in a crafting profession or exploring the whole map works too.",
    "pool": "TIPS.legacy",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Pick Well Rested if you play in short sessions** → you build rested XP faster and can bank more of it.",
    "pool": "TIPS.legacy",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Pick up PvP points even as a casual** → Ranks 3 and 7 and Field of Honor weeks 4, 7 and 10 are all Legacy challenges.",
    "pool": "TIPS.legacy",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
   {
-   "text": "**Planning to try Hardcore when it arrives? Earn some points there** → Hardcore points count on every ruleset, but points from Normal, PvP or Roleplay don't carry into Hardcore.",
+   "text": "**Planning to try Hardcore? Earn your shared Legacy Points there** → any challenge that also exists on other rulesets pays out on those too, while points from Normal, PvP or Roleplay don't carry into Hardcore.",
    "pool": "TIPS.legacy",
-   "source": "",
-   "added": null,
-   "verified": null,
+   "source": "https://news.blizzard.com/en-us/article/24319210 https://www.wowhead.com/forever/news/world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4th-384264 https://www.mmo-champion.com/content/14793-The-World-of-Warcraft-Forever-Hardcore-Ruleset-Goes-Live-February-4",
+   "added": "2026-12-18",
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Push to 55 points for the Spectral Bear mount** → the track also gives a cub pet at 25 and a tabard at 40.",
    "pool": "TIPS.legacy",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Spend Legacy Points per character** → points are shared across your account, but each character picks its own perks.",
    "pool": "TIPS.legacy",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Spend points with your main in mind** → each character can spend up to 16 points at launch across three trees: Professions, Adventure and Resourcefulness.",
    "pool": "TIPS.legacy",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
@@ -4647,9 +4674,9 @@
   {
    "text": "**Aim for Rank 2 early** → that's where the PvP trinket unlocks.",
    "pool": "TIPS.pvp",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24303316",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
@@ -4665,9 +4692,9 @@
   {
    "text": "**Buy the blue Honor set first, then look for Emboldened Seals** → the epic set is your blue piece plus a seal, and seals have rank requirements.",
    "pool": "TIPS.pvp",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24303316",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
@@ -4683,9 +4710,9 @@
   {
    "text": "**Check the PvP tab on your character pane (C)** → it shows your rank, your Rank Points and which rewards you can buy right now.",
    "pool": "TIPS.pvp",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24303316",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
@@ -4701,9 +4728,9 @@
   {
    "text": "**Do your Field of Honor journey tasks every week** → they pay Honor and Rank Points, and three per season also give a Legacy Point.",
    "pool": "TIPS.pvp",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24303316",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
@@ -4737,9 +4764,9 @@
   {
    "text": "**Hit Rank 3 for the cloaks and Rank 4 for the necklace** → they're the first gear on the rank track, well before the epic tokens start at Rank 8.",
    "pool": "TIPS.pvp",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24303316",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
@@ -4818,9 +4845,9 @@
   {
    "text": "**Play the battleground you actually enjoy** → Honor rates were evened out, so Alterac Valley isn't the only efficient pick anymore.",
    "pool": "TIPS.pvp",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24303316",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
@@ -4872,9 +4899,9 @@
   {
    "text": "**Queue on a battleground's holiday week** → holiday-week battlegrounds give bonus Honor and Rank Points.",
    "pool": "TIPS.pvp",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24303316",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
@@ -5007,9 +5034,9 @@
   {
    "text": "**Pick up Frequent Flier in your Legacy tree if you fly a lot** → it makes flight paths cheaper and faster.",
    "pool": "TIPS.travel",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
@@ -5061,9 +5088,9 @@
   {
    "text": "**Take The Quick and the Dead if you die a lot** → your ghost runs faster, and your helpful spells cost nothing for a minute after you come back.",
    "pool": "TIPS.travel",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307383/ https://www.icy-veins.com/wow-forever/legacy-system",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   },
@@ -5073,6 +5100,15 @@
    "source": "",
    "added": null,
    "verified": null,
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Want the Venomhide Ravasaur? Skip the Raptor Riding** → since Dec 17 the mount doesn't require it, and its cast time is 3 seconds like other mounts.",
+   "pool": "TIPS.travel",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-17-2026 https://www.mmo-champion.com/content/14797-WoW-Forever-Hotfixes-December-17-2026",
+   "added": "2026-12-18",
+   "verified": "2026-12-18",
    "expires": null,
    "note": ""
   }

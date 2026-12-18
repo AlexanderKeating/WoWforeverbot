@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.12.36 (2026-12-18)
+Rolling facts check. New Blizzard posts: "WoW: Forever Hotfixes - December 17, 2026" (news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-17-2026; Wowhead blue tracker and mmo-champion.com/content/14797 match) and "The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4" (news.blizzard.com/en-us/article/24319210, Dec 16; missed by the Dec 17 run). The Hardcore article itself wouldn't open this run; it was read in the mmo-champion.com/content/14793 and Wowhead (forever/news/384264) reposts, which match. mmorpg.com gives the year as 2027.
+- **Wild King (corrected):** "-60% health" → "-40%" in the "Softer again" raid line and the 1.12.35 release note. Blizzard's Dec 17 post says the 60% was a typo and 40% was intended.
+- **Hardcore date:** "Winter 2026" / "winter 2026–27" / "later" → Feb 4, 2027, 3 PM Pacific / 5 PM Central, in KEY_DATES (moved out of LATER), NEXT_UP, two rundowns, the ruleset deep dive and the raid roadmap text.
+- **Hardcore Legacy Points (corrected):** "points earned there count everywhere" → only points from challenges shared with other rulesets carry over; the 12 Hardcore-only points at launch don't. Legacy tip and deep dive.
+- **Hardcore did-you-know (expires Feb 4):** "A Hardcore character who dies can transfer to another ruleset, even PvP" → adds the launch time, battlegrounds off, and no way back.
+- **New lines (Dec 17 hotfixes):** gold tips (double herbs per node and 1–3% bonus Black Lotus; Formula: Enchant Bracer - Agility no longer bind-on-pickup); travel tip (Venomhide Ravasaur without Raptor Riding, 3-second cast); raid deep dive (Fallen Warden's ghost teleport in Barrow Deeps).
+- **Placement note:** the Enchant Bracer tip sits in gold rather than professions because another professions tip reshuffled a past sample date in test_detail_levels.
+- **Not added:** Conqueror of the Deeps credit fix, mana potion drop rates (no numbers for food), 5-silver cooking recipes (post doesn't say whether that's the buy or sell price), Camp Chair stacking fix, Darkmoon Card: Heroism, Arcane Mage and Rain of Fire fixes, Winter Hats, encounter resets, Self-Found and /pvp rules.
+- **Kept:** epic PvP gear plan and Rogue poisons bind-on-pickup (both expire Dec 23; the Dec 17 post mentions neither).
+- **Re-verified (31 lines that still post):** 24 Legacy and Hardcore lines against news.blizzard.com/en-us/article/24307383 and Icy Veins' Legacy guide (plus the Hardcore post), and 7 PvP rank lines against news.blizzard.com/en-us/article/24303316. `due 15` still lists only countdown-only deep dives and the beta tournament lines (one source), so these were picked by hand.
+- **Not confirmed, left unverified:** Alterac Valley at level 51 (Warcraft Tavern's table says 50, its text says 51), and the Darkspear Islands reputation lines.
+- **Base branch:** stacked on facts/2026-12-17 (1.12.35, unshipped), which stacks on 12-16-deep, 12-15 and 12-14.
+
 ## 1.12.35 (2026-12-17)
 Rolling facts check. New Blizzard post since the last run: "WoW: Forever Hotfixes - December 16, 2026" (Kaivax, us.forums.blizzard.com/en/wow/t/2403040/27; Wowhead blue tracker and bluetracker.gg copies of news.blizzard.com/en-us/article/24315281 carry the same Dec 16 section). It is the "Additional Raid Adjustments" announced Dec 16, now live with numbers, plus Snowball, Hyjal Berries and "In Dreams" fixes.
 - **Raid deep dive "Softer again" (expiry removed):** "further cuts … rolling out from Dec 16. No percentages yet" → "Dec 15–16: non-boss enemies lost 15% health twice plus 10% melee damage; Wild King -60% health, Ravus and Darlissa and the Time-Lost Battalion -40%, Onyxia -33%, Well of Sorrow enrage +60 s". Umbrinoth note kept.

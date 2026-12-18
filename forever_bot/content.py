@@ -56,6 +56,7 @@ KEY_DATES = [
     ("2026-11-03", "Name reservation ends"),
     ("2026-11-04", "Launch"),
     ("2026-12-09", "Raids unlock, 3 PM Pacific / 5 PM Central: Barrow Deeps (10), Hyjal Summit (20) and Onyxia's Lair (40)"),
+    ("2027-02-04", "Hardcore ruleset launches, 3 PM Pacific / 5 PM Central"),
 ]
 PAST_DATES = [
     ("2026-09-12", "Announced at BlizzCon"),
@@ -65,11 +66,11 @@ PAST_DATES = [
     ("2026-10-21", "Open stress test"),
     ("2026-10-23", "Beta closes"),
 ]
-LATER = [("Winter 2026", "Hardcore ruleset"), ("Spring / Summer 2027", "Major content updates")]
+LATER = [("Spring / Summer 2027", "Major content updates")]
 # 1.12: "Next up" line on daily posts after raids. (show until, text). Update when Blizzard dates these;
 # an entry stops showing after its date so posts never point at something stale.
 NEXT_UP = [
-    ("2027-03-20", "Hardcore ruleset, winter 2026–27"),
+    ("2027-02-04", "Hardcore ruleset, Feb 4 at 3 PM Pacific / 5 PM Central"),
     ("2027-09-22", "Major content updates, spring and summer 2027"),
 ]
 
@@ -195,7 +196,7 @@ RUNDOWNS = {
          "vets": "Warlockguy (20th seed, last lock in via tiebreakers) dropped G1, then beat Neepzen 3–1. Shamans took 3rd and 4th. #1 seed Korleone went out 9th–12th."},
     9: {"title": "Rulesets: there are no realms",
          "new": "You don't pick a server. You pick a ruleset: Normal, PvP, Roleplay or Roleplay-PvP. Everyone on the same ruleset in your region plays in one big shared world. We're on **PvP, Horde**.",
-         "vets": "One mega-realm per ruleset per region, with layering. PvP ruleset = one faction per account. No cross-ruleset grouping, no transfers at launch. Hardcore comes later; dead Hardcore characters can move to another ruleset, PvP included."},
+         "vets": "One mega-realm per ruleset per region, with layering. PvP ruleset = one faction per account. No cross-ruleset grouping, no transfers at launch. Hardcore opens Feb 4, 2027; dead Hardcore characters can move to another ruleset, PvP included."},
     8: {"title": "Names work differently", "callout_date": "2026-10-27",
          "new": "Every character gets a first and a last name. Someone else can have your first name, but not your full name.",
          "vets": "Uniqueness is regional since realms are gone. Reservation (Oct 27–Nov 3) needs the Heroic pack or higher and is tied to the account that bought it. Blizzard may temporarily limit character creation on the PvP ruleset for an overloaded faction, so reserve early."},
@@ -216,7 +217,7 @@ RUNDOWNS = {
          "vets": "**Camping** (craft at others' camps, shared rest buff) · **Legacy** (each 1–60 finish unlocks alt perks; shared across rulesets except Hardcore) · opt-in **transmog** · HD/classic model toggle · controller support · no flying, no level scaling."},
     2: {"title": "Raids and the roadmap",
          "new": "Raids are big group boss fights. The first three open Dec 9, about five weeks after launch.",
-         "vets": "Barrow Deeps (10), Hyjal Summit (20) and Onyxia's Lair (40) on Dec 9. ||Barrow Deeps reportedly once held a certain infamous demon hunter.|| Hardcore in winter, major updates spring and summer 2027, including a 'revamped iconic raid'."},
+         "vets": "Barrow Deeps (10), Hyjal Summit (20) and Onyxia's Lair (40) on Dec 9. ||Barrow Deeps reportedly once held a certain infamous demon hunter.|| Hardcore on Feb 4, 2027, major updates spring and summer 2027, including a 'revamped iconic raid'."},
     1: {"title": "Launch-day checklist",
          "new": "Tomorrow. Make sure your sub or game time is active, pre-install from the Battle.net dropdown, and pick **PvP ruleset → Horde**.",
          "vets": "Beta and stress-test characters are wiped. Expect queues and layering at launch. PvP faction lock is per account, so don't test an Alliance alt on PvP first."},
@@ -307,7 +308,7 @@ DEEP_DIVES = {
         "**Pick your class for fun first.** No arena is announced; Forever PvP is battlegrounds and world PvP.",
     ]),
     9: ("Rulesets in practice", [
-        "**Normal / PvP / Roleplay / Roleplay-PvP** at launch; **Hardcore** later. Each is one big world per region, split into layers when busy.",
+        "**Normal / PvP / Roleplay / Roleplay-PvP** at launch; **Hardcore** on Feb 4, 2027. Each is one big world per region, split into layers when busy.",
         "**PvP = one faction per account.** Normal and RP don't lock you.",
         "**No cross-ruleset grouping** and **no transfers at launch**: your ruleset is where your friends must be.",
         "**Shared across rulesets:** collections and Legacy points (not Hardcore).",
@@ -504,7 +505,7 @@ _VETS_LONG = {
         "60 and gear up. **Barrow Deeps** is a 10-player raid in a night elf prison; **Hyjal Summit** is a 20-player raid where "
         "Archimonde fell. ||Rumor has it Barrow Deeps once held a certain infamous "
         "demon hunter.|| Molten Core and the other original raids stay locked because the story is set before they opened. "
-        "Hardcore arrives in winter, and major updates are planned for spring and summer 2027, including a \"revamped iconic "
+        "Hardcore arrives on Feb 4, 2027, and major updates are planned for spring and summer 2027, including a \"revamped iconic "
         "raid.\""),
     1: ("Beta and stress-test characters are wiped, so everyone starts fresh. Expect queues and layering on launch night: group "
         "up with friends early so the game puts you on the same layer. Once you're in, set your hearthstone at a quest hub, grab every flight path "
@@ -758,7 +759,7 @@ TIPS["legacy"] = [
     "**Level a crafting profession to 150, 225 and 300** → each milestone is a Legacy Point, and there are 18 to collect across six crafting professions.",
     "**Grab Talented in the Adventure tree on new alts** → your talent points start arriving before level 10.",
     "**Pick Well Rested if you play in short sessions** → you build rested XP faster and can bank more of it.",
-    "**Planning to try Hardcore when it arrives? Earn some points there** → Hardcore points count on every ruleset, but points from Normal, PvP or Roleplay don't carry into Hardcore.",
+    "**Planning to try Hardcore? Earn your shared Legacy Points there** → any challenge that also exists on other rulesets pays out on those too, while points from Normal, PvP or Roleplay don't carry into Hardcore.",
 ]
 
 DEEP_DIVES["legacy"] = ("The Legacy System", [
@@ -767,7 +768,7 @@ DEEP_DIVES["legacy"] = ("The Legacy System", [
     "**Spending:** each character can spend up to 16 points at launch across three trees: Professions, Adventure and Resourcefulness.",
     "**Where points come from:** Classes 27 (levels 25, 45 and 60 on all nine) · Tradeskills 18 · PvP 12 · Dungeons 3 · Raids 3 · Adventure 2.",
     "**Rewards:** points also unlock account-wide cosmetics. At launch: a Replica Ironforge Air Rifle toy, a Spectral Bear Cub pet, a Spectral Bear Tabard and the Reins of the Spectral Bear mount.",
-    "**Hardcore:** points earned there count everywhere, but not the other way around. PvP challenges are swapped for Hardcore-only ones.",
+    "**Hardcore:** points from challenges shared with other rulesets count there too, but not the other way around. The 12 Hardcore-only points at launch stay in Hardcore.",
 ])
 DEEP_DIVES["camping"] = ("Camping 101", [
     "**Light a fire:** Cooking plus Flint and Tinder and wood. Basic Campfire (Cooking 1, 3 items) · Journeyman (Cooking 90, 5 items) · Expert (Cooking 220, 10 items). Each burns for about 10 minutes.",
@@ -1001,7 +1002,7 @@ DID_YOU_KNOW += [
     ("vet", "Uncommon and rare dungeon drops unlock their look for every eligible player in the group, not just the winner."),
     ("new", "You can collect high-level appearances early, but you can't wear them as transmog until level 60."),
     ("new", "Choose Classic Mode on first launch and transmog turns off automatically. You still collect appearances."),
-    ("vet", "A Hardcore character who dies can transfer to another ruleset, even PvP."),
+    ("vet", "Hardcore opens Feb 4, 2027 at 3 PM Pacific / 5 PM Central, with battlegrounds off. A character who dies there can transfer to another ruleset, even PvP, but never back."),
     ("vet", "The PvP ruleset uses faction balance systems similar to Season of Discovery."),
     ("vet", "Battlegrounds are shared across rulesets, except Hardcore."),
     # PvP (Blizzard, Oct 7)
@@ -1431,7 +1432,7 @@ TIPS["pvp"] += [
 # December 16" (us.forums.blizzard.com/en/wow/t/2452302, Dec 16 02:13 UTC); Kaivax on PvP items
 # (us.forums.blizzard.com/en/wow/t/2450860/2, Dec 15 03:21 UTC; same text eu.forums.blizzard.com/en/wow/t/650468/66).
 DEEP_DIVES["raids"][1].extend([
-    "**Softer again, Dec 15–16:** non-boss enemies in Barrow Deeps and Hyjal Summit lost 15% health twice, plus 10% melee damage, and almost every boss got cut: the Wild King -60% health, Ravus and Darlissa and the Time-Lost Battalion -40%, Onyxia -33%, and Well of Sorrow's enrage timer is 60 seconds longer. Umbrinoth is left alone on purpose as an optional challenge.",
+    "**Softer again, Dec 15–16:** non-boss enemies in Barrow Deeps and Hyjal Summit lost 15% health twice, plus 10% melee damage, and almost every boss got cut: the Wild King, Ravus and Darlissa and the Time-Lost Battalion -40% health, Onyxia -33%, and Well of Sorrow's enrage timer is 60 seconds longer. Umbrinoth is left alone on purpose as an optional challenge.",
 ])
 TIPS["pvp"] += [
     "**Hold off on judging your epic PvP gear** → Blizzard plans to raise epic PvP armor to item level 68 (chests and legs to 70) and Rank 14 weapons to 68 with more Stamina, confirmed in a coming hotfix post. Not live yet.",
@@ -1450,6 +1451,20 @@ TIPS["leveling"] += [
     "**Tirion missing for \"In Dreams\" in Western Plaguelands? Hand it in to him in Eastern Plaguelands** → since Dec 16 either Tirion takes the turn-in, so you're not stuck waiting on him in the west.",
 ]
 
+# ------------------------------------------------------------------ 1.12.36: facts pass, Dec 18
+# Blizzard: "WoW: Forever Hotfixes - December 17, 2026" (news.blizzard.com/en-us/article/24315281; mmo-champion.com/content/14797
+# matches) and "Hardcore Ruleset Goes Live February 4" (news.blizzard.com/en-us/article/24319210; Wowhead copy matches).
+TIPS["gold"] += [
+    "**Put an herb run back in your routine** → since Dec 17 the average node gives twice the herbs (scarce and zone- or quest-specific ones excluded), and high-level herbs like Dreamfoil, Plaguebloom and Icecap have a 1–3% chance to include a bonus Black Lotus.",
+    "**Got a spare Formula: Enchant Bracer - Agility? Pass it on** → since Dec 17 it's no longer bind-on-pickup, so it can go to your guild's enchanter or the Auction House.",
+]
+TIPS["travel"] += [
+    "**Want the Venomhide Ravasaur? Skip the Raptor Riding** → since Dec 17 the mount doesn't require it, and its cast time is 3 seconds like other mounts.",
+]
+DEEP_DIVES["raids"][1].extend([
+    "**Died in Barrow Deeps?** Since Dec 17, talk to the ghostly Fallen Warden near the Winterspring entrance while you're a ghost, to teleport your spirit to the Mount Hyjal entrance.",
+])
+
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
 # What's new page (foreversherpa.github.io/whatsnew.html). Newest first. "line" is the one-liner a
@@ -1457,9 +1472,12 @@ TIPS["leveling"] += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.36", "date": "2026-12-18", "title": "Hardcore date and Dec 17 hotfixes",
+     "line": None, "internal": False,
+     "notes": ["Updated: Hardcore now has a date, Feb 4, 2027 at 3 PM Pacific / 5 PM Central, and the Legacy lines explain which Hardcore points carry over. The Wild King's health cut is 40% (Blizzard says the 60% it first posted was a typo). New from the Dec 17 hotfixes: double herbs per node with a chance at bonus Black Lotus, Enchant Bracer - Agility formula no longer bind-on-pickup, Venomhide Ravasaur without Raptor Riding, and the Fallen Warden's ghost teleport in Barrow Deeps."]},
     {"version": "1.12.35", "date": "2026-12-17", "title": "Dec 16 raid nerfs",
      "line": None, "internal": False,
-     "notes": ["Updated: Blizzard's Dec 16 raid cuts are live, so the raid deep dive now has the numbers (non-boss enemies lost another 15% health and 10% melee damage; the Wild King -60% health, Ravus and Darlissa and the Time-Lost Battalion -40%, Onyxia -33%, a longer Well of Sorrow enrage timer) and the Anara Chillwind line shows Lunar Mark on 3 targets. New: Council of Thorns line-of-sight change, and the \"In Dreams\" turn-in fix in the Plaguelands."]},
+     "notes": ["Updated: Blizzard's Dec 16 raid cuts are live, so the raid deep dive now has the numbers (non-boss enemies lost another 15% health and 10% melee damage; the Wild King, Ravus and Darlissa and the Time-Lost Battalion -40%, Onyxia -33%, a longer Well of Sorrow enrage timer) and the Anara Chillwind line shows Lunar Mark on 3 targets. New: Council of Thorns line-of-sight change, and the \"In Dreams\" turn-in fix in the Plaguelands."]},
     {"version": "1.12.34", "date": "2026-12-16", "title": "Dec 15 hotfixes and class tuning",
      "line": None, "internal": False,
      "notes": ["Updated: Blizzard's Dec 15 class tuning is live, so the Holy Paladin, Priest, Restoration Shaman and Arms lines now say \"since Dec 15\" (Spearing Strike's cooldown also drops to 15 seconds), and the Shaman card shows Riptide's 8-second cooldown. The Wild King Must Die now gives its reward (earlier finishers claim it from Rix Xizzix in Booty Bay). New: Fury's reworked Enrage, 15% less trash health in Barrow Deeps and Hyjal Summit with more raid cuts rolling out from Dec 16 (Umbrinoth excluded), and Blizzard's planned epic PvP gear and Rank 14 weapon upgrade. Dropped the expired short-raid-week and talent-refund lines."]},
