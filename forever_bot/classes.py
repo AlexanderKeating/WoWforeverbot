@@ -142,7 +142,7 @@ CLASSES = {
             "**Call of the Elements** at 20: preset four totems and drop them all in one 3-second cast.",
             "**Totemic Call** (was Totemic Projection) pulls all your totems to you, on a 30-second cooldown.",
             "Weapon imbues last **60 minutes** and stack with stones and oils. Windfury Totem is a party buff.",
-            "Lava Burst was cut before launch: **Call of Thunder** (+5% crit on Lightning Bolt and Chain Lightning) takes its spot, and Elemental Mastery is now **Lightning Mastery**. Also new: Maelstrom Weapon (Enhancement), Riptide (Restoration, healing over time only, 12-second cooldown).",
+            "Lava Burst was cut before launch: **Call of Thunder** (+5% crit on Lightning Bolt and Chain Lightning) takes its spot, and Elemental Mastery is now **Lightning Mastery**. Also new: Maelstrom Weapon (Enhancement), Riptide (Restoration, healing over time with an instant first tick, 8-second cooldown since Dec 15).",
         ],
         "leveling": [
             "Set up a Call of the Elements preset at 20. One cast drops all four totems.",

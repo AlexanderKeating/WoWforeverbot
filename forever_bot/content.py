@@ -56,6 +56,7 @@ KEY_DATES = [
     ("2026-11-03", "Name reservation ends"),
     ("2026-11-04", "Launch"),
     ("2026-12-09", "Raids unlock, 3 PM Pacific / 5 PM Central: Barrow Deeps (10), Hyjal Summit (20) and Onyxia's Lair (40)"),
+    ("2027-02-04", "Hardcore ruleset launches, 3 PM Pacific / 5 PM Central"),
 ]
 PAST_DATES = [
     ("2026-09-12", "Announced at BlizzCon"),
@@ -65,11 +66,11 @@ PAST_DATES = [
     ("2026-10-21", "Open stress test"),
     ("2026-10-23", "Beta closes"),
 ]
-LATER = [("Winter 2026", "Hardcore ruleset"), ("Spring / Summer 2027", "Major content updates")]
+LATER = [("Spring / Summer 2027", "Major content updates")]
 # 1.12: "Next up" line on daily posts after raids. (show until, text). Update when Blizzard dates these;
 # an entry stops showing after its date so posts never point at something stale.
 NEXT_UP = [
-    ("2027-03-20", "Hardcore ruleset, winter 2026–27"),
+    ("2027-02-04", "Hardcore ruleset, Feb 4 at 3 PM Pacific / 5 PM Central"),
     ("2027-09-22", "Major content updates, spring and summer 2027"),
 ]
 
@@ -195,7 +196,7 @@ RUNDOWNS = {
          "vets": "Warlockguy (20th seed, last lock in via tiebreakers) dropped G1, then beat Neepzen 3–1. Shamans took 3rd and 4th. #1 seed Korleone went out 9th–12th."},
     9: {"title": "Rulesets: there are no realms",
          "new": "You don't pick a server. You pick a ruleset: Normal, PvP, Roleplay or Roleplay-PvP. Everyone on the same ruleset in your region plays in one big shared world. We're on **PvP, Horde**.",
-         "vets": "One mega-realm per ruleset per region, with layering. PvP ruleset = one faction per account. No cross-ruleset grouping, no transfers at launch. Hardcore comes later; dead Hardcore characters can move to another ruleset, PvP included."},
+         "vets": "One mega-realm per ruleset per region, with layering. PvP ruleset = one faction per account. No cross-ruleset grouping, no transfers at launch. Hardcore opens Feb 4, 2027; dead Hardcore characters can move to another ruleset, PvP included."},
     8: {"title": "Names work differently", "callout_date": "2026-10-27",
          "new": "Every character gets a first and a last name. Someone else can have your first name, but not your full name.",
          "vets": "Uniqueness is regional since realms are gone. Reservation (Oct 27–Nov 3) needs the Heroic pack or higher and is tied to the account that bought it. Blizzard may temporarily limit character creation on the PvP ruleset for an overloaded faction, so reserve early."},
@@ -216,7 +217,7 @@ RUNDOWNS = {
          "vets": "**Camping** (craft at others' camps, shared rest buff) · **Legacy** (each 1–60 finish unlocks alt perks; shared across rulesets except Hardcore) · opt-in **transmog** · HD/classic model toggle · controller support · no flying, no level scaling."},
     2: {"title": "Raids and the roadmap",
          "new": "Raids are big group boss fights. The first three open Dec 9, about five weeks after launch.",
-         "vets": "Barrow Deeps (10), Hyjal Summit (20) and Onyxia's Lair (40) on Dec 9. ||Barrow Deeps reportedly once held a certain infamous demon hunter.|| Hardcore in winter, major updates spring and summer 2027, including a 'revamped iconic raid'."},
+         "vets": "Barrow Deeps (10), Hyjal Summit (20) and Onyxia's Lair (40) on Dec 9. ||Barrow Deeps reportedly once held a certain infamous demon hunter.|| Hardcore on Feb 4, 2027, major updates spring and summer 2027, including a 'revamped iconic raid'."},
     1: {"title": "Launch-day checklist",
          "new": "Tomorrow. Make sure your sub or game time is active, pre-install from the Battle.net dropdown, and pick **PvP ruleset → Horde**.",
          "vets": "Beta and stress-test characters are wiped. Expect queues and layering at launch. PvP faction lock is per account, so don't test an Alliance alt on PvP first."},
@@ -307,7 +308,7 @@ DEEP_DIVES = {
         "**Pick your class for fun first.** No arena is announced; Forever PvP is battlegrounds and world PvP.",
     ]),
     9: ("Rulesets in practice", [
-        "**Normal / PvP / Roleplay / Roleplay-PvP** at launch; **Hardcore** later. Each is one big world per region, split into layers when busy.",
+        "**Normal / PvP / Roleplay / Roleplay-PvP** at launch; **Hardcore** on Feb 4, 2027. Each is one big world per region, split into layers when busy.",
         "**PvP = one faction per account.** Normal and RP don't lock you.",
         "**No cross-ruleset grouping** and **no transfers at launch**: your ruleset is where your friends must be.",
         "**Shared across rulesets:** collections and Legacy points (not Hardcore).",
@@ -504,7 +505,7 @@ _VETS_LONG = {
         "60 and gear up. **Barrow Deeps** is a 10-player raid in a night elf prison; **Hyjal Summit** is a 20-player raid where "
         "Archimonde fell. ||Rumor has it Barrow Deeps once held a certain infamous "
         "demon hunter.|| Molten Core and the other original raids stay locked because the story is set before they opened. "
-        "Hardcore arrives in winter, and major updates are planned for spring and summer 2027, including a \"revamped iconic "
+        "Hardcore arrives on Feb 4, 2027, and major updates are planned for spring and summer 2027, including a \"revamped iconic "
         "raid.\""),
     1: ("Beta and stress-test characters are wiped, so everyone starts fresh. Expect queues and layering on launch night: group "
         "up with friends early so the game puts you on the same layer. Once you're in, set your hearthstone at a quest hub, grab every flight path "
@@ -758,7 +759,7 @@ TIPS["legacy"] = [
     "**Level a crafting profession to 150, 225 and 300** → each milestone is a Legacy Point, and there are 18 to collect across six crafting professions.",
     "**Grab Talented in the Adventure tree on new alts** → your talent points start arriving before level 10.",
     "**Pick Well Rested if you play in short sessions** → you build rested XP faster and can bank more of it.",
-    "**Planning to try Hardcore when it arrives? Earn some points there** → Hardcore points count on every ruleset, but points from Normal, PvP or Roleplay don't carry into Hardcore.",
+    "**Planning to try Hardcore? Earn your shared Legacy Points there** → any challenge that also exists on other rulesets pays out on those too, while points from Normal, PvP or Roleplay don't carry into Hardcore.",
 ]
 
 DEEP_DIVES["legacy"] = ("The Legacy System", [
@@ -767,7 +768,7 @@ DEEP_DIVES["legacy"] = ("The Legacy System", [
     "**Spending:** each character can spend up to 16 points at launch across three trees: Professions, Adventure and Resourcefulness.",
     "**Where points come from:** Classes 27 (levels 25, 45 and 60 on all nine) · Tradeskills 18 · PvP 12 · Dungeons 3 · Raids 3 · Adventure 2.",
     "**Rewards:** points also unlock account-wide cosmetics. At launch: a Replica Ironforge Air Rifle toy, a Spectral Bear Cub pet, a Spectral Bear Tabard and the Reins of the Spectral Bear mount.",
-    "**Hardcore:** points earned there count everywhere, but not the other way around. PvP challenges are swapped for Hardcore-only ones.",
+    "**Hardcore:** points from challenges shared with other rulesets count there too, but not the other way around. The 12 Hardcore-only points at launch stay in Hardcore.",
 ])
 DEEP_DIVES["camping"] = ("Camping 101", [
     "**Light a fire:** Cooking plus Flint and Tinder and wood. Basic Campfire (Cooking 1, 3 items) · Journeyman (Cooking 90, 5 items) · Expert (Cooking 220, 10 items). Each burns for about 10 minutes.",
@@ -955,7 +956,7 @@ TIPS["travel"] += [
     "**Playing Skyborne? Use your racial at an elemental convergence or ley line** → Skysight becomes +30% run speed (Horde) and Read Leyline +100% regen (Alliance) for an hour, through death.",
     "**Skyborne: take the skyboat when you finish Zephras Isle** → it carries you to Mulgore (Horde) or Dalaran (Alliance) to join the main world.",
     "**Playing a Druid? Use Teleport: Moonglade** → it gets you out of anywhere for free, with a flight master waiting when you land.",
-    dm("**Paladins and Warlocks: do your free mount quest at 40** → in the beta it gave the class mount, so you only pay for riding."),
+    "**Paladins and Warlocks: do your class mount quest at 40** → Apprentice Riding comes free with it, so you skip the 100-gold mount bill.",
     dm("**Don't plan on another race's mount** → in the beta, you couldn't buy or ride one until Exalted with that race."),
     dm("**Grab the Riverglades flight paths** → the beta map has Rog'mar for the Horde and Farholde Keep for the Alliance."),
 ]
@@ -1001,7 +1002,7 @@ DID_YOU_KNOW += [
     ("vet", "Uncommon and rare dungeon drops unlock their look for every eligible player in the group, not just the winner."),
     ("new", "You can collect high-level appearances early, but you can't wear them as transmog until level 60."),
     ("new", "Choose Classic Mode on first launch and transmog turns off automatically. You still collect appearances."),
-    ("vet", "A Hardcore character who dies can transfer to another ruleset, even PvP."),
+    ("vet", "Hardcore opens Feb 4, 2027 at 3 PM Pacific / 5 PM Central, with battlegrounds off. A character who dies there can transfer to another ruleset, even PvP, but never back."),
     ("vet", "The PvP ruleset uses faction balance systems similar to Season of Discovery."),
     ("vet", "Battlegrounds are shared across rulesets, except Hardcore."),
     # PvP (Blizzard, Oct 7)
@@ -1298,7 +1299,6 @@ DID_YOU_KNOW += [
 # halfbakedwarcraft.com and timesaver.gg.
 DID_YOU_KNOW += [
     ("vet", "Onyxia is on a weekly lockout in Forever, resetting with the other raids instead of every five days."),
-    ("vet", "The first raid week in the Americas is short: raids unlock Wednesday Dec 9 at 3 PM PST and reset Tuesday Dec 15 at 7 AM PST, five days and 16 hours later."),
 ]
 
 # ------------------------------------------------------------------ 1.12.25: facts pass, Dec 7
@@ -1317,7 +1317,6 @@ DID_YOU_KNOW += [
 # Blizzard: "WoW: Forever Hotfixes - December 7, 2026" (us.forums.blizzard.com/en/wow/t/2403040/20, Kaivax,
 # Dec 8 01:19 UTC; also news.blizzard.com/en-us/article/24315281 and Wowhead's Forever blue tracker).
 TIPS["leveling"] += [
-    "**Priest or Hunter? Open your talents before raid night** → on Dec 7 Blizzard removed early-development talents that were wrongly available and refunded the points spent on them.",
 ]
 DID_YOU_KNOW += [
     ("vet", "Since Dec 7, bind-on-pickup boss loot in dungeons, the Dire Maul Tribute chest included, only goes to players who were there when the boss died."),
@@ -1332,7 +1331,7 @@ DID_YOU_KNOW += [
 # us.forums.blizzard.com/en/wow/t/2403040; Wowhead's Forever blue tracker matches). Brooch line: shanethegamer.com
 # (Dec 9), wowforever.vi.ki/raids and metammo.com/wow-forever/raids.
 TIPS["travel"] += [
-    "**Paladin or Warlock with no Apprentice Riding after your level-40 class mount quests? Summon the class mount once** → since Dec 8 that grants the missing skill.",
+    "**Paladin or Warlock still missing Apprentice Riding after your level-40 class quest? Horde: see Zevrost in the Cleft of Shadow (Warlocks) or Danitha Morr in Bandarion Keep (Forsaken Paladins)** → since Dec 18 they teach it free. Alliance: Ursula Deline in the Slaughtered Lamb (Warlocks) or Lord Grayson Shadowbreaker in Stormwind Cathedral (Paladins).",
 ]
 TIPS["professions"] += [
     "**Hold your Waylaid Crates for Dokimi and Marcy Baker's new quests** → since Dec 8 \"You're Hired!\" (3 more stocked crates) gives 3,000 reputation and \"Special Deliveries\" (3 Craftsman's Writs) 4,000, plus Merchant's Favor and a Sealed Writ each.",
@@ -1363,7 +1362,7 @@ DID_YOU_KNOW += [
 # (us.forums.blizzard.com/en/wow/t/2446356; copied by classicwowforever.com's blue tracker).
 DEEP_DIVES["raids"][1].extend([
     "**Softer since Dec 10:** every enemy in Barrow Deeps and Hyjal Summit does 25% less melee damage, and many early and mid bosses lost 10–20% of their health. Blizzard wants groups who clear Upper Blackrock Spire, Stratholme, Scholomance and Shaper's Terrace to make real progress on a first visit.",
-    "**The Wild King Must Die** gives no rewards right now. Blizzard plans the fix next week and will grant the rewards by hotfix to anyone who finishes it first, so turn it in anyway.",
+    "**The Wild King Must Die** has given a reward since Dec 15. Already turned it in? Collect it from Rix Xizzix, the Lost and Found vendor in Booty Bay.",
 ])
 TIPS["pvp"] += [
     "**Grab the flag in Warsong Gulch** → since Dec 10 each capture is worth 180 honor instead of 80.",
@@ -1384,7 +1383,7 @@ TIPS["professions"] += [
     "**Alchemists: redo your Flask of the Titans math** → since Dec 11 it takes 20 Gromsblood (was 30) and 6 Stonescale Oil (was 10), and every 30-minute stat elixir now lasts an hour, so raiders use half as many.",
 ]
 DEEP_DIVES["raids"][1].extend([
-    "**Anara Chillwind (Hyjal Summit), since Dec 11:** Singularity, Starfall and Lunar Venting hit 35% softer, Singularity and Starfall can now be resisted, and Lunar Mark hits 5 targets instead of 6 on a longer cooldown.",
+    "**Anara Chillwind (Hyjal Summit):** Singularity and Starfall can be resisted since Dec 11. After the Dec 15–16 cuts Lunar Mark hits 3 targets, Lunar and Umbral Expulsion reach 10 yards instead of 20, and Singularity ticks every second instead of every half-second.",
 ])
 DID_YOU_KNOW += [
     ("vet", "Since Dec 11, Damaged Undermine Supply Crates drop more materials, weighted toward raiding herbs, and can hold Dark Rune and Death Lotus. Raw Winter Squid, Stonescale Eel, Devilsaur Leather and Huge Emerald are out."),
@@ -1393,17 +1392,97 @@ DID_YOU_KNOW += [
 
 # ------------------------------------------------------------------ 1.12.31: facts pass, Dec 13
 # Blizzard (Kaivax): "WoW Forever Class Tuning Incoming - December 15" (us.forums.blizzard.com/en/wow/t/2447984,
-# Dec 12 05:55 UTC; Warrior half in a second Kaivax post in the same thread). Planned "with scheduled weekly
-# maintenance next week", to be confirmed in the hotfix post once live, so every line expires Dec 15.
+# Dec 12 05:55 UTC). 1.12.34: live, confirmed by "WoW: Forever Hotfixes - December 15, 2026"
+# (news.blizzard.com/en-us/article/24315281; Wowhead blue tracker and mmo-champion.com/content/14787 copies match).
 DID_YOU_KNOW += [
-    ("vet", "Blizzard's class tuning planned for the Dec 15 maintenance doubles Holy Shock's base healing, raises Oath of Light's max-level bonus to Holy Shock from 345 to 600 and to Flash of Light from 175 to 350, makes Oath of Light free, and has Illumination refund 70% of the mana instead of 50%."),
-    ("vet", "Blizzard's class tuning planned for the Dec 15 maintenance makes Soul Warding cut Power Word: Shield's cost by 60% instead of 15%, doubles Penance's base healing, and has Power Infusion always buff the Priest too and boost Power Word: Shield."),
-    ("vet", "Blizzard's class tuning planned for the Dec 15 maintenance takes Riptide from a 12- to an 8-second cooldown with an instant first tick, twice the spell power per tick and a 50% Chain Heal bonus (was 25%), and adds 25% to Mana Tide Totem."),
+    ("vet", "Since Dec 15, Holy Shock's base healing is doubled, Oath of Light's max-level bonus is 600 to Holy Shock (was 345) and 350 to Flash of Light (was 175) and costs no mana, Illumination refunds 70% (was 50%), and Infusion of Light has no charges: it cuts Holy Light's cast by 1 second for its full 15 seconds."),
+    ("vet", "Since Dec 15, Soul Warding cuts Power Word: Shield's cost by 60% instead of 15%, Penance's base healing is doubled, and Power Infusion always buffs the Priest too and boosts Power Word: Shield."),
+    ("vet", "Since Dec 15, Riptide has an 8-second cooldown (was 12) with an instant first tick, twice the spell power per tick and a 50% Chain Heal bonus (was 25%). Tidal Focus saves 2–10% mana (was 1–5%) and Mana Tide Totem gives 25% more."),
 ]
 TIPS["pvp"] += [
-    "**Arms Warrior? Open with Spearing Strike after the Dec 15 maintenance** → Blizzard's planned tuning makes it generate 15 Rage instead of costing 15, adds its bonus damage against targets wearing a physical absorb, and raises Mortal Strike from 100% to 150% weapon damage.",
+    "**Arms Warrior? Open with Spearing Strike** → since Dec 15 it generates 15 Rage instead of costing 15, comes up every 15 seconds (was 20), and gets its bonus damage against targets wearing a physical absorb like Power Word: Shield or Ice Barrier. Mortal Strike now hits for 150% weapon damage (was 100%).",
 ]
 
+
+# ------------------------------------------------------------------ 1.12.32: facts pass, Dec 14
+# Blizzard (Kaivax): "WoW Forever Raid Items Update Incoming" (us.forums.blizzard.com/en/wow/t/2447823,
+# Dec 12; bluetracker.gg and classicwowforever.com copies). 1.12.33: live since the Dec 14 hotfixes
+# (news.blizzard.com/en-us/article/24315281: most raid gear "modestly improved"), so the line is no longer "planned".
+DEEP_DIVES["raids"][1].extend([
+    "**Raid loot update, Dec 14:** Blizzard improved most drops from Barrow Deeps, Hyjal Summit and Onyxia's Lair. Items from each raid's first-half bosses got more useful, and items from its later bosses also got modest item-level increases.",
+])
+
+
+# ------------------------------------------------------------------ 1.12.33: facts pass, Dec 15
+# Blizzard: "WoW: Forever Hotfixes - December 14, 2026" (news.blizzard.com/en-us/article/24315281;
+# us.forums.blizzard.com/en/wow/t/2403040; Wowhead blue tracker and wow.gg copies match).
+DEEP_DIVES["raids"][1].extend([
+    "**Hyjal Summit and Barrow Deeps, since Dec 14:** Underdusk Frenzies hit significantly softer in melee, and in Barrow Deeps' Well of Sorrow you can cast again while both Power Overwhelming and Clearcasting are up. Power Overwhelming no longer follows you out of the raid.",
+])
+DID_YOU_KNOW += [
+    ("vet", "Since Dec 14, Frostbolt's chance to apply Winter's Chill scales with that Frostbolt's cast time against the maximum. Blizzard's examples: 40% on a 1-second Frostbolt with Improved Frostbolt, 50% on a 1.5-second one without it, so reaching five stacks takes about as long whatever rank you cast."),
+]
+TIPS["pvp"] += [
+    "**Picking fights at the Summit of Eternity flight point in Hyjal? Pull them away first** → since Dec 14 Blizzard has extra guards near the flight master there to cut down on skirmishes.",
+]
+
+# ------------------------------------------------------------------ 1.12.34: facts pass, Dec 16 (deep)
+# Blizzard: "WoW: Forever Hotfixes - December 15, 2026" (news.blizzard.com/en-us/article/24315281; Wowhead blue tracker,
+# mmo-champion.com/content/14787 and icy-veins.com copies match); Kaivax's "WoW: Forever Additional Raid Adjustments -
+# December 16" (us.forums.blizzard.com/en/wow/t/2452302, Dec 16 02:13 UTC); Kaivax on PvP items
+# (us.forums.blizzard.com/en/wow/t/2450860/2, Dec 15 03:21 UTC; same text eu.forums.blizzard.com/en/wow/t/650468/66).
+DEEP_DIVES["raids"][1].extend([
+    "**Softer again, Dec 15–16:** non-boss enemies in Barrow Deeps and Hyjal Summit lost 15% health twice, plus 10% melee damage, and almost every boss got cut: the Wild King, Ravus and Darlissa and the Time-Lost Battalion -40% health, Onyxia -33%, and Well of Sorrow's enrage timer is 60 seconds longer. Umbrinoth is left alone on purpose as an optional challenge.",
+])
+TIPS["pvp"] += [
+    "**Hold off on judging your epic PvP gear** → Blizzard plans to raise epic PvP armor to item level 68 (chests and legs to 70) and Rank 14 weapons to 68 with more Stamina. Its hotfix posts through Dec 18 don't list the change yet.",
+]
+DID_YOU_KNOW += [
+    ("vet", "Since Dec 15, Fury Warriors Enrage for 12 seconds: a 30% chance for 2–10% more physical damage when hit, and a sure 5–25% when crit. A crit Enrage is only overwritten by the weaker one in its last 3 seconds."),
+]
+
+# ------------------------------------------------------------------ 1.12.35: facts pass, Dec 17
+# Blizzard: "WoW: Forever Hotfixes - December 16, 2026" (us.forums.blizzard.com/en/wow/t/2403040/27, Kaivax;
+# Wowhead blue tracker and bluetracker.gg copies of news.blizzard.com/en-us/article/24315281 match).
+DEEP_DIVES["raids"][1].extend([
+    "**Council of Thorns (Hyjal Summit), since Dec 16:** Lady Starsong's Astral Influence, Starsurge and Arcane Wrath can no longer be dodged by breaking line of sight, Dire Cat Form deals half the damage, and Hurricane and Rake tick every 3 seconds.",
+])
+TIPS["leveling"] += [
+    "**Tirion missing for \"In Dreams\" in Western Plaguelands? Hand it in to him in Eastern Plaguelands** → since Dec 16 either Tirion takes the turn-in, so you're not stuck waiting on him in the west.",
+]
+
+# ------------------------------------------------------------------ 1.12.36: facts pass, Dec 18
+# Blizzard: "WoW: Forever Hotfixes - December 17, 2026" (news.blizzard.com/en-us/article/24315281; mmo-champion.com/content/14797
+# matches) and "Hardcore Ruleset Goes Live February 4" (news.blizzard.com/en-us/article/24319210; Wowhead copy matches).
+TIPS["gold"] += [
+    "**Put an herb run back in your routine** → since Dec 17 the average node gives twice the herbs (scarce and zone- or quest-specific ones excluded), and high-level herbs like Dreamfoil, Plaguebloom and Icecap have a 1–3% chance to include a bonus Black Lotus.",
+    "**Got a spare Formula: Enchant Bracer - Agility? Pass it on** → since Dec 17 it's no longer bind-on-pickup, so it can go to your guild's enchanter or the Auction House.",
+]
+TIPS["travel"] += [
+    "**Want the Venomhide Ravasaur? Skip the Raptor Riding** → since Dec 17 the mount doesn't require it, and its cast time is 3 seconds like other mounts.",
+]
+DEEP_DIVES["raids"][1].extend([
+    "**Died in Barrow Deeps?** Since Dec 17, talk to the ghostly Fallen Warden near the Winterspring entrance while you're a ghost, to teleport your spirit to the Mount Hyjal entrance.",
+])
+
+# ------------------------------------------------------------------ 1.12.37: facts pass, Dec 19
+# Blizzard: "WoW: Forever Hotfixes - December 18, 2026" (news.blizzard.com/en-us/article/24315281; Wowhead news 384307
+# matches), "A Letter From the WoW Forever Team" (eu.forums.blizzard.com/en/wow/t/652370) and the Forever section of
+# "The Festive Feast of Winter Veil Fun Has Begun!" (news.blizzard.com/en-us/article/24315750).
+TIPS["camping"] += [
+    "**Cancel a low-rank Blessing of Wisdom if your camp's Mana Well is stronger** → since Dec 18 any rank of the blessing sets Mana Well to 0 mp5, but the camp buff stays on you and resumes once the blessing is gone.",
+]
+TIPS["leveling"] += [
+    "**Need Shadowshard Fragments in Maraudon or the Reliquary of Tyr in Blackmaw Hold? Go with friends on the same quest** → since Dec 18 the fragments drop for the whole group and several party members can loot the Reliquary, so one run covers everyone.",
+    "**Level 30 or higher? Visit Kaymard Copperpinch (Horde) before Winter Veil ends Jan 2** → \"Stolen Winter Veil Treats\" leads to a Smokywood Pastures Special Gift, and from 40 \"Metzen the Reindeer\" and \"The Hero of the Day\" give Preserved Holly.",
+]
+DEEP_DIVES["raids"][1].extend([
+    "**Sonya Darkhallow (Barrow Deeps), since Dec 18:** the Cache of the Wardens is no longer locked when it spawns and everyone in the fight can loot it, and you shouldn't get stuck in combat inside the Seat of the Raven any more.",
+])
+DID_YOU_KNOW += [
+    ("vet", "Blizzard says the size and pace of the past month's changes won't be the norm going forward, and that it will talk about future content and systems in the new year (team letter, Dec 18)."),
+    ("new", "Winter Veil runs through Jan 2 in Forever, with quests in Orgrimmar and Ironforge. On Dec 25, Greatfather Winter leaves presents under the tree."),
+]
 
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
@@ -1412,6 +1491,24 @@ TIPS["pvp"] += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.37", "date": "2026-12-19", "title": "Dec 18 hotfixes and Winter Veil",
+     "line": None, "internal": False,
+     "notes": ["New: camp buffs pause instead of vanishing when a similar class buff lands, shared quest loot in Maraudon and Blackmaw Hold, the Sonya Darkhallow loot fix in Barrow Deeps, Winter Veil dates and quests, and Blizzard's letter about slowing the pace of changes. Updated: four trainers now teach missing Apprentice Riding free to Paladins and Warlocks, and the class mount tip no longer says you pay for riding."]},
+    {"version": "1.12.36", "date": "2026-12-18", "title": "Hardcore date and Dec 17 hotfixes",
+     "line": None, "internal": False,
+     "notes": ["Updated: Hardcore now has a date, Feb 4, 2027 at 3 PM Pacific / 5 PM Central, and the Legacy lines explain which Hardcore points carry over. The Wild King's health cut is 40% (Blizzard says the 60% it first posted was a typo). New from the Dec 17 hotfixes: double herbs per node with a chance at bonus Black Lotus, Enchant Bracer - Agility formula no longer bind-on-pickup, Venomhide Ravasaur without Raptor Riding, and the Fallen Warden's ghost teleport in Barrow Deeps."]},
+    {"version": "1.12.35", "date": "2026-12-17", "title": "Dec 16 raid nerfs",
+     "line": None, "internal": False,
+     "notes": ["Updated: Blizzard's Dec 16 raid cuts are live, so the raid deep dive now has the numbers (non-boss enemies lost another 15% health and 10% melee damage; the Wild King, Ravus and Darlissa and the Time-Lost Battalion -40%, Onyxia -33%, a longer Well of Sorrow enrage timer) and the Anara Chillwind line shows Lunar Mark on 3 targets. New: Council of Thorns line-of-sight change, and the \"In Dreams\" turn-in fix in the Plaguelands."]},
+    {"version": "1.12.34", "date": "2026-12-16", "title": "Dec 15 hotfixes and class tuning",
+     "line": None, "internal": False,
+     "notes": ["Updated: Blizzard's Dec 15 class tuning is live, so the Holy Paladin, Priest, Restoration Shaman and Arms lines now say \"since Dec 15\" (Spearing Strike's cooldown also drops to 15 seconds), and the Shaman card shows Riptide's 8-second cooldown. The Wild King Must Die now gives its reward (earlier finishers claim it from Rix Xizzix in Booty Bay). New: Fury's reworked Enrage, 15% less trash health in Barrow Deeps and Hyjal Summit with more raid cuts rolling out from Dec 16 (Umbrinoth excluded), and Blizzard's planned epic PvP gear and Rank 14 weapon upgrade. Dropped the expired short-raid-week and talent-refund lines."]},
+    {"version": "1.12.33", "date": "2026-12-15", "title": "Dec 14 hotfixes",
+     "line": None, "internal": False,
+     "notes": ["Updated: the raid loot rework is live since Dec 14, covering Barrow Deeps, Hyjal Summit and Onyxia's Lair. New: Winter's Chill now scales with Frostbolt cast time, Underdusk Frenzies hit softer, the Well of Sorrow casting fix, and extra guards at the Summit of Eternity flight point."]},
+    {"version": "1.12.32", "date": "2026-12-14", "title": "Raid loot update heads-up",
+     "line": None, "internal": False,
+     "notes": ["New: Blizzard's raid item update, planned with the Dec 14 hotfixes, makes most Barrow Deeps and Hyjal Summit drops more useful and bumps item level on each raid's later bosses, so hang on to raid drops for now."]},
     {"version": "1.12.31", "date": "2026-12-13", "title": "Dec 15 class tuning preview",
      "line": None, "internal": False,
      "notes": ["New: Blizzard's class tuning planned for the Dec 15 maintenance, for Holy Paladins (Holy Shock, Oath of Light, Illumination), Discipline Priests (Soul Warding, Penance, Power Infusion), Restoration Shamans (Riptide, Mana Tide) and Arms Warriors (Spearing Strike makes Rage, Mortal Strike 150%). These lines drop off after Dec 15 until the hotfix post confirms them."]},
