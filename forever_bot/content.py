@@ -956,7 +956,7 @@ TIPS["travel"] += [
     "**Playing Skyborne? Use your racial at an elemental convergence or ley line** → Skysight becomes +30% run speed (Horde) and Read Leyline +100% regen (Alliance) for an hour, through death.",
     "**Skyborne: take the skyboat when you finish Zephras Isle** → it carries you to Mulgore (Horde) or Dalaran (Alliance) to join the main world.",
     "**Playing a Druid? Use Teleport: Moonglade** → it gets you out of anywhere for free, with a flight master waiting when you land.",
-    dm("**Paladins and Warlocks: do your free mount quest at 40** → in the beta it gave the class mount, so you only pay for riding."),
+    "**Paladins and Warlocks: do your class mount quest at 40** → Apprentice Riding comes free with it, so you skip the 100-gold mount bill.",
     dm("**Don't plan on another race's mount** → in the beta, you couldn't buy or ride one until Exalted with that race."),
     dm("**Grab the Riverglades flight paths** → the beta map has Rog'mar for the Horde and Farholde Keep for the Alliance."),
 ]
@@ -1331,7 +1331,7 @@ DID_YOU_KNOW += [
 # us.forums.blizzard.com/en/wow/t/2403040; Wowhead's Forever blue tracker matches). Brooch line: shanethegamer.com
 # (Dec 9), wowforever.vi.ki/raids and metammo.com/wow-forever/raids.
 TIPS["travel"] += [
-    "**Paladin or Warlock with no Apprentice Riding after your level-40 class mount quests? Summon the class mount once** → since Dec 8 that grants the missing skill.",
+    "**Paladin or Warlock still missing Apprentice Riding after your level-40 class quest? Horde: see Zevrost in the Cleft of Shadow (Warlocks) or Danitha Morr in Bandarion Keep (Forsaken Paladins)** → since Dec 18 they teach it free. Alliance: Ursula Deline in the Slaughtered Lamb (Warlocks) or Lord Grayson Shadowbreaker in Stormwind Cathedral (Paladins).",
 ]
 TIPS["professions"] += [
     "**Hold your Waylaid Crates for Dokimi and Marcy Baker's new quests** → since Dec 8 \"You're Hired!\" (3 more stocked crates) gives 3,000 reputation and \"Special Deliveries\" (3 Craftsman's Writs) 4,000, plus Merchant's Favor and a Sealed Writ each.",
@@ -1435,7 +1435,7 @@ DEEP_DIVES["raids"][1].extend([
     "**Softer again, Dec 15–16:** non-boss enemies in Barrow Deeps and Hyjal Summit lost 15% health twice, plus 10% melee damage, and almost every boss got cut: the Wild King, Ravus and Darlissa and the Time-Lost Battalion -40% health, Onyxia -33%, and Well of Sorrow's enrage timer is 60 seconds longer. Umbrinoth is left alone on purpose as an optional challenge.",
 ])
 TIPS["pvp"] += [
-    "**Hold off on judging your epic PvP gear** → Blizzard plans to raise epic PvP armor to item level 68 (chests and legs to 70) and Rank 14 weapons to 68 with more Stamina, confirmed in a coming hotfix post. Not live yet.",
+    "**Hold off on judging your epic PvP gear** → Blizzard plans to raise epic PvP armor to item level 68 (chests and legs to 70) and Rank 14 weapons to 68 with more Stamina. Its hotfix posts through Dec 18 don't list the change yet.",
 ]
 DID_YOU_KNOW += [
     ("vet", "Since Dec 15, Fury Warriors Enrage for 12 seconds: a 30% chance for 2–10% more physical damage when hit, and a sure 5–25% when crit. A crit Enrage is only overwritten by the weaker one in its last 3 seconds."),
@@ -1465,6 +1465,25 @@ DEEP_DIVES["raids"][1].extend([
     "**Died in Barrow Deeps?** Since Dec 17, talk to the ghostly Fallen Warden near the Winterspring entrance while you're a ghost, to teleport your spirit to the Mount Hyjal entrance.",
 ])
 
+# ------------------------------------------------------------------ 1.12.37: facts pass, Dec 19
+# Blizzard: "WoW: Forever Hotfixes - December 18, 2026" (news.blizzard.com/en-us/article/24315281; Wowhead news 384307
+# matches), "A Letter From the WoW Forever Team" (eu.forums.blizzard.com/en/wow/t/652370) and the Forever section of
+# "The Festive Feast of Winter Veil Fun Has Begun!" (news.blizzard.com/en-us/article/24315750).
+TIPS["camping"] += [
+    "**Cancel a low-rank Blessing of Wisdom if your camp's Mana Well is stronger** → since Dec 18 any rank of the blessing sets Mana Well to 0 mp5, but the camp buff stays on you and resumes once the blessing is gone.",
+]
+TIPS["leveling"] += [
+    "**Need Shadowshard Fragments in Maraudon or the Reliquary of Tyr in Blackmaw Hold? Go with friends on the same quest** → since Dec 18 the fragments drop for the whole group and several party members can loot the Reliquary, so one run covers everyone.",
+    "**Level 30 or higher? Visit Kaymard Copperpinch (Horde) before Winter Veil ends Jan 2** → \"Stolen Winter Veil Treats\" leads to a Smokywood Pastures Special Gift, and from 40 \"Metzen the Reindeer\" and \"The Hero of the Day\" give Preserved Holly.",
+]
+DEEP_DIVES["raids"][1].extend([
+    "**Sonya Darkhallow (Barrow Deeps), since Dec 18:** the Cache of the Wardens is no longer locked when it spawns and everyone in the fight can loot it, and you shouldn't get stuck in combat inside the Seat of the Raven any more.",
+])
+DID_YOU_KNOW += [
+    ("vet", "Blizzard says the size and pace of the past month's changes won't be the norm going forward, and that it will talk about future content and systems in the new year (team letter, Dec 18)."),
+    ("new", "Winter Veil runs through Jan 2 in Forever, with quests in Orgrimmar and Ironforge. On Dec 25, Greatfather Winter leaves presents under the tree."),
+]
+
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
 # What's new page (foreversherpa.github.io/whatsnew.html). Newest first. "line" is the one-liner a
@@ -1472,6 +1491,9 @@ DEEP_DIVES["raids"][1].extend([
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.37", "date": "2026-12-19", "title": "Dec 18 hotfixes and Winter Veil",
+     "line": None, "internal": False,
+     "notes": ["New: camp buffs pause instead of vanishing when a similar class buff lands, shared quest loot in Maraudon and Blackmaw Hold, the Sonya Darkhallow loot fix in Barrow Deeps, Winter Veil dates and quests, and Blizzard's letter about slowing the pace of changes. Updated: four trainers now teach missing Apprentice Riding free to Paladins and Warlocks, and the class mount tip no longer says you pay for riding."]},
     {"version": "1.12.36", "date": "2026-12-18", "title": "Hardcore date and Dec 17 hotfixes",
      "line": None, "internal": False,
      "notes": ["Updated: Hardcore now has a date, Feb 4, 2027 at 3 PM Pacific / 5 PM Central, and the Legacy lines explain which Hardcore points carry over. The Wild King's health cut is 40% (Blizzard says the 60% it first posted was a typo). New from the Dec 17 hotfixes: double herbs per node with a chance at bonus Black Lotus, Enchant Bracer - Agility formula no longer bind-on-pickup, Venomhide Ravasaur without Raptor Riding, and the Fallen Warden's ghost teleport in Barrow Deeps."]},

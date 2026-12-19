@@ -1497,9 +1497,9 @@
   {
    "text": "**Get the buff:** sit within range for at least a minute. Buffs from different items combine into one Camp Benefits buff.",
    "pool": "DEEP_DIVES.camping",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24301516 https://www.wow-professions.com/forever/camping-guide",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
@@ -1515,9 +1515,9 @@
   {
    "text": "**What they do:** stat buffs a bit weaker than class buffs (they don't stack with them), plus utility: the Leatherworking Camp Tent gives rested XP, Engineering bots sell reagents and repair, and Herbalism and Mining can grow nodes.",
    "pool": "DEEP_DIVES.camping",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24301516 https://www.wow-professions.com/forever/camping-guide https://www.icy-veins.com/wow-forever/camping",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
@@ -1533,9 +1533,9 @@
   {
    "text": "**Discounts:** Honored with your home faction saves 10% on riding and mounts.",
    "pool": "DEEP_DIVES.gold",
-   "source": "",
+   "source": "https://www.warcrafttavern.com/forever/guides/riding/ https://www.method.gg/wow-forever/how-to-get-a-mount-in-wow-forever-cost-requirement-and-mount-options",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
@@ -1873,6 +1873,15 @@
    "note": ""
   },
   {
+   "text": "**Sonya Darkhallow (Barrow Deeps), since Dec 18:** the Cache of the Wardens is no longer locked when it spawns and everyone in the fight can loot it, and you shouldn't get stuck in combat inside the Seat of the Raven any more.",
+   "pool": "DEEP_DIVES.raids",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026",
+   "added": "2026-12-19",
+   "verified": "2026-12-19",
+   "expires": null,
+   "note": ""
+  },
+  {
    "text": "**The Wild King Must Die** has given a reward since Dec 15. Already turned it in? Collect it from Rix Xizzix, the Lost and Found vendor in Booty Bay.",
    "pool": "DEEP_DIVES.raids",
    "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026 https://www.mmo-champion.com/content/14787-WoW-Forever-Hotfixes-December-15-2026",
@@ -1902,9 +1911,9 @@
   {
    "text": "**Epic at 60:** 1,000g Journeyman Riding, 200g per epic mount, +100% speed.",
    "pool": "DEEP_DIVES.travel",
-   "source": "",
+   "source": "https://www.warcrafttavern.com/forever/guides/riding/ https://www.method.gg/wow-forever/how-to-get-a-mount-in-wow-forever-cost-requirement-and-mount-options",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
@@ -1929,9 +1938,9 @@
   {
    "text": "**Mount at 40:** 100g for Apprentice Riding with your first mount; extra colors 20g.",
    "pool": "DEEP_DIVES.travel",
-   "source": "",
+   "source": "https://www.warcrafttavern.com/forever/guides/riding/ https://www.method.gg/wow-forever/how-to-get-a-mount-in-wow-forever-cost-requirement-and-mount-options",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
@@ -2179,6 +2188,15 @@
    "note": ""
   },
   {
+   "text": "Winter Veil runs through Jan 2 in Forever, with quests in Orgrimmar and Ironforge. On Dec 25, Greatfather Winter leaves presents under the tree.",
+   "pool": "DID_YOU_KNOW.new",
+   "source": "https://news.blizzard.com/en-us/article/24315750/the-festive-feast-of-winter-veil-fun-has-begun",
+   "added": "2026-12-19",
+   "verified": "2026-12-19",
+   "expires": "2027-01-02",
+   "note": ""
+  },
+  {
    "text": "You can collect high-level appearances early, but you can't wear them as transmog until level 60.",
    "pool": "DID_YOU_KNOW.new",
    "source": "",
@@ -2328,6 +2346,15 @@
    "source": "",
    "added": null,
    "verified": null,
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "Blizzard says the size and pace of the past month's changes won't be the norm going forward, and that it will talk about future content and systems in the new year (team letter, Dec 18).",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://eu.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/652370",
+   "added": "2026-12-19",
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
@@ -3783,9 +3810,9 @@
   {
    "text": "**Ask your Engineer for a Repair Bot** → the second-tier Engineering camp item works as a repair vendor in the middle of nowhere.",
    "pool": "TIPS.camping",
-   "source": "",
+   "source": "https://www.wow-professions.com/forever/camping-guide https://www.warcrafttavern.com/forever/guides/camping-objects-buffs/ https://www.icy-veins.com/wow-forever/camping",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
@@ -3801,18 +3828,27 @@
   {
    "text": "**Camp somewhere out of the way on the PvP ruleset** → Blizzard warns that enemy players can find your camp.",
    "pool": "TIPS.camping",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24301516",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Camp with friends: add your item, then let them add theirs** → each character places one camp item (then waits an hour), but everyone at the camp shares every buff.",
    "pool": "TIPS.camping",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24301516 https://www.wow-professions.com/forever/camping-guide https://www.icy-veins.com/wow-forever/camping",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-19",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Cancel a low-rank Blessing of Wisdom if your camp's Mana Well is stronger** → since Dec 18 any rank of the blessing sets Mana Well to 0 mp5, but the camp buff stays on you and resumes once the blessing is gone.",
+   "pool": "TIPS.camping",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026 https://www.wowhead.com/forever/news/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes-384307",
+   "added": "2026-12-19",
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
@@ -3837,9 +3873,9 @@
   {
    "text": "**Herbalists, grow your own herbs** → the tier 2 Greenhouse grows herbs from seeds, and a Miner's Rock Garden spawns ore.",
    "pool": "TIPS.camping",
-   "source": "",
+   "source": "https://www.wow-professions.com/forever/camping-guide https://www.warcrafttavern.com/forever/guides/camping-objects-buffs/ https://www.icy-veins.com/wow-forever/camping",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
@@ -3873,36 +3909,36 @@
   {
    "text": "**Learn your profession's first camp item at skill 20** → every profession unlocks one at 20, from a trainer or a special NPC.",
    "pool": "TIPS.camping",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24301516 https://www.wow-professions.com/forever/camping-guide",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Level Cooking to upgrade your campfire** → a Journeyman Campfire holds 5 camp items and an Expert Campfire holds 10.",
    "pool": "TIPS.camping",
-   "source": "",
+   "source": "https://www.wow-professions.com/forever/camping-guide https://www.warcrafttavern.com/forever/guides/camping-objects-buffs/ https://www.icy-veins.com/wow-forever/camping",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Melee group? Ask your Miner for a Lodestone** → in the beta client it gives melee attack power, standing in for Blessing of Might.",
    "pool": "TIPS.camping",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24301516 https://www.icy-veins.com/wow-forever/camping",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
   {
    "text": "**No Paladin in the group? Bring a Fish Bowl** → the Fishing camp item gave +8% stats in the beta, standing in for Blessing of Kings.",
    "pool": "TIPS.camping",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24301516 https://www.icy-veins.com/wow-forever/camping",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
@@ -3918,27 +3954,27 @@
   {
    "text": "**Pick camp items your group's classes don't already cover** → camp buffs are a bit weaker than class buffs and don't stack with them.",
    "pool": "TIPS.camping",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24301516 https://www.wow-professions.com/forever/camping-guide https://www.icy-veins.com/wow-forever/camping",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Place a tier 2 camp item on top of your tier 1 item** → it keeps the original buff and adds utility, like the Engineer's Repair Bot.",
    "pool": "TIPS.camping",
-   "source": "",
+   "source": "https://www.warcrafttavern.com/forever/guides/camping-objects-buffs/ https://www.icy-veins.com/wow-forever/camping",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
   {
    "text": "**Sit (/sit) at the camp for a full minute** → camp buffs only kick in after you've rested there for a minute.",
    "pool": "TIPS.camping",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24301516 https://www.wow-professions.com/forever/camping-guide",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
@@ -4348,6 +4384,15 @@
    "note": ""
   },
   {
+   "text": "**Level 30 or higher? Visit Kaymard Copperpinch (Horde) before Winter Veil ends Jan 2** → \"Stolen Winter Veil Treats\" leads to a Smokywood Pastures Special Gift, and from 40 \"Metzen the Reindeer\" and \"The Hero of the Day\" give Preserved Holly.",
+   "pool": "TIPS.leveling",
+   "source": "https://news.blizzard.com/en-us/article/24315750/the-festive-feast-of-winter-veil-fun-has-begun https://wowforever.be/guides/winter-veil/ https://outputlag.com/guides/wow-forever-winter-veil/",
+   "added": "2026-12-19",
+   "verified": "2026-12-19",
+   "expires": "2027-01-02",
+   "note": ""
+  },
+  {
    "text": "**Leveling a Priest, Mage or Warlock? Lean on your low-rank shields and Drain Life** → since Dec 11 Power Word: Shield ranks 1–6 absorb 30% more, Mana Shield ranks 1–4 and Ice Barrier ranks 1–2 20% more, and Drain Life ranks 1–4 drains 20% more. Max ranks are unchanged.",
    "pool": "TIPS.leveling",
    "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026 https://seramate.com/forever/blue-tracker/wow-forever-hotfixes-december-11-2026-33dd1df8",
@@ -4389,6 +4434,15 @@
    "source": "https://timesaver.gg/tools/wow-forever/server-status (Kaivax blue post, Dungeon Enemy XP Increased - Nov 8; also Wowhead/MMO-Champion blue trackers)",
    "added": "2026-11-09",
    "verified": "2026-11-09",
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Need Shadowshard Fragments in Maraudon or the Reliquary of Tyr in Blackmaw Hold? Go with friends on the same quest** → since Dec 18 the fragments drop for the whole group and several party members can loot the Reliquary, so one run covers everyone.",
+   "pool": "TIPS.leveling",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026 https://www.wowhead.com/forever/news/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes-384307",
+   "added": "2026-12-19",
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
@@ -4771,11 +4825,11 @@
    "note": ""
   },
   {
-   "text": "**Hold off on judging your epic PvP gear** → Blizzard plans to raise epic PvP armor to item level 68 (chests and legs to 70) and Rank 14 weapons to 68 with more Stamina, confirmed in a coming hotfix post. Not live yet.",
+   "text": "**Hold off on judging your epic PvP gear** → Blizzard plans to raise epic PvP armor to item level 68 (chests and legs to 70) and Rank 14 weapons to 68 with more Stamina. Its hotfix posts through Dec 18 don't list the change yet.",
    "pool": "TIPS.pvp",
-   "source": "https://us.forums.blizzard.com/en/wow/t/is-pvp-gear-going-to-be-updated-as-well/2450860/2 https://eu.forums.blizzard.com/en/wow/t/pvp-gear-also-needs-to-get-buffed-accordingly/650468/66",
-   "added": "2026-12-16",
-   "verified": "2026-12-16",
+   "source": "https://us.forums.blizzard.com/en/wow/t/2450860/2 https://eu.forums.blizzard.com/en/wow/t/650468/66 https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026",
+   "added": "2026-12-19",
+   "verified": "2026-12-19",
    "expires": "2026-12-23",
    "note": ""
   },
@@ -4971,9 +5025,9 @@
   {
    "text": "**Don't plan on another race's mount** → in the beta, you couldn't buy or ride one until Exalted with that race.",
    "pool": "TIPS.travel",
-   "source": "",
+   "source": "https://www.warcrafttavern.com/forever/guides/riding/ https://www.method.gg/wow-forever/how-to-get-a-mount-in-wow-forever-cost-requirement-and-mount-options",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
@@ -5014,20 +5068,20 @@
    "note": ""
   },
   {
-   "text": "**Paladin or Warlock with no Apprentice Riding after your level-40 class mount quests? Summon the class mount once** → since Dec 8 that grants the missing skill.",
+   "text": "**Paladin or Warlock still missing Apprentice Riding after your level-40 class quest? Horde: see Zevrost in the Cleft of Shadow (Warlocks) or Danitha Morr in Bandarion Keep (Forsaken Paladins)** → since Dec 18 they teach it free. Alliance: Ursula Deline in the Slaughtered Lamb (Warlocks) or Lord Grayson Shadowbreaker in Stormwind Cathedral (Paladins).",
    "pool": "TIPS.travel",
-   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026 https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040",
-   "added": "2026-12-09",
-   "verified": "2026-12-09",
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026 https://www.wowhead.com/forever/news/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes-384307",
+   "added": "2026-12-19",
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },
   {
-   "text": "**Paladins and Warlocks: do your free mount quest at 40** → in the beta it gave the class mount, so you only pay for riding.",
+   "text": "**Paladins and Warlocks: do your class mount quest at 40** → Apprentice Riding comes free with it, so you skip the 100-gold mount bill.",
    "pool": "TIPS.travel",
-   "source": "",
-   "added": null,
-   "verified": null,
+   "source": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026 https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026 https://www.warcrafttavern.com/forever/guides/riding/ https://www.method.gg/wow-forever/how-to-get-a-mount-in-wow-forever-cost-requirement-and-mount-options",
+   "added": "2026-12-19",
+   "verified": "2026-12-19",
    "expires": null,
    "note": ""
   },

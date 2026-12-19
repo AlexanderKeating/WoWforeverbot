@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.12.37 (2026-12-19)
+Rolling facts check. New Blizzard posts: "WoW: Forever Hotfixes - December 18, 2026" (news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026; Wowhead news 384307 and classicwowforever.com copies match), "A Letter From the WoW Forever Team" (eu.forums.blizzard.com/en/wow/t/652370, Kaivax, Dec 18 Pacific) and, missed by earlier runs, the Forever section of "The Festive Feast of Winter Veil Fun Has Begun!" (news.blizzard.com/en-us/article/24315750). No Dec 19 section yet.
+- **Missing Apprentice Riding (travel tip, replaced):** "Summon the class mount once → since Dec 8 that grants the missing skill" → the four NPCs that teach it free since Dec 18.
+- **Class mount quest (travel tip, corrected):** "in the beta it gave the class mount, so you only pay for riding" → Apprentice Riding comes free with the level-40 class quest. Blizzard's Dec 8 and Dec 18 posts treat a missing skill after the quest as a bug. No longer a datamined/beta line.
+- **Epic PvP gear tip (reworded, still expires Dec 23):** "Not live yet" → "hotfix posts through Dec 18 don't list the change yet". endgametools.com says it saw the new item levels in server data on Dec 16; one source, and Blizzard hasn't confirmed it.
+- **New lines:** camping tip (Mana Well pauses under Blessing of Wisdom and resumes); leveling tip (Shadowshard Fragments and the Reliquary of Tyr shared in groups); raid deep dive (Sonya Darkhallow's Cache of the Wardens and combat fixes); leveling tip and did-you-know for Winter Veil (both expire Jan 2); did-you-know on the team letter.
+- **Not added:** Iron Will fix, Gadgetzan spell fix, Winter Wonderform fix, creature-specific Attack Power set bonuses (Blizzard names no sets), Alterac Valley's Hardpacked Snowballs, winter hat bosses and the Winter Veil Disguise Kit (guides only, and some say their data follows Classic or disagree).
+- **Kept:** Rogue poisons bind-on-pickup (expires Dec 23; no fix posted through Dec 18).
+- **Re-verified (17 lines):** 13 camping lines against news.blizzard.com/en-us/article/24301516, wow-professions.com, Warcraft Tavern and Icy Veins; 4 riding lines against Warcraft Tavern and Method. Picked by hand: `due 15` still lists only countdown-only deep dives and the beta tournament lines (one source).
+- **Not confirmed, left unverified:** "every profession crafts three camp items" (wow-professions.com says Cooking has two; one source).
+- **Base branch:** stacked on facts/2026-12-18 (1.12.36, unshipped), which stacks on 12-17, 12-16-deep, 12-15 and 12-14.
+
 ## 1.12.36 (2026-12-18)
 Rolling facts check. New Blizzard posts: "WoW: Forever Hotfixes - December 17, 2026" (news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-17-2026; Wowhead blue tracker and mmo-champion.com/content/14797 match) and "The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4" (news.blizzard.com/en-us/article/24319210, Dec 16; missed by the Dec 17 run). The Hardcore article itself wouldn't open this run; it was read in the mmo-champion.com/content/14793 and Wowhead (forever/news/384264) reposts, which match. mmorpg.com gives the year as 2027.
 - **Wild King (corrected):** "-60% health" → "-40%" in the "Softer again" raid line and the 1.12.35 release note. Blizzard's Dec 17 post says the 60% was a typo and 40% was intended.
