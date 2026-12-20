@@ -1783,15 +1783,6 @@
    "note": ""
   },
   {
-   "text": "**Bosses in the client:** Barrow Deeps has 8 (including the Deepscar Matriarch and Sonya Darkhallow); Hyjal Summit has 13 (including the Ancient of Decay, the Council of Thorns and the Wild King).",
-   "pool": "DEEP_DIVES.raids",
-   "source": "",
-   "added": null,
-   "verified": null,
-   "expires": null,
-   "note": ""
-  },
-  {
    "text": "**Council of Thorns (Hyjal Summit), since Dec 16:** Lady Starsong's Astral Influence, Starsurge and Arcane Wrath can no longer be dodged by breaking line of sight, Dire Cat Form deals half the damage, and Hurricane and Rake tick every 3 seconds.",
    "pool": "DEEP_DIVES.raids",
    "source": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/27 https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-december-16-2026-world-of-warcraft-blizzard-news-24315281 https://www.bluetracker.gg/wow/topic/us-en/24315281-wow-forever-hotfixes-december-16-2026/",
@@ -1909,6 +1900,15 @@
    "note": ""
   },
   {
+   "text": "**Who you'll fight:** Barrow Deeps has Chillhowl, Elder Tangleclaw, Khalith the Dreadspinner, the Well of Sorrow, Amethrax, Del'lynar Songwood, Ravus and Darlissa, Sonya Darkhallow and Umbrinoth. Hyjal Summit has 13 bosses, including the Ancient of Decay, the Council of Thorns and the Wild King.",
+   "pool": "DEEP_DIVES.raids",
+   "source": "https://www.icy-veins.com/wow-forever/barrow-deeps-overview ; https://www.warcrafttavern.com/forever/guides/barrow-deeps/ ; https://www.warcrafttavern.com/forever/guides/hyjal-summit/ ; https://worldofwarcraft.blizzard.com/news/24320506",
+   "added": "2026-12-20",
+   "verified": "2026-12-20",
+   "expires": null,
+   "note": ""
+  },
+  {
    "text": "**Epic at 60:** 1,000g Journeyman Riding, 200g per epic mount, +100% speed.",
    "pool": "DEEP_DIVES.travel",
    "source": "https://www.warcrafttavern.com/forever/guides/riding/ https://www.method.gg/wow-forever/how-to-get-a-mount-in-wow-forever-cost-requirement-and-mount-options",
@@ -1974,9 +1974,9 @@
   {
    "text": "Orc Command is back: +5% pet damage for Hunters and Warlocks. Blood Fury is on a 2-minute cooldown.",
    "pool": "DID_YOU_KNOW.horde",
-   "source": "",
+   "source": "https://wowstats.io/articles/wow-forever-racial-changes-final-pre-launch-tuning ; https://www.icy-veins.com/wow-forever/race-guide",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-20",
    "expires": null,
    "note": ""
   },
@@ -1992,9 +1992,9 @@
   {
    "text": "Troll Berserking now lasts 15 seconds, up from 10.",
    "pool": "DID_YOU_KNOW.horde",
-   "source": "",
+   "source": "https://wowstats.io/articles/wow-forever-racial-changes-final-pre-launch-tuning ; https://wow-forever-guide.com/races/troll/",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-20",
    "expires": null,
    "note": ""
   },
@@ -2055,9 +2055,9 @@
   {
    "text": "Every race in Forever has two active and two passive racial abilities.",
    "pool": "DID_YOU_KNOW.new",
-   "source": "",
+   "source": "https://www.warcrafttavern.com/forever/guides/racial-abilities/ ; https://www.icy-veins.com/wow-forever/race-guide",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-20",
    "expires": null,
    "note": ""
   },
@@ -2280,18 +2280,9 @@
   {
    "text": "Barrow Deeps has three entrances: Mount Hyjal, Winterspring and Blackmaw Hold.",
    "pool": "DID_YOU_KNOW.vet",
-   "source": "",
+   "source": "https://worldofwarcraft.blizzard.com/news/24320506",
    "added": null,
-   "verified": null,
-   "expires": null,
-   "note": ""
-  },
-  {
-   "text": "Barrow Deeps, once Illidan's prison, has 8 bosses. Names in the client include the Deepscar Matriarch and Sonya Darkhallow.",
-   "pool": "DID_YOU_KNOW.vet",
-   "source": "",
-   "added": null,
-   "verified": null,
+   "verified": "2026-12-20",
    "expires": null,
    "note": ""
   },
@@ -2337,6 +2328,15 @@
    "source": "",
    "added": null,
    "verified": null,
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "Blizzard counts 8 bosses in Barrow Deeps, once Illidan's prison. Icy Veins and Warcraft Tavern list 9 encounters, from Chillhowl to Umbrinoth.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://news.blizzard.com/en-us/article/24303009/ ; https://worldofwarcraft.blizzard.com/news/24320506 ; https://www.icy-veins.com/wow-forever/barrow-deeps-overview ; https://www.warcrafttavern.com/forever/guides/barrow-deeps/",
+   "added": "2026-12-20",
+   "verified": "2026-12-20",
    "expires": null,
    "note": ""
   },
@@ -2415,9 +2415,9 @@
   {
    "text": "Darkspear Islands is for levels 30–60, and the first team to 2,000 points wins.",
    "pool": "DID_YOU_KNOW.vet",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307308",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-20",
    "expires": null,
    "note": ""
   },
@@ -2451,9 +2451,9 @@
   {
    "text": "Dwarves lost their crit racial in the final pass and got +1% hit instead.",
    "pool": "DID_YOU_KNOW.vet",
-   "source": "",
+   "source": "https://wowstats.io/articles/wow-forever-racial-changes-final-pre-launch-tuning ; https://timesaver.gg/blog/wow-forever-racial-changes-best-race-every-class",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-20",
    "expires": null,
    "note": ""
   },
@@ -2469,9 +2469,9 @@
   {
    "text": "Each side of Darkspear Islands has its own reputation: the Darkspear Raiders and the Theramore Expeditionary Force.",
    "pool": "DID_YOU_KNOW.vet",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307308",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-20",
    "expires": null,
    "note": ""
   },
@@ -2514,9 +2514,9 @@
   {
    "text": "Forever's Hyjal is set after Archimonde's defeat, unlike the Burning Crusade raid that replays the battle.",
    "pool": "DID_YOU_KNOW.vet",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24303009/",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-20",
    "expires": null,
    "note": ""
   },
@@ -2595,9 +2595,9 @@
   {
    "text": "Humans' Spirit racial doubled from 5% to 10% in the final racial pass.",
    "pool": "DID_YOU_KNOW.vet",
-   "source": "",
+   "source": "https://wowstats.io/articles/wow-forever-racial-changes-final-pre-launch-tuning ; https://www.icy-veins.com/wow-forever/race-guide",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-20",
    "expires": null,
    "note": ""
   },
@@ -2728,6 +2728,15 @@
    "note": ""
   },
   {
+   "text": "On the 1.60.2 PTR, Sunder Armor and Expose Armor apply one shared debuff, Sundered Armor, and Expose Armor sets one stack per combo point, up to 5. It isn't on the live servers.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://foreverdb.net/article/wow-forever-ptr-1-60-2-datamine ; https://foreverchanges.pro/patch-notes",
+   "added": "2026-12-20",
+   "verified": "2026-12-20",
+   "expires": "2027-01-17",
+   "note": ""
+  },
+  {
    "text": "On the beta map, Riverglades' faction hubs are Rog'mar (Horde) and Farholde Keep (Alliance), held by the Brotherhood of the Horse.",
    "pool": "DID_YOU_KNOW.vet",
    "source": "",
@@ -2755,11 +2764,11 @@
    "note": ""
   },
   {
-   "text": "Onyxia's Lair returns as a 40-player raid on Dec 9, with the classic Drakefire Amulet attunement.",
+   "text": "Onyxia's Lair came back as a 40-player raid on Dec 9. Every raider has to carry the Drakefire Amulet to get in, but you don't have to equip it.",
    "pool": "DID_YOU_KNOW.vet",
-   "source": "",
-   "added": null,
-   "verified": null,
+   "source": "https://worldofwarcraft.blizzard.com/news/24320506 ; https://news.blizzard.com/en-us/article/24303009/",
+   "added": "2026-12-20",
+   "verified": "2026-12-20",
    "expires": null,
    "note": ""
   },
@@ -3324,9 +3333,9 @@
   {
    "text": "Spring 2027 brings two new raids (10 and 20 players), two new dungeons, a new zone and a legendary questline.",
    "pool": "DID_YOU_KNOW.vet",
-   "source": "",
+   "source": "https://www.icy-veins.com/wow-forever/news/warcraft-forever-roadmap-unveils-raid-unlocks-and-major-updates/ ; https://blizzardwatch.com/2026/09/13/world-warcraft-forevers-roadmap-gives-us-ann-idea-expect-rest-2026-summer-2027/",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-20",
    "expires": null,
    "note": ""
   },
@@ -3477,9 +3486,9 @@
   {
    "text": "The roadmap has a mystery 'revamped iconic raid' in summer 2027.",
    "pool": "DID_YOU_KNOW.vet",
-   "source": "",
+   "source": "https://www.icy-veins.com/wow-forever/news/warcraft-forever-roadmap-unveils-raid-unlocks-and-major-updates/ ; https://blizzardwatch.com/2026/09/13/world-warcraft-forevers-roadmap-gives-us-ann-idea-expect-rest-2026-summer-2027/",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-20",
    "expires": null,
    "note": ""
   },
@@ -3531,9 +3540,9 @@
   {
    "text": "You can enter Darkspear Islands through a portal at your faction's base: the Merchant Coast for the Horde, Northwatch for the Alliance.",
    "pool": "DID_YOU_KNOW.vet",
-   "source": "",
+   "source": "https://news.blizzard.com/en-us/article/24307308",
    "added": null,
-   "verified": null,
+   "verified": "2026-12-20",
    "expires": null,
    "note": ""
   },
@@ -4165,6 +4174,15 @@
    "added": null,
    "verified": "2026-12-18",
    "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**Curious about Hardcore? Try it on the PTR before Feb 4** → switch WoW Forever's game version to PTR in the Battle.net app and pick the Hardcore ruleset, so your first deaths cost nothing. Blizzard calls it an early playtest that can go offline without notice.",
+   "pool": "TIPS.legacy",
+   "source": "https://eu.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/651768 ; https://classicwowforever.com/blue-tracker/the-wow-forever-patch-1-60-2-public-test-realm/ ; https://www.warcrafttavern.com/forever/news/wow-forever-hardcore-is-now-available-for-testing-on-the-ptr",
+   "added": "2026-12-20",
+   "verified": "2026-12-20",
+   "expires": "2027-01-17",
    "note": ""
   },
   {
