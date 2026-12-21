@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.12.38 (2026-12-20)
+Rolling facts check. No new Blizzard hotfixes since the last run: the newest section of news.blizzard.com/en-us/article/24315281 is still Dec 18, and no Forever blue posts dated Dec 19 or 20 turned up (bluetracker.gg, theforeverera.com, warcrafttavern.com/forever; copies from early Dec 20, and the US/EU forums' own listings were only partly readable). Picked up late: "PTR Patch 1.60.2 Development Notes" (eu.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/651768, Kaivax, Dec 16), which puts Hardcore on the PTR.
+- **Barrow Deeps bosses (corrected, two lines):** "Names in the client include the Deepscar Matriarch" → the live encounters. Neither Icy Veins' nor Warcraft Tavern's Barrow Deeps guide lists a Deepscar Matriarch. Blizzard says eight bosses (worldofwarcraft.blizzard.com/news/24320506), both guides list nine encounters, so the did-you-know says who counts what. The raid deep dive line is no longer marked datamined and names them; Hyjal Summit's 13 match Warcraft Tavern's guide.
+- **Onyxia did-you-know (updated):** "returns … on Dec 9, with the classic Drakefire Amulet attunement" → "came back …"; the amulet has to be carried, not equipped (same Blizzard article).
+- **New line (Legacy tip, expires Jan 17):** try Hardcore on the PTR, with Blizzard's warning that it can go offline without notice. Install steps from Kaivax's Dec 15 PTR post (classicwowforever.com/blue-tracker copy), Hardcore from the Dec 16 notes and Warcraft Tavern.
+- **New line (did-you-know, datamined, expires Jan 17):** Sunder Armor and Expose Armor share one Sundered Armor debuff on the PTR (foreverdb.net and foreverchanges.pro, both read from the client; no Blizzard notes).
+- **Not added:** other 1.60.2 PTR finds with one source (cheaper camp crafts, Warrior Bastion, PvP achievements worth 0 Legacy Points, account titles, the Hardcore challenge list).
+- **Kept:** epic PvP gear tip (expires Dec 23). The Dec 16–18 hotfix posts still don't list it. endgametools.com reads the new item levels in server data, and classicwowforever.com has a "232 items from 65 to 68" headline whose article wouldn't open. Rogue poisons bind-on-pickup (expires Dec 23).
+- **Re-verified (12 did-you-knows, none checked before):** Barrow Deeps entrances, Hyjal's setting, three Darkspear Islands lines, five racial lines and two 2027 roadmap lines. Sources are in the ledger. Picked by hand: `due 15` still lists only countdown-only deep dives and the beta tournament lines.
+- **Not confirmed, left unverified:** Cannibalize mana and Will of the Forsaken's missing immunity (Icy Veins only), Dwarf beast damage, Stoneform, Plainsrunning's mounted speed, the Darkspear "neutral flag" comparison.
+- **Base branch:** origin/main (1.12.37; every earlier facts branch is merged).
+
 ## 1.12.37 (2026-12-19)
 Rolling facts check. New Blizzard posts: "WoW: Forever Hotfixes - December 18, 2026" (news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026; Wowhead news 384307 and classicwowforever.com copies match), "A Letter From the WoW Forever Team" (eu.forums.blizzard.com/en/wow/t/652370, Kaivax, Dec 18 Pacific) and, missed by earlier runs, the Forever section of "The Festive Feast of Winter Veil Fun Has Begun!" (news.blizzard.com/en-us/article/24315750). No Dec 19 section yet.
 - **Missing Apprentice Riding (travel tip, replaced):** "Summon the class mount once → since Dec 8 that grants the missing skill" → the four NPCs that teach it free since Dec 18.

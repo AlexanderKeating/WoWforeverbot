@@ -789,7 +789,7 @@ DEEP_DIVES["raids"] = ("Raid night", [
     "**Barrow Deeps** has three entrances: Mount Hyjal, Winterspring and Blackmaw Hold. Use whichever is closest to your group.",
     "**Onyxia's Lair** keeps its classic attunement: the **Drakefire Amulet** quest chain. Start it before raid night, not on it.",
     "**Legacy Points:** clearing Onyxia, all 13 Hyjal Summit bosses and all 8 Barrow Deeps bosses each earn one.",
-    dm("**Bosses in the client:** Barrow Deeps has 8 (including the Deepscar Matriarch and Sonya Darkhallow); Hyjal Summit has 13 (including the Ancient of Decay, the Council of Thorns and the Wild King)."),
+    "**Who you'll fight:** Barrow Deeps has Chillhowl, Elder Tangleclaw, Khalith the Dreadspinner, the Well of Sorrow, Amethrax, Del'lynar Songwood, Ravus and Darlissa, Sonya Darkhallow and Umbrinoth. Hyjal Summit has 13 bosses, including the Ancient of Decay, the Council of Thorns and the Wild King.",
 ])
 # Dec 9 itself is about raids; after that, raids join the rotation for good.
 RAID_DAY_TOPIC = "raids"
@@ -1012,12 +1012,12 @@ DID_YOU_KNOW += [
     ("vet", "Each side of Darkspear Islands has its own reputation: the Darkspear Raiders and the Theramore Expeditionary Force."),
     ("vet", "You can enter Darkspear Islands through a portal at your faction's base: the Merchant Coast for the Horde, Northwatch for the Alliance."),
     # raids and roadmap
-    ("vet", "Onyxia's Lair returns as a 40-player raid on Dec 9, with the classic Drakefire Amulet attunement."),
+    ("vet", "Onyxia's Lair came back as a 40-player raid on Dec 9. Every raider has to carry the Drakefire Amulet to get in, but you don't have to equip it."),
     ("vet", "Barrow Deeps has three entrances: Mount Hyjal, Winterspring and Blackmaw Hold."),
     ("new", "Forever's level cap is a permanent 60. New updates add zones, dungeons and raids instead of levels."),
     ("vet", "Forever's Hyjal is set after Archimonde's defeat, unlike the Burning Crusade raid that replays the battle."),
     ("vet", "Spring 2027 brings two new raids (10 and 20 players), two new dungeons, a new zone and a legendary questline."),
-    ("vet", dm("Barrow Deeps, once Illidan's prison, has 8 bosses. Names in the client include the Deepscar Matriarch and Sonya Darkhallow.")),
+    ("vet", "Blizzard counts 8 bosses in Barrow Deeps, once Illidan's prison. Icy Veins and Warcraft Tavern list 9 encounters, from Chillhowl to Umbrinoth."),
     ("vet", dm("Hyjal Summit's 13 bosses include the Ancient of Decay, the Council of Thorns and the Wild King, per names in the client.")),
     ("vet", dm("Raid tier sets for all nine classes turned up in the game files in September, each with alternate colors.")),
     ("vet", dm("The beta client holds over eight hours of music, including a remastered main theme and a new Skyborne theme.")),
@@ -1484,6 +1484,17 @@ DID_YOU_KNOW += [
     ("new", "Winter Veil runs through Jan 2 in Forever, with quests in Orgrimmar and Ironforge. On Dec 25, Greatfather Winter leaves presents under the tree."),
 ]
 
+# ------------------------------------------------------------------ 1.12.38: facts pass, Dec 20
+# Blizzard (Kaivax): "The WoW Forever Patch 1.60.2 Public Test Realm" (us.forums.blizzard.com/en/wow/t/2452142, Dec 15) and
+# "PTR Patch 1.60.2 Development Notes" (eu.forums.blizzard.com/en/wow/t/651768, Dec 16). Sundered Armor is read from the
+# PTR client by foreverdb.net and foreverchanges.pro; Blizzard hasn't posted notes for it.
+TIPS["legacy"] += [
+    "**Curious about Hardcore? Try it on the PTR before Feb 4** → switch WoW Forever's game version to PTR in the Battle.net app and pick the Hardcore ruleset, so your first deaths cost nothing. Blizzard calls it an early playtest that can go offline without notice.",
+]
+DID_YOU_KNOW += [
+    ("vet", dm("On the 1.60.2 PTR, Sunder Armor and Expose Armor apply one shared debuff, Sundered Armor, and Expose Armor sets one stack per combo point, up to 5. It isn't on the live servers.")),
+]
+
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
 # What's new page (foreversherpa.github.io/whatsnew.html). Newest first. "line" is the one-liner a
@@ -1491,6 +1502,9 @@ DID_YOU_KNOW += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.38", "date": "2026-12-20", "title": "Barrow Deeps bosses and the Hardcore PTR",
+     "line": None, "internal": False,
+     "notes": ["Updated: the Barrow Deeps lines now name the bosses in the live raid instead of names from the game files, and the Onyxia line says you carry the Drakefire Amulet without equipping it. New: how to try Hardcore on the PTR before Feb 4, and a datamined Sunder Armor and Expose Armor change on the 1.60.2 PTR."]},
     {"version": "1.12.37", "date": "2026-12-19", "title": "Dec 18 hotfixes and Winter Veil",
      "line": None, "internal": False,
      "notes": ["New: camp buffs pause instead of vanishing when a similar class buff lands, shared quest loot in Maraudon and Blackmaw Hold, the Sonya Darkhallow loot fix in Barrow Deeps, Winter Veil dates and quests, and Blizzard's letter about slowing the pace of changes. Updated: four trainers now teach missing Apprentice Riding free to Paladins and Warlocks, and the class mount tip no longer says you pay for riding."]},
