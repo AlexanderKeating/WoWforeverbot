@@ -1047,7 +1047,7 @@ DID_YOU_KNOW += [
     ("vet", "Hunters must stand still for half a second before Auto Shot fires. Wands work the same way."),
     ("vet", "Battle Shout, Trueshot Aura and the Shaman buff totems all reach the whole raid in Forever."),
     ("vet", "Vampiric Embrace is on a 30-second cooldown and can't be resisted anymore."),
-    ("vet", "Mages get a new Arcane Wrath talent that adds spell power equal to 5% of max mana."),
+    ("vet", "Arcane Wrath, a new Arcane Mage talent, is a slow Arcane bolt that hits harder the more mana you have: it counts 5% of your maximum mana as extra spell damage."),
     ("vet", "Lava Burst was cut right before launch. Call of Thunder (+5% crit on Lightning Bolt and Chain Lightning) took its spot, and Elemental Mastery became Lightning Mastery."),
     ("vet", "Shaman totems now last 5 minutes, and weapon imbues last an hour."),
     ("vet", "Tranquil Air Totem is gone, and Fire Nova is now a spell that erupts from your fire totem."),
@@ -1495,6 +1495,13 @@ DID_YOU_KNOW += [
     ("vet", dm("On the 1.60.2 PTR, Sunder Armor and Expose Armor apply one shared debuff, Sundered Armor, and Expose Armor sets one stack per combo point, up to 5. It isn't on the live servers.")),
 ]
 
+# ------------------------------------------------------------------ 1.12.39: facts pass, Dec 22
+# Blizzard (Kaivax): "Mage Tuning Incoming - December 22" (us.forums.blizzard.com/en/wow/t/2457893, Dec 21 18:54 UTC;
+# classicwowforever.com and mmo-champion.com/content/14804 match). To be confirmed in the hotfix notes once live.
+TIPS["leveling"] += [
+    "**Fire or Arcane Mage? Re-test your spell choices after this week's maintenance** → Blizzard is raising base damage on Arcane Wrath by 19%, Arcane Blast by 14%, Arcane Missiles and Fireball's impact by 13%, Scorch by 12%, Pyroblast's impact by 11% and Fire Blast by 9%, with more Mage changes expected in January.",
+]
+
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
 # What's new page (foreversherpa.github.io/whatsnew.html). Newest first. "line" is the one-liner a
@@ -1502,6 +1509,9 @@ DID_YOU_KNOW += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.39", "date": "2026-12-22", "title": "Mage tuning and Arcane Wrath",
+     "line": None, "internal": False,
+     "notes": ["New: Blizzard's Mage damage buffs planned for this week's maintenance (Arcane Wrath +19%, Arcane Blast +14%, Fireball and Arcane Missiles +13%, Scorch +12%, Pyroblast +11%, Fire Blast +9%). Corrected: Arcane Wrath is a damage spell that scales with 5% of your max mana, not a passive spell power bonus."]},
     {"version": "1.12.38", "date": "2026-12-20", "title": "Barrow Deeps bosses and the Hardcore PTR",
      "line": None, "internal": False,
      "notes": ["Updated: the Barrow Deeps lines now name the bosses in the live raid instead of names from the game files, and the Onyxia line says you carry the Drakefire Amulet without equipping it. New: how to try Hardcore on the PTR before Feb 4, and a datamined Sunder Armor and Expose Armor change on the 1.60.2 PTR."]},
