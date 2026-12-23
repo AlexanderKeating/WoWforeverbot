@@ -228,9 +228,9 @@
   {
    "text": "Arcane: **Arcane Blast** (11) and the new **Arcane Wrath** (16). Missile Barrage is now an early talent.",
    "pool": "CLASSES.Mage.new",
-   "source": "https://www.warcrafttavern.com/forever/news/scrolls-totems-mage-shaman-deep-dive-for-wow-forever/ (Blizzard 24302097) ; https://www.warcrafttavern.com/forever/news/racial-class-ability-changes-in-the-wow-forever-beta/ ; https://www.wowhead.com/news/wow-forever-official-development-notes-and-class-tuning-383704",
+   "source": "https://warcraft.wiki.gg/wiki/Mage_abilities_(Forever) https://www.warcrafttavern.com/forever/guides/arcane-mage/",
    "added": null,
-   "verified": "2026-11-11",
+   "verified": "2026-12-23",
    "expires": null,
    "note": ""
   },
@@ -246,9 +246,9 @@
   {
    "text": "Fire: **Heating Up** is Forever's Hot Streak; crits shorten your next Pyroblast.",
    "pool": "CLASSES.Mage.new",
-   "source": "https://news.blizzard.com/en-us/article/24302097/world-of-warcraft-forever-class-deep-dives-mage-and-shaman https://www.icy-veins.com/wow-forever/news/stronger-identity-mixed-schools-for-mage-better-totems-for-shamans-wow-forever-class-deep-dives/",
+   "source": "https://www.method.gg/wow-forever/class-guides/fire-mage/talents https://www.warcrafttavern.com/forever/guides/fire-mage/",
    "added": null,
-   "verified": "2026-12-22",
+   "verified": "2026-12-23",
    "expires": null,
    "note": ""
   },
@@ -1545,6 +1545,15 @@
    "source": "",
    "added": null,
    "verified": null,
+   "expires": null,
+   "note": ""
+  },
+  {
+   "text": "**No shortcut:** Blizzard has said it has no plans for a WoW Token or level boosts in Forever (Clay Stone, BlizzCon interviews), so gold and levels come from playing.",
+   "pool": "DEEP_DIVES.gold",
+   "source": "https://www.gamesradar.com/games/world-of-warcraft/world-of-warcraft-forever-devs-have-no-plans-to-implement-tokens-or-level-boosts-confirms-blizzard-as-the-journey-is-so-important/ https://www.warcrafttavern.com/forever/news/wow-forever-no-plans-for-wow-token-or-character-boosts/ https://www.gamerfuzion.com/world-of-warcraft-forever-mage-buffs-december-22-fire-arcane-damage-no-wow-token-level-boost/",
+   "added": "2026-12-23",
+   "verified": "2026-12-23",
    "expires": null,
    "note": ""
   },
@@ -4380,8 +4389,8 @@
    "source": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893 https://classicwowforever.com/news/wow-forever-mage-fire-arcane-damage-buffs/",
    "added": "2026-12-22",
    "verified": "2026-12-22",
-   "expires": "2026-12-24",
-   "note": ""
+   "expires": "2026-12-27",
+   "note": " Dec 23: still not confirmed live by Blizzard (hotfix thread's newest section is Dec 18; endgametools.com puts US maintenance Dec 22, EU Dec 23). Expiry moved Dec 24 -> Dec 27 to cover this week's maintenance in every region."
   },
   {
    "text": "**Head to Riverglades in your mid-30s** → it's a brand-new zone with nearly 200 quests for both factions, plus Krol'dok Stronghold at 40–45.",

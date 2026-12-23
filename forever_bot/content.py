@@ -1502,6 +1502,12 @@ TIPS["leveling"] += [
     "**Fire or Arcane Mage? Re-test your spell choices after this week's maintenance** → Blizzard is raising base damage on Arcane Wrath by 19%, Arcane Blast by 14%, Arcane Missiles and Fireball's impact by 13%, Scorch by 12%, Pyroblast's impact by 11% and Fire Blast by 9%, with more Mage changes expected in January.",
 ]
 
+# ------------------------------------------------------------------ 1.12.40: facts pass, Dec 23
+# No WoW Token or boosts: Clay Stone in BlizzCon interviews (gamesradar.com and warcrafttavern.com, Sep 14), repeated
+# on X Dec 21 per gamerfuzion.com (one source, so the line keeps to the BlizzCon statement).
+DEEP_DIVES["gold"][1].insert(0,
+    "**No shortcut:** Blizzard has said it has no plans for a WoW Token or level boosts in Forever (Clay Stone, BlizzCon interviews), so gold and levels come from playing.")
+
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
 # What's new page (foreversherpa.github.io/whatsnew.html). Newest first. "line" is the one-liner a
@@ -1509,6 +1515,9 @@ TIPS["leveling"] += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.40", "date": "2026-12-23", "title": "No WoW Token, and Mage tuning timing",
+     "line": None, "internal": False,
+     "notes": ["New: the gold deep dive notes Blizzard has no plans for a WoW Token or level boosts in Forever. The Mage damage buffs tip stays up through Dec 27, since Blizzard hasn't yet posted them as live and EU maintenance is Dec 23."]},
     {"version": "1.12.39", "date": "2026-12-22", "title": "Mage tuning and Arcane Wrath",
      "line": None, "internal": False,
      "notes": ["New: Blizzard's Mage damage buffs planned for this week's maintenance (Arcane Wrath +19%, Arcane Blast +14%, Fireball and Arcane Missiles +13%, Scorch +12%, Pyroblast +11%, Fire Blast +9%). Corrected: Arcane Wrath is a damage spell that scales with 5% of your max mana, not a passive spell power bonus."]},
