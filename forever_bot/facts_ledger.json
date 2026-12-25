@@ -3295,6 +3295,15 @@
    "note": ""
   },
   {
+   "text": "Since the Dec 22 maintenance, Shadow Oil, Frost Oil and Dragonbreath Chili no longer gain damage from your spell power. Blizzard's notes don't list it.",
+   "pool": "DID_YOU_KNOW.vet",
+   "source": "https://maxdps.com/forever/patch-notes/2026-12-22 https://foreverchanges.pro/patch-notes https://wowforever.vi.ki/hotfixes-and-patch-notes",
+   "added": "2026-12-25",
+   "verified": "2026-12-25",
+   "expires": null,
+   "note": ""
+  },
+  {
    "text": "Six race and class combos are new: Gnome Priest, Human Hunter, Dwarf Shaman, Orc Mage, Troll Warlock and Undead Paladin.",
    "pool": "DID_YOU_KNOW.vet",
    "source": "",
@@ -4384,13 +4393,13 @@
    "note": ""
   },
   {
-   "text": "**Fire or Arcane Mage? Re-test your spell choices after this week's maintenance** → Blizzard is raising base damage on Arcane Wrath by 19%, Arcane Blast by 14%, Arcane Missiles and Fireball's impact by 13%, Scorch by 12%, Pyroblast's impact by 11% and Fire Blast by 9%, with more Mage changes expected in January.",
+   "text": "**Fire or Arcane Mage? Re-test your spell choices** → since the Dec 22 (US) and Dec 23 (EU) maintenance, base damage is up on Arcane Wrath by 19%, Arcane Blast by 14%, Arcane Missiles and Fireball's impact by 13%, Scorch by 12%, Pyroblast's impact by 11% and Fire Blast by 9%, with more Mage changes expected in January.",
    "pool": "TIPS.leveling",
-   "source": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893 https://classicwowforever.com/news/wow-forever-mage-fire-arcane-damage-buffs/",
-   "added": "2026-12-22",
-   "verified": "2026-12-22",
-   "expires": "2026-12-27",
-   "note": " Dec 23: still not confirmed live by Blizzard (hotfix thread's newest section is Dec 18; endgametools.com puts US maintenance Dec 22, EU Dec 23). Expiry moved Dec 24 -> Dec 27 to cover this week's maintenance in every region."
+   "source": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893 https://timesaver.gg/guides/wow-forever/patch-notes https://maxdps.com/forever/patch-notes/2026-12-22",
+   "added": "2026-12-25",
+   "verified": "2026-12-25",
+   "expires": "2026-12-31",
+   "note": ""
   },
   {
    "text": "**Head to Riverglades in your mid-30s** → it's a brand-new zone with nearly 200 quests for both factions, plus Krol'dok Stronghold at 40–45.",

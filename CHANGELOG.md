@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.12.41 (2026-12-25)
+Rolling facts check. No new Blizzard hotfix post: news.blizzard.com/en-us/article/24315281 is still titled "December 18, 2026" (copy from Dec 24 11:51 UTC; body didn't load), and wowforever.vi.ki, timesaver.gg and foreverchanges.pro list nothing newer from Blizzard. The forum hotfix thread and the Blizzard/Wowhead pages for re-checks couldn't be fetched this run.
+- **Mage tuning tip (planned → live, expiry Dec 27 → Dec 31):** "Blizzard is raising … after this week's maintenance" → "since the Dec 22 (US) and Dec 23 (EU) maintenance, base damage is up …". timesaver.gg ("live", Dec 22 US / Dec 23 EU) and maxdps.com/forever/patch-notes/2026-12-22 ("live across every player rank") both say so, and wowforevertalents.com and foreverchanges.pro read the buffs in the current client (1.60.1.71619). Blizzard's hotfix post doesn't list them yet; its Dec 21 post (us.forums.blizzard.com/en/wow/t/2457893) scheduled them for each region's weekly maintenance.
+- **New line (did-you-know, datamined):** Shadow Oil, Frost Oil and Dragonbreath Chili no longer gain damage from spell power since Dec 22 (maxdps.com, foreverchanges.pro and wowforever.vi.ki, all from the client or live testing; not in Blizzard's notes).
+- **Not added:** +25% mana on drinks and rations, Arcanum of Rapidity haste, pet attack power vs creature types, Sniper Shot shared cooldown (client finds, no Blizzard notes; can revisit if Blizzard lists them).
+- **Re-verified:** none this run. Blizzard, Wowhead and MMO-Champion pages for the Winter Veil and Hardcore lines refused the fetch; `due 15` still lists only countdown-only deep dives and beta tournament lines.
+- **Base branch:** stacked on facts/2026-12-23-deep (1.12.40, unshipped; includes facts/2026-12-22).
+
 ## 1.12.40 (2026-12-23, deep pass)
 Rolling facts check, Wednesday deep pass. No new Forever hotfix notes found since Dec 18: us.forums.blizzard.com/en/wow/raw/2403040/1's newest section is still Dec 18 (news.blizzard.com/en-us/article/24315281 refused the fetch this run), and Icy Veins' changelog, patchbot.io and Warcraft Tavern list nothing newer. The Dec 22 Mage tuning isn't confirmed live yet: every copy read (endgametools.com, gamerfuzion.com, classicwowforever.com, Icy Veins, Warcraft Tavern) still calls it planned; endgametools.com says US realms Dec 22 and EU realms Dec 23. foreverchanges.pro reads the buffs in the Dec 22 client (datamined, no Blizzard notes).
 - **Mage tuning tip (expiry Dec 24 → Dec 27):** kept as planned, so it runs through this week's maintenance in every region. Tomorrow's run moves it to "since" once Blizzard's hotfix post confirms it.

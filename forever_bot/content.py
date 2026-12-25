@@ -1499,7 +1499,7 @@ DID_YOU_KNOW += [
 # Blizzard (Kaivax): "Mage Tuning Incoming - December 22" (us.forums.blizzard.com/en/wow/t/2457893, Dec 21 18:54 UTC;
 # classicwowforever.com and mmo-champion.com/content/14804 match). To be confirmed in the hotfix notes once live.
 TIPS["leveling"] += [
-    "**Fire or Arcane Mage? Re-test your spell choices after this week's maintenance** → Blizzard is raising base damage on Arcane Wrath by 19%, Arcane Blast by 14%, Arcane Missiles and Fireball's impact by 13%, Scorch by 12%, Pyroblast's impact by 11% and Fire Blast by 9%, with more Mage changes expected in January.",
+    "**Fire or Arcane Mage? Re-test your spell choices** → since the Dec 22 (US) and Dec 23 (EU) maintenance, base damage is up on Arcane Wrath by 19%, Arcane Blast by 14%, Arcane Missiles and Fireball's impact by 13%, Scorch by 12%, Pyroblast's impact by 11% and Fire Blast by 9%, with more Mage changes expected in January.",
 ]
 
 # ------------------------------------------------------------------ 1.12.40: facts pass, Dec 23
@@ -1508,6 +1508,14 @@ TIPS["leveling"] += [
 DEEP_DIVES["gold"][1].insert(0,
     "**No shortcut:** Blizzard has said it has no plans for a WoW Token or level boosts in Forever (Clay Stone, BlizzCon interviews), so gold and levels come from playing.")
 
+# ------------------------------------------------------------------ 1.12.41: facts pass, Dec 25
+# Mage buffs live: timesaver.gg (Dec 22 US / Dec 23 EU) and maxdps.com/forever/patch-notes/2026-12-22; Blizzard's
+# hotfix post hasn't listed them yet. Oils and Chili: read from the client (maxdps.com, foreverchanges.pro,
+# wowforever.vi.ki); not in Blizzard's notes.
+DID_YOU_KNOW += [
+    ("vet", dm("Since the Dec 22 maintenance, Shadow Oil, Frost Oil and Dragonbreath Chili no longer gain damage from your spell power. Blizzard's notes don't list it.")),
+]
+
 # ------------------------------------------------------------------ 1.9: what's new
 # Player-facing release notes: /whatsnew, the 🆕 line in the next post after a release, and the
 # What's new page (foreversherpa.github.io/whatsnew.html). Newest first. "line" is the one-liner a
@@ -1515,6 +1523,9 @@ DEEP_DIVES["gold"][1].insert(0,
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.41", "date": "2026-12-25", "title": "Mage buffs are live",
+     "line": None, "internal": False,
+     "notes": ["Updated: the Mage damage buffs tip now says they're live since the Dec 22 (US) and Dec 23 (EU) maintenance. New (datamined): Shadow Oil, Frost Oil and Dragonbreath Chili no longer scale with spell power since Dec 22."]},
     {"version": "1.12.40", "date": "2026-12-23", "title": "No WoW Token, and Mage tuning timing",
      "line": None, "internal": False,
      "notes": ["New: the gold deep dive notes Blizzard has no plans for a WoW Token or level boosts in Forever. The Mage damage buffs tip stays up through Dec 27, since Blizzard hasn't yet posted them as live and EU maintenance is Dec 23."]},
