@@ -1523,6 +1523,9 @@ DID_YOU_KNOW += [
 # "internal": True keeps a behind-the-scenes release out of /whatsnew and the What's new page.
 WHATSNEW_URL = SITE_URL + "/whatsnew.html"
 RELEASE_NOTES = [
+    {"version": "1.12.42", "date": "2026-12-26", "title": "Warrior duel record",
+     "line": None, "internal": False,
+     "notes": ["Corrected: the Warrior PvP lines now give the real beta tournament number (4 of 15 duels won against other classes at level 30) instead of saying warriors struggled against kiting classes, which no source says."]},
     {"version": "1.12.41", "date": "2026-12-25", "title": "Mage buffs are live",
      "line": None, "internal": False,
      "notes": ["Updated: the Mage damage buffs tip now says they're live since the Dec 22 (US) and Dec 23 (EU) maintenance. New (datamined): Shadow Oil, Frost Oil and Dragonbreath Chili no longer scale with spell power since Dec 22."]},

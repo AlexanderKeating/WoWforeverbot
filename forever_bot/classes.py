@@ -38,7 +38,7 @@ CLASSES = {
         ],
         "pvp": [
             "**Spearing Strike** (Arms) dismounts targets and hits mounted players for double. Built for ambushing riders.",
-            "In 1v1 duels at 30, warriors struggled against kiting classes. In battlegrounds, stick with a healer.",
+            "In the level-30 beta tournament finals, warriors won just 4 of 15 duels against other classes. In battlegrounds, stick with a healer.",
         ],
         "talents": ["Spearing Strike (Arms, 16)", "Raging Blows (Fury, 16)", "Vanguard (Protection, 16)",
                     "Weaponmaster (Arms, replaces weapon specs)", "Boundless Rage (Fury, more max Rage)"],
@@ -242,7 +242,7 @@ _DO = {
         ],
         "pvp": [
             "**Hunt mounted players with Spearing Strike (Arms)** → it dismounts them and hits for double damage on riders.",
-            "**Queue battlegrounds with a healer on your hip** → in the level-30 beta duels, warriors struggled against kiting classes on their own.",
+            "**Queue battlegrounds with a healer on your hip** → in the level-30 beta tournament finals, warriors won just 4 of 15 duels against other classes, so don't go it alone.",
         ],
     },
     "Paladin": {

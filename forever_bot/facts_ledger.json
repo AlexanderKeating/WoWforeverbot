@@ -901,11 +901,11 @@
    "note": ""
   },
   {
-   "text": "**Queue battlegrounds with a healer on your hip** → in the level-30 beta duels, warriors struggled against kiting classes on their own.",
+   "text": "**Queue battlegrounds with a healer on your hip** → in the level-30 beta tournament finals, warriors won just 4 of 15 duels against other classes, so don't go it alone.",
    "pool": "CLASSES.Warrior.pvp",
-   "source": "",
-   "added": null,
-   "verified": null,
+   "source": "https://timesaver.gg/blog/wow-forever-open-duel-tournament-results-warlock ; https://kami-labs.fr/en/wow-forever/forever-open-resultats-finale/",
+   "added": "2026-12-26",
+   "verified": "2026-12-26",
    "expires": null,
    "note": ""
   },
@@ -2199,9 +2199,9 @@
   {
    "text": "Winter Veil runs through Jan 2 in Forever, with quests in Orgrimmar and Ironforge. On Dec 25, Greatfather Winter leaves presents under the tree.",
    "pool": "DID_YOU_KNOW.new",
-   "source": "https://news.blizzard.com/en-us/article/24315750/the-festive-feast-of-winter-veil-fun-has-begun",
+   "source": "https://news.blizzard.com/en-us/article/24315750/the-festive-feast-of-winter-veil-fun-has-begun ; https://www.warcrafttavern.com/forever/news/the-feast-of-winter-veil-holiday-event-has-begun-in-wow-forever/ ; https://www.destructoid.com/feast-of-winter-veil-in-wow-forever-every-quest-and-reward/",
    "added": "2026-12-19",
-   "verified": "2026-12-19",
+   "verified": "2026-12-26",
    "expires": "2027-01-02",
    "note": ""
   },

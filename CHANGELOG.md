@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.12.42 (2026-12-26)
+Rolling facts check. No new Blizzard hotfix post: news.blizzard.com/en-us/article/24315281 still ends at "December 18, 2026" (copy from Dec 26 04:41 UTC), and Wowhead's blue tracker search and kami-labs.fr's Dec 20 calendar list nothing newer from Blizzard. Icy Veins' news list didn't render.
+- **Warrior PvP lines (corrected, classes.py card + tip):** "warriors struggled against kiting classes" → "warriors won just 4 of 15 duels against other classes" in the level-30 beta tournament finals. Neither timesaver.gg/blog/wow-forever-open-duel-tournament-results-warlock nor kami-labs.fr/en/wow-forever/forever-open-resultats-finale/ mentions kiting; both give 4 of 15.
+- **Re-verified:** Winter Veil did-you-know (Dec 15 – Jan 2, quests in Orgrimmar and Ironforge, presents under the tree from Dec 25): warcrafttavern.com/forever/news/the-feast-of-winter-veil-holiday-event-has-begun-in-wow-forever/ and destructoid.com/feast-of-winter-veil-in-wow-forever-every-quest-and-reward/.
+- **Checked, left unverified (one source only):** Priest 9–12 and Rogue 5–11 tournament records, "six Swiss rounds with 1,380 players" (timesaver.gg only; kami-labs confirms the 36 finalists). Kaymard tip's rewards weren't re-checked.
+- **Not added:** featured battleground rotation (Darkspear Islands Dec 29 – Jan 5), Darkmoon Faire Jan 4–11 and Lunar Festival Feb 2 (kami-labs.fr from game files, single source); Winter Veil present contents (destructoid.com only).
+- **Base branch:** stacked on facts/2026-12-25 (1.12.41, unshipped; includes 12-22 and 12-23-deep).
+
 ## 1.12.41 (2026-12-25)
 Rolling facts check. No new Blizzard hotfix post: news.blizzard.com/en-us/article/24315281 is still titled "December 18, 2026" (copy from Dec 24 11:51 UTC; body didn't load), and wowforever.vi.ki, timesaver.gg and foreverchanges.pro list nothing newer from Blizzard. The forum hotfix thread and the Blizzard/Wowhead pages for re-checks couldn't be fetched this run.
 - **Mage tuning tip (planned → live, expiry Dec 27 → Dec 31):** "Blizzard is raising … after this week's maintenance" → "since the Dec 22 (US) and Dec 23 (EU) maintenance, base damage is up …". timesaver.gg ("live", Dec 22 US / Dec 23 EU) and maxdps.com/forever/patch-notes/2026-12-22 ("live across every player rank") both say so, and wowforevertalents.com and foreverchanges.pro read the buffs in the current client (1.60.1.71619). Blizzard's hotfix post doesn't list them yet; its Dec 21 post (us.forums.blizzard.com/en/wow/t/2457893) scheduled them for each region's weekly maintenance.
